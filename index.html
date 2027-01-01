@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ôn thi Tiền tệ, Ngân hàng &amp; Fintech — Trắc nghiệm kèm Video Bài giảng</title>
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
   <style>
     /* Bổ sung tiện ích giao diện cho bài tập công thức, chữa đề thi, nhập đề & toast */
     .alert-banner {
@@ -229,7 +229,7 @@
         <button class="nav-tab" data-view="exam">⏱ Thi thử</button>
         <button class="nav-tab" data-view="wrong">🚨 Ôn câu sai <span class="pill-count" id="nav-wrong-count">0</span></button>
         <button class="nav-tab" data-view="videos">🎬 38 Clip bài giảng</button>
-        <button class="nav-tab" data-view="formulas">🧮 Công thức</button>
+        <button class="nav-tab" data-view="formulas">🧮 Học Tính Toán</button>
         <button class="nav-tab" data-view="flashcards">🗂 Thẻ nhớ</button>
         <button class="nav-tab" data-view="import">📥 Nhập đề</button>
       </nav>
@@ -249,8 +249,9 @@
           </p>
           <div class="hero-actions">
             <button class="btn btn-gold" id="hero-start-practice">🎯 Luyện tập ngay (Kèm Video kế bên)</button>
-            <button class="btn btn-ghost" id="hero-start-exam">⏱ Thi thử 30 câu bấm giờ</button>
-            <button class="btn btn-ghost" id="hero-open-videos">🎬 Duyệt 38 Clip bài giảng</button>
+            <button class="btn btn-warn" id="hero-open-calc" style="font-weight:800;">🧮 Học 18 Công thức &amp; Tính toán</button>
+            <button class="btn btn-ghost" id="hero-start-exam">⏱ Thi thử 30 câu</button>
+            <button class="btn btn-ghost" id="hero-open-videos">🎬 38 Clip bài giảng</button>
           </div>
         </div>
         <div class="hero-visual">
@@ -601,47 +602,219 @@
       <div class="video-lib-grid" id="video-lib-grid"></div>
     </section>
 
-    <!-- ===================== 6. FORMULA TRAINER ===================== -->
+    <!-- ===================== 6. CALCULATION & FORMULA MASTERY STUDIO ===================== -->
     <section class="view" id="view-formulas">
-      <div class="section-head">
+      <div class="calc-hero-bar">
         <div>
-          <h2>🧮 Luyện Bấm Máy Công Thức — Đổi Số Ngẫu Nhiên + Xem Clip Giải Thích</h2>
-          <div style="font-size: 13.5px; color: var(--text-muted);">
-            Mỗi lần bấm <strong>"Đổi số mới"</strong> là một đề bài hoàn toàn mới giúp bạn thành thạo 9 dạng tính toán ăn điểm chắc chắn trong phòng thi.
+          <h2>🧮 Trung Tâm Học Công Thức &amp; Luyện Câu Tính Toán (18 Công Thức · 36 Câu Trắc Nghiệm Bấm Máy)</h2>
+          <p>Học thuộc công thức cực nhanh qua 4 chế độ: Sổ tay công thức kèm ví dụ mẫu → Bấm máy đổi số vô hạn → Trắc nghiệm CHỈ câu tính toán kèm Video → Nhận diện nhanh công thức!</p>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <span class="badge" style="background:rgba(255,255,255,0.16); color:#fef3c7; font-size:13px;" id="calc-mastery-pill">Đã giải đúng: 0/18 dạng</span>
+        </div>
+      </div>
+
+      <div class="calc-subtabs" id="calc-subtabs">
+        <button class="calc-subtab active" data-calc-tab="handbook">📘 Sổ tay 18 Công thức &amp; Ví dụ</button>
+        <button class="calc-subtab" data-calc-tab="drill">🧮 Bấm máy đổi số (18 dạng)</button>
+        <button class="calc-subtab" data-calc-tab="calc-mcq">📝 Trắc nghiệm Tính toán (36 câu)</button>
+        <button class="calc-subtab" data-calc-tab="recognize">⚡ Nhận diện Công thức (18 câu)</button>
+      </div>
+
+      <!-- SUB-TAB 1: FORMULA HANDBOOK -->
+      <div class="calc-pane active" id="calc-pane-handbook">
+        <div class="quiz-toolbar">
+          <div class="filter-group">
+            <select id="hb-chapter">
+              <option value="all">📚 Tất cả 18 công thức (Ch.1 → Ch.4)</option>
+              <option value="1">Chương 1 · Tiền tệ &amp; Cung tiền (3 công thức)</option>
+              <option value="2">Chương 2 · Thị trường Tài chính &amp; Trái phiếu (9 công thức)</option>
+              <option value="3">Chương 3 · Ngân hàng Thương mại (2 công thức)</option>
+              <option value="4">Chương 4 · NHTW, OMO, Số nhân &amp; Fisher (4 công thức)</option>
+            </select>
+            <input type="text" id="hb-search" placeholder="🔍 Tìm công thức (trái phiếu, TPKB, Repo, m1...)" style="width: 260px;" />
+            <label style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer;">
+              <input type="checkbox" id="hb-hot-only" style="accent-color:var(--emerald);" /> 🔥 Chỉ công thức hay ra thi
+            </label>
+          </div>
+          <div class="filter-group">
+            <button class="btn btn-warn btn-sm" id="hb-toggle-mask">🙈 Ẩn công thức để tự nhớ</button>
+          </div>
+        </div>
+        <div class="handbook-grid" id="hb-grid"></div>
+      </div>
+
+      <!-- SUB-TAB 2: RANDOMIZED DRILL (18 FORMS) -->
+      <div class="calc-pane" id="calc-pane-drill">
+        <div class="formula-grid">
+          <div class="formula-list" id="formula-list"></div>
+          <div class="formula-stage" id="formula-stage">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+              <div class="q-badges">
+                <span class="badge badge-emerald" id="fm-ch-badge">Chương 1</span>
+                <span class="badge badge-gold" id="fm-unit-badge">Đơn vị: tỷ đồng</span>
+                <span class="badge badge-red" id="fm-hot-badge" style="display:none;">🔥 Hay ra thi</span>
+              </div>
+              <button class="btn btn-sm btn-warn" id="fm-mask-toggle">🙈 Ẩn công thức để tự nhẩm</button>
+            </div>
+            <h3 id="fm-title" style="margin:4px 0 6px; font-size:20px;"></h3>
+            <div class="formula-box" id="fm-formula"></div>
+            <div class="hb-vars" id="fm-vars" style="margin-bottom:10px;"></div>
+            <div class="hb-trap" id="fm-trap" style="margin-bottom:12px;"></div>
+
+            <details class="hb-example" id="fm-worked-example" style="margin-bottom:14px;">
+              <summary>📖 Bấm xem Ví dụ mẫu có sẵn lời giải (nếu bạn quên cách thay số) ▾</summary>
+              <div class="hb-example-body" id="fm-worked-body"></div>
+            </details>
+
+            <div style="background:var(--surface-soft); border:1.5px solid var(--border-strong); border-radius:14px; padding:16px 18px;">
+              <div style="font-size:12px; font-weight:900; color:var(--emerald); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">
+                🎯 BÀI TẬP THỰC HÀNH (BẤM "ĐỔI VÍ DỤ MỚI" ĐỂ LUYỆN VÔ HẠN):
+              </div>
+              <div id="fm-prompt" style="font-size:15.5px; font-weight:700; line-height:1.55;"></div>
+
+              <div class="formula-input-row">
+                <input type="number" step="any" id="fm-input" placeholder="Nhập đáp số..." />
+                <span id="fm-unit-inline" style="font-weight:800; color:var(--text-muted);"></span>
+                <button class="btn btn-emerald" id="fm-check-btn">✔ Kiểm tra</button>
+                <button class="btn btn-warn" id="fm-show-sol-btn">👁 Xem lời giải &amp; Cách bấm máy</button>
+                <button class="btn btn-gold" id="fm-regen-btn">🎲 Đổi ví dụ mới</button>
+              </div>
+
+              <div class="explain-box" id="fm-feedback">
+                <div class="explain-title" id="fm-feedback-title"></div>
+                <div id="fm-feedback-steps"></div>
+              </div>
+            </div>
+
+            <div class="formula-video-box">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <strong style="font-size:14px; color:var(--emerald-dark);" id="fm-clip-label">🎬 Clip giảng công thức này:</strong>
+                <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                  <button class="btn btn-sm" id="fm-go-calc-mcq">📝 Làm trắc nghiệm công thức này</button>
+                  <button class="btn btn-sm" id="fm-go-clip-quiz">🎯 Tất cả câu cùng clip</button>
+                </div>
+              </div>
+              <video id="fm-video" controls preload="metadata" playsinline></video>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="formula-grid">
-        <div class="formula-list" id="formula-list"></div>
-        <div class="formula-stage" id="formula-stage">
-          <div class="q-badges" style="margin-bottom:8px;">
-            <span class="badge badge-emerald" id="fm-ch-badge">Chương 1</span>
-            <span class="badge badge-gold" id="fm-unit-badge">Đơn vị: tỷ đồng</span>
+      <!-- SUB-TAB 3: CALCULATION-ONLY MULTIPLE CHOICE (SPLIT-SCREEN + SIDE VIDEO) -->
+      <div class="calc-pane" id="calc-pane-calc-mcq">
+        <div class="quiz-toolbar">
+          <div class="filter-group">
+            <select id="cm-chapter">
+              <option value="all">🧮 Tất cả 36 câu Trắc nghiệm Tính toán</option>
+              <option value="1">Chương 1 · Tiền tệ &amp; Cung tiền (6 câu)</option>
+              <option value="2">Chương 2 · Thị trường Tài chính &amp; Trái phiếu (18 câu)</option>
+              <option value="3">Chương 3 · Ngân hàng Thương mại (4 câu)</option>
+              <option value="4">Chương 4 · NHTW, OMO, Số nhân &amp; Fisher (8 câu)</option>
+            </select>
+            <select id="cm-formula" style="max-width:290px;">
+              <option value="all">Tất cả 18 công thức</option>
+            </select>
           </div>
-          <h3 id="fm-title" style="margin:4px 0 6px; font-size:20px;"></h3>
-          <div class="formula-box" id="fm-formula"></div>
-          <div id="fm-prompt" style="font-size:15.5px; font-weight:700; line-height:1.55;"></div>
-
-          <div class="formula-input-row">
-            <input type="number" step="any" id="fm-input" placeholder="Nhập kết quả..." />
-            <span id="fm-unit-inline" style="font-weight:800; color:var(--text-muted);"></span>
-            <button class="btn btn-emerald" id="fm-check-btn">✔ Kiểm tra</button>
-            <button class="btn btn-warn" id="fm-show-sol-btn">👁 Xem lời giải</button>
-            <button class="btn" id="fm-regen-btn">🎲 Đổi số mới</button>
+          <div class="filter-group">
+            <button class="btn btn-sm" id="cm-shuffle">🔀 Trộn đề tính toán</button>
+            <button class="btn btn-sm" id="cm-reset">↺ Làm lại lượt này</button>
           </div>
+        </div>
 
-          <div class="explain-box" id="fm-feedback">
-            <div class="explain-title" id="fm-feedback-title"></div>
-            <div id="fm-feedback-steps"></div>
-          </div>
+        <div class="quiz-split">
+          <div>
+            <div class="quiz-card">
+              <div class="q-header">
+                <div class="q-badges">
+                  <span class="badge badge-emerald" id="cm-idx-badge">Câu 1 / 36</span>
+                  <span class="badge badge-blue" id="cm-ch-badge">Chương 1</span>
+                  <span class="badge badge-gold" id="cm-diff-badge">Cơ bản</span>
+                </div>
+                <span style="font-size:12.5px; font-weight:800; color:var(--emerald-dark);" id="cm-score-badge">Đúng: 0</span>
+              </div>
+              <div style="font-size:12.5px; color:var(--text-muted); font-weight:700;" id="cm-section"></div>
+              <div class="q-text" id="cm-question"></div>
+              <div class="options-list" id="cm-options"></div>
 
-          <div class="formula-video-box">
-            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-              <strong style="font-size:14px; color:var(--emerald-dark);" id="fm-clip-label">🎬 Clip giảng công thức này:</strong>
-              <button class="btn btn-sm" id="fm-go-clip-quiz">📝 Làm trắc nghiệm mục này</button>
+              <div class="q-assist-row">
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                  <button class="btn btn-warn btn-sm" id="cm-btn-hint">💡 Gợi ý công thức (chưa lộ đáp án)</button>
+                  <button class="btn btn-sm" id="cm-btn-unsure">❓ Không nhớ — Mở video giải thích</button>
+                </div>
+                <button class="btn btn-sm" id="cm-btn-retry" style="display:none;">↻ Làm lại câu này</button>
+              </div>
+
+              <div class="explain-box" id="cm-hint-box">
+                <div class="explain-title">💡 Công thức cần dùng cho câu này:</div>
+                <div class="formula-box" id="cm-hint-formula" style="margin:6px 0 0; font-size:13.5px;"></div>
+              </div>
+
+              <div class="explain-box" id="cm-explain">
+                <div class="explain-title" id="cm-explain-title"></div>
+                <div id="cm-explain-body"></div>
+              </div>
+
+              <div class="q-nav-footer">
+                <button class="btn" id="cm-prev">← Câu trước</button>
+                <button class="btn btn-emerald" id="cm-next">Câu tiếp theo →</button>
+              </div>
             </div>
-            <video id="fm-video" controls preload="metadata" playsinline></video>
+
+            <div class="palette-card">
+              <strong style="font-size:13.5px;">📋 Danh sách câu trắc nghiệm tính toán:</strong>
+              <div class="palette-grid" id="cm-palette"></div>
+            </div>
+          </div>
+
+          <!-- STICKY VIDEO PANEL FOR CALCULATION MCQS -->
+          <aside class="video-panel" id="cm-video-panel">
+            <div class="vp-header">
+              <div class="vp-header-title" id="cm-vp-title">🎬 Clip Giảng Công Thức Câu Này</div>
+              <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff;" id="cm-vp-dur">01:00</span>
+            </div>
+            <div class="vp-body">
+              <div class="vp-location-card">
+                <div class="vp-loc-source" id="cm-vp-source"></div>
+                <div class="vp-loc-clip" id="cm-vp-clip"></div>
+                <div class="vp-loc-time" id="cm-vp-time"></div>
+              </div>
+              <div class="vp-player-wrap">
+                <video id="cm-video" controls preload="auto" playsinline></video>
+              </div>
+              <div class="vp-controls">
+                <button class="btn btn-emerald btn-sm" id="cm-vp-play" type="button">▶ Phát clip giải thích</button>
+                <button class="btn btn-sm" id="cm-vp-drill-form" type="button">🧮 Đổi số luyện thêm dạng này</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- SUB-TAB 4: RAPID FORMULA RECOGNITION DRILL -->
+      <div class="calc-pane" id="calc-pane-recognize">
+        <div class="quiz-card" style="max-width:860px; margin:0 auto;">
+          <div class="q-header">
+            <div class="q-badges">
+              <span class="badge badge-emerald" id="fq-idx">Thử thách 1 / 18</span>
+              <span class="badge badge-blue" id="fq-ch">Chương 1</span>
+              <span class="badge badge-gold" id="fq-score">Đúng: 0 / 0</span>
+            </div>
+            <button class="btn btn-sm" id="fq-shuffle">🔀 Trộn 18 câu</button>
+          </div>
+          <div style="font-size:13px; color:var(--text-muted); font-weight:700; margin-bottom:4px;">
+            ⚡ ĐỌC ĐỀ BÀI VÀ CHỌN NGAY CÔNG THỨC CHÍNH XÁC (TRÁNH CÁC BẪY CÔNG THỨC GIỐNG NHAU!):
+          </div>
+          <div class="q-text" id="fq-scenario"></div>
+          <div class="options-list" id="fq-options"></div>
+          <div class="explain-box" id="fq-explain">
+            <div class="explain-title" id="fq-explain-title"></div>
+            <div id="fq-explain-body"></div>
+          </div>
+          <div class="q-nav-footer">
+            <button class="btn" id="fq-prev">← Câu trước</button>
+            <button class="btn btn-sm" id="fq-watch-clip">🎬 Xem clip giảng công thức này</button>
+            <button class="btn btn-emerald" id="fq-next">Câu tiếp theo →</button>
           </div>
         </div>
       </div>
@@ -756,6 +929,7 @@ D. Thương phiếu"></textarea>
   <script src="./data/questions_ch1_ch2_ch3.js"></script>
   <script src="./data/questions_ch4_ch5_ch6.js"></script>
   <script src="./data/questions_web_bonus.js"></script>
-  <script src="./app.js?v=2"></script>
+  <script src="./data/calc_studio_data.js?v=3"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>

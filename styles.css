@@ -610,17 +610,147 @@ select:focus, input:focus, textarea:focus { outline: 2px solid rgba(15, 98, 71, 
   box-shadow: var(--shadow-sm);
 }
 
+/* ---------- CALCULATION STUDIO (4 SUB-TABS) ---------- */
+.calc-hero-bar {
+  background: linear-gradient(120deg, #0d4a36, #146a4d);
+  color: #fff;
+  border-radius: 18px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.calc-hero-bar h2 { margin: 0 0 4px; font-size: 20px; }
+.calc-hero-bar p { margin: 0; font-size: 13.5px; color: #d8efe6; }
+.calc-subtabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 8px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.calc-subtab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 800;
+  font-size: 13.5px;
+  padding: 9px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.calc-subtab:hover { background: var(--emerald-light); color: var(--emerald-dark); }
+.calc-subtab.active { background: var(--emerald); color: #fff; box-shadow: 0 4px 12px rgba(15, 98, 71, 0.22); }
+.calc-pane { display: none; }
+.calc-pane.active { display: block; animation: fadeIn 0.18s ease; }
+
+.handbook-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.hb-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hb-card.hot { border-color: #f59e0b; }
+.hb-formula-box {
+  background: #10261e;
+  color: var(--gold);
+  font-family: "Consolas", "Courier New", monospace;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 11px 14px;
+  border-radius: 11px;
+  line-height: 1.45;
+  position: relative;
+  transition: filter 0.2s ease;
+}
+.hb-formula-box.masked {
+  filter: blur(7px);
+  user-select: none;
+  cursor: pointer;
+}
+.hb-vars {
+  display: grid;
+  gap: 5px;
+  font-size: 12.8px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+.hb-vars strong { color: var(--emerald-dark); }
+.hb-trap {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  font-size: 12.8px;
+  border-radius: 10px;
+  padding: 9px 12px;
+  line-height: 1.45;
+}
+.hb-example {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.hb-example summary {
+  cursor: pointer;
+  font-weight: 800;
+  color: var(--emerald-dark);
+  list-style: none;
+}
+.hb-example summary::-webkit-details-marker { display: none; }
+.hb-example-body { margin-top: 8px; line-height: 1.55; }
+.calc-keyline {
+  background: #1e293b;
+  color: #fde68a;
+  font-family: "Consolas", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 11px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
 /* ---------- FORMULA TRAINER ---------- */
-.formula-grid { display: grid; grid-template-columns: 310px 1fr; gap: 18px; align-items: start; }
-.formula-list { display: grid; gap: 8px; }
+.formula-grid { display: grid; grid-template-columns: 330px 1fr; gap: 18px; align-items: start; }
+.formula-list { display: grid; gap: 7px; max-height: 760px; overflow-y: auto; padding-right: 4px; }
 .formula-item {
   text-align: left; width: 100%;
   background: var(--surface); border: 1.5px solid var(--border);
-  border-radius: 12px; padding: 11px 13px; cursor: pointer;
+  border-radius: 12px; padding: 10px 12px; cursor: pointer;
+  transition: all 0.14s ease;
 }
+.formula-item:hover { border-color: var(--emerald); }
 .formula-item.active { border-color: var(--emerald); background: var(--emerald-light); }
-.formula-item strong { display: block; font-size: 13.5px; }
-.formula-item span { font-size: 11.5px; color: var(--text-muted); }
+.formula-item.solved { border-left: 4px solid #16a34a; }
+.formula-item strong { display: block; font-size: 13px; line-height: 1.35; }
+.formula-item span { font-size: 11.2px; color: var(--text-muted); display: block; margin-top: 2px; }
+
+@media (max-width: 1040px) {
+  .handbook-grid { grid-template-columns: 1fr; }
+}
 
 /* ---------- FLASHCARDS ---------- */
 .flashcard-stage {

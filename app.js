@@ -15,13 +15,18 @@
   const CLIPS = Array.isArray(window.TTNH_VIDEO_CLIPS) ? window.TTNH_VIDEO_CLIPS : [];
   const CLIP_MAP = new Map(CLIPS.map((c) => [c.id, c]));
   const CHAPTERS = Array.isArray(window.TTNH_CHAPTERS) ? window.TTNH_CHAPTERS : [];
-  const FORMULAS = Array.isArray(window.TTNH_FORMULA_GENERATORS) ? window.TTNH_FORMULA_GENERATORS : [];
+  const FORMULAS = Array.isArray(window.TTNH_CALC_FORMULAS) && window.TTNH_CALC_FORMULAS.length
+    ? window.TTNH_CALC_FORMULAS
+    : (Array.isArray(window.TTNH_FORMULA_GENERATORS) ? window.TTNH_FORMULA_GENERATORS : []);
+  const CALC_MCQS = Array.isArray(window.TTNH_CALC_MCQS) ? window.TTNH_CALC_MCQS : [];
+  const FORMULA_QUIZ = Array.isArray(window.TTNH_FORMULA_QUIZ) ? window.TTNH_FORMULA_QUIZ : [];
   const FLASHCARDS = Array.isArray(window.TTNH_FLASHCARDS) ? window.TTNH_FLASHCARDS : [];
 
   const BUILTIN_QUESTIONS = [
     ...(Array.isArray(window.TTNH_QUESTIONS_123) ? window.TTNH_QUESTIONS_123 : []),
     ...(Array.isArray(window.TTNH_QUESTIONS_456) ? window.TTNH_QUESTIONS_456 : []),
-    ...(Array.isArray(window.TTNH_QUESTIONS_WEB_BONUS) ? window.TTNH_QUESTIONS_WEB_BONUS : [])
+    ...(Array.isArray(window.TTNH_QUESTIONS_WEB_BONUS) ? window.TTNH_QUESTIONS_WEB_BONUS : []),
+    ...CALC_MCQS
   ];
 
   // ---- Persistent user state ----
@@ -33,6 +38,7 @@
         return {
           records: parsed.records || {},        // { [qid]: { selected: number|null, status: 'correct'|'wrong'|'unsure' } }
           bookmarks: parsed.bookmarks || {},    // { [qid]: true }
+          solvedFormulas: parsed.solvedFormulas || {},
           customQuestions: Array.isArray(parsed.customQuestions) ? parsed.customQuestions : [],
           autoplayOnWrong: !!parsed.autoplayOnWrong,
           playbackSpeed: parsed.playbackSpeed || 1
@@ -42,6 +48,7 @@
     return {
       records: {},
       bookmarks: {},
+      solvedFormulas: {},
       customQuestions: [],
       autoplayOnWrong: false,
       playbackSpeed: 1
@@ -919,19 +926,134 @@
   }
 
   // ============================================================================
-  // 6. RANDOMIZED FORMULA TRAINER
+  // 6. CALCULATION & FORMULA MASTERY STUDIO (4 SUB-TABS)
   // ============================================================================
+  let currentCalcTab = "handbook";
+  let hbMasked = false;
+  let fmMasked = false;
   let currentFormulaIdx = 0;
   let currentFormulaProblem = null;
 
+  const calcMcq = {
+    chapter: "all",
+    formulaId: "all",
+    list: [...CALC_MCQS],
+    index: 0,
+    loadedClip: null
+  };
+
+  const fqState = {
+    list: [...FORMULA_QUIZ],
+    index: 0,
+    answered: {} // { [id]: { selected, ok } }
+  };
+
+  function updateCalcMasteryPill() {
+    const solvedCount = Object.keys(state.solvedFormulas || {}).filter((id) => state.solvedFormulas[id]).length;
+    const pill = document.getElementById("calc-mastery-pill");
+    if (pill) pill.textContent = `Đã giải đúng: ${solvedCount}/${FORMULAS.length} dạng`;
+  }
+
+  function switchCalcTab(tabName) {
+    pauseAllVideos(null);
+    currentCalcTab = tabName;
+    document.querySelectorAll(".calc-subtab").forEach((b) => {
+      b.classList.toggle("active", b.dataset.calcTab === tabName);
+    });
+    document.querySelectorAll(".calc-pane").forEach((p) => {
+      p.classList.toggle("active", p.id === `calc-pane-${tabName}`);
+    });
+    if (tabName === "handbook") renderFormulaHandbook();
+    if (tabName === "drill") {
+      if (!currentFormulaProblem) loadFormulaProblem(0);
+      else renderFormulaList();
+    }
+    if (tabName === "calc-mcq") {
+      calcMcq.loadedClip = null;
+      const cmv = document.getElementById("cm-video");
+      if (cmv) cmv.dataset.loadedClip = "";
+      renderCalcMcq();
+    }
+    if (tabName === "recognize") renderFormulaQuiz();
+  }
+
+  // ---- 6A. Formula Handbook ----
+  function renderFormulaHandbook() {
+    const chVal = document.getElementById("hb-chapter").value;
+    const kw = document.getElementById("hb-search").value.trim().toLowerCase();
+    const hotOnly = document.getElementById("hb-hot-only").checked;
+
+    const filtered = FORMULAS.filter((f) => {
+      if (chVal !== "all" && f.chapter !== Number(chVal)) return false;
+      if (hotOnly && !f.hot) return false;
+      if (kw) {
+        const hay = `${f.title} ${f.formula} ${f.trap || ""} ${(f.vars || []).map((v) => v.sym + " " + v.desc).join(" ")}`.toLowerCase();
+        if (!hay.includes(kw)) return false;
+      }
+      return true;
+    });
+
+    const grid = document.getElementById("hb-grid");
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><h3>Không tìm thấy công thức khớp từ khóa</h3></div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map((f) => {
+      const idx = FORMULAS.indexOf(f);
+      const solved = !!(state.solvedFormulas && state.solvedFormulas[f.id]);
+      const mcqCount = CALC_MCQS.filter((q) => q.formulaId === f.id).length;
+      const ex = f.workedExample;
+      return `
+        <article class="hb-card ${f.hot ? "hot" : ""}">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+            <div class="q-badges">
+              <span class="badge badge-emerald">Chương ${f.chapter}</span>
+              ${f.hot ? `<span class="badge badge-red">🔥 Hay ra thi</span>` : ""}
+              ${solved ? `<span class="badge badge-blue">✅ Đã luyện</span>` : ""}
+            </div>
+            <span style="font-size:11.5px; color:var(--text-muted); font-weight:700;">Đơn vị: ${escapeHtml(f.unit)}</span>
+          </div>
+          <h3 style="margin:0; font-size:16px; line-height:1.35;">${escapeHtml(f.title)}</h3>
+          <div class="hb-formula-box ${hbMasked ? "masked" : ""}" data-unmask-one title="${hbMasked ? "Bấm để soi lại công thức" : ""}">${escapeHtml(f.formula)}</div>
+          ${Array.isArray(f.vars) ? `
+            <div class="hb-vars">
+              ${f.vars.map((v) => `<div><strong>${escapeHtml(v.sym)}:</strong> ${escapeHtml(v.desc)}</div>`).join("")}
+            </div>
+          ` : ""}
+          ${f.trap ? `<div class="hb-trap"><strong>⚠ Mẹo nhớ &amp; Bẫy thi:</strong> ${escapeHtml(f.trap)}</div>` : ""}
+          ${ex ? `
+            <details class="hb-example">
+              <summary>📖 Ví dụ mẫu có lời giải (${escapeHtml(ex.result)}) — bấm để xem từng bước ▾</summary>
+              <div class="hb-example-body">
+                <div style="font-weight:700; margin-bottom:6px;">Đề: ${escapeHtml(ex.prompt)}</div>
+                ${ex.steps.map((s) => `<div>• ${escapeHtml(s)}</div>`).join("")}
+                <div style="margin-top:6px; font-weight:900; color:var(--emerald-dark);">➔ Đáp số: ${escapeHtml(ex.result)}</div>
+              </div>
+            </details>
+          ` : ""}
+          <div style="display:flex; gap:7px; flex-wrap:wrap; margin-top:auto;">
+            <button class="btn btn-emerald btn-sm" data-hb-drill="${idx}">🧮 Bấm máy đổi số</button>
+            ${mcqCount > 0 ? `<button class="btn btn-warn btn-sm" data-hb-mcq="${f.id}">📝 Trắc nghiệm (${mcqCount} câu)</button>` : ""}
+            <button class="btn btn-sm" data-hb-clip="${f.clipId}" data-hb-title="${escapeHtml(f.title)}">🎬 Xem clip</button>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  // ---- 6B. Randomized Formula Drill (18 forms) ----
   function renderFormulaList() {
     const listEl = document.getElementById("formula-list");
-    listEl.innerHTML = FORMULAS.map((f, idx) => `
-      <button class="formula-item ${idx === currentFormulaIdx ? "active" : ""}" data-fm-idx="${idx}">
-        <strong>${idx + 1}. ${escapeHtml(f.title)}</strong>
-        <span>Chương ${f.chapter} · ${escapeHtml(f.formula)}</span>
-      </button>
-    `).join("");
+    listEl.innerHTML = FORMULAS.map((f, idx) => {
+      const solved = !!(state.solvedFormulas && state.solvedFormulas[f.id]);
+      return `
+        <button class="formula-item ${idx === currentFormulaIdx ? "active" : ""} ${solved ? "solved" : ""}" data-fm-idx="${idx}">
+          <strong>${solved ? "✅ " : ""}${escapeHtml(f.title)}</strong>
+          <span>Chương ${f.chapter}${f.hot ? " · 🔥 Hay thi" : ""} · ${escapeHtml(f.unit)}</span>
+        </button>
+      `;
+    }).join("");
   }
 
   function loadFormulaProblem(idx) {
@@ -943,8 +1065,43 @@
     renderFormulaList();
     document.getElementById("fm-ch-badge").textContent = `Chương ${f.chapter}`;
     document.getElementById("fm-unit-badge").textContent = `Đơn vị: ${f.unit}`;
+    document.getElementById("fm-hot-badge").style.display = f.hot ? "inline-flex" : "none";
     document.getElementById("fm-title").textContent = f.title;
-    document.getElementById("fm-formula").textContent = f.formula;
+
+    const fBox = document.getElementById("fm-formula");
+    fBox.textContent = f.formula;
+    fBox.classList.toggle("masked", fmMasked);
+
+    const varsEl = document.getElementById("fm-vars");
+    if (Array.isArray(f.vars) && f.vars.length) {
+      varsEl.style.display = "grid";
+      varsEl.innerHTML = f.vars.map((v) => `<div><strong>${escapeHtml(v.sym)}:</strong> ${escapeHtml(v.desc)}</div>`).join("");
+    } else {
+      varsEl.style.display = "none";
+    }
+
+    const trapEl = document.getElementById("fm-trap");
+    if (f.trap) {
+      trapEl.style.display = "block";
+      trapEl.innerHTML = `<strong>⚠ Mẹo nhớ &amp; Bẫy thi:</strong> ${escapeHtml(f.trap)}`;
+    } else {
+      trapEl.style.display = "none";
+    }
+
+    const exWrap = document.getElementById("fm-worked-example");
+    const exBody = document.getElementById("fm-worked-body");
+    if (f.workedExample) {
+      exWrap.style.display = "block";
+      exWrap.open = false;
+      exBody.innerHTML = `
+        <div style="font-weight:700; margin-bottom:6px;">Đề mẫu: ${escapeHtml(f.workedExample.prompt)}</div>
+        ${f.workedExample.steps.map((s) => `<div>• ${escapeHtml(s)}</div>`).join("")}
+        <div style="margin-top:6px; font-weight:900; color:var(--emerald-dark);">➔ Đáp số mẫu: ${escapeHtml(f.workedExample.result)}</div>
+      `;
+    } else {
+      exWrap.style.display = "none";
+    }
+
     document.getElementById("fm-prompt").textContent = currentFormulaProblem.prompt;
     document.getElementById("fm-unit-inline").textContent = f.unit;
 
@@ -953,24 +1110,180 @@
     const fb = document.getElementById("fm-feedback");
     fb.classList.remove("show", "is-correct", "is-wrong", "is-hint");
 
+    document.getElementById("fm-go-calc-mcq").dataset.hbMcq = f.id;
+
     const clip = getClip(f.clipId);
     const v = document.getElementById("fm-video");
     if (clip) {
       document.getElementById("fm-clip-label").textContent =
         `🎬 Clip giảng công thức này: ${clip.title} (${clip.timeRange})`;
-      if (v.dataset.clipId !== clip.id) {
+      if (currentView === "formulas" && currentCalcTab === "drill") {
+        bindVideoSource(v, clip, v.dataset.loadedClip !== clip.id);
+      } else {
         v.poster = `./thumbs/${clip.id}.jpg`;
-        v.src = clip.file;
-        v.dataset.clipId = clip.id;
-        v.load();
       }
       document.getElementById("fm-go-clip-quiz").dataset.drillClip = clip.id;
     }
   }
 
+  // ---- 6C. Calculation-Only Multiple Choice (36 questions + side video) ----
+  function populateCalcMcqFormulas() {
+    const sel = document.getElementById("cm-formula");
+    if (!sel) return;
+    const ch = calcMcq.chapter;
+    const matching = FORMULAS.filter((f) => ch === "all" || f.chapter === Number(ch));
+    sel.innerHTML = `<option value="all">Tất cả công thức (${matching.length} dạng)</option>` +
+      matching.map((f) => `<option value="${f.id}">${escapeHtml(f.title)}</option>`).join("");
+    if (matching.some((f) => f.id === calcMcq.formulaId)) sel.value = calcMcq.formulaId;
+    else { sel.value = "all"; calcMcq.formulaId = "all"; }
+  }
+
+  function applyCalcMcqFilter(resetIdx = true) {
+    calcMcq.list = CALC_MCQS.filter((q) => {
+      if (calcMcq.chapter !== "all" && q.chapter !== Number(calcMcq.chapter)) return false;
+      if (calcMcq.formulaId !== "all" && q.formulaId !== calcMcq.formulaId) return false;
+      return true;
+    });
+    if (resetIdx || calcMcq.index >= calcMcq.list.length) calcMcq.index = 0;
+    renderCalcMcq();
+  }
+
+  function renderCalcMcq() {
+    if (!calcMcq.list.length) return;
+    const q = calcMcq.list[calcMcq.index];
+    const rec = state.records[q.id];
+    const isAnswered = rec && (rec.status === "correct" || rec.status === "wrong");
+    const okCount = calcMcq.list.filter((item) => state.records[item.id]?.status === "correct").length;
+
+    document.getElementById("cm-idx-badge").textContent = `Câu ${calcMcq.index + 1} / ${calcMcq.list.length}`;
+    document.getElementById("cm-ch-badge").textContent = `Chương ${q.chapter}`;
+    document.getElementById("cm-diff-badge").textContent = q.difficulty || "Cơ bản";
+    document.getElementById("cm-score-badge").textContent = `Đã làm đúng: ${okCount}/${calcMcq.list.length}`;
+    document.getElementById("cm-section").textContent = q.section || "";
+    document.getElementById("cm-question").textContent = q.question;
+
+    document.getElementById("cm-options").innerHTML = q.options.map((opt, idx) => {
+      let cls = "opt-btn";
+      if (isAnswered) {
+        if (idx === q.answer) cls += " correct";
+        else if (idx === rec.selected && rec.selected !== q.answer) cls += " wrong";
+      }
+      return `
+        <button class="${cls}" data-cm-opt="${idx}" ${isAnswered ? "disabled" : ""}>
+          <span class="opt-key">${LETTERS[idx]}</span>
+          <span>${escapeHtml(opt)}</span>
+        </button>
+      `;
+    }).join("");
+
+    document.getElementById("cm-btn-retry").style.display = isAnswered ? "inline-flex" : "none";
+    document.getElementById("cm-hint-box").classList.remove("show", "is-hint");
+    document.getElementById("cm-hint-formula").textContent = q.formulaHint || "";
+
+    const expBox = document.getElementById("cm-explain");
+    const expTitle = document.getElementById("cm-explain-title");
+    const expBody = document.getElementById("cm-explain-body");
+    expBox.classList.remove("show", "is-correct", "is-wrong", "is-hint");
+    if (isAnswered) {
+      expBox.classList.add("show", rec.status === "correct" ? "is-correct" : "is-wrong");
+      expTitle.textContent = rec.status === "correct"
+        ? `✅ Bấm máy chuẩn xác! Đáp án ${LETTERS[q.answer]}.`
+        : `❌ Sai mất rồi — Đáp án đúng là ${LETTERS[q.answer]}. Xem cách thay số và clip bên phải nhé!`;
+      expBody.innerHTML = `
+        <div class="calc-keyline" style="margin:4px 0 8px;">Công thức: ${escapeHtml(q.formulaHint || "")}</div>
+        <div>${escapeHtml(q.explanation)}</div>
+      `;
+    }
+
+    document.getElementById("cm-prev").disabled = calcMcq.index === 0;
+    document.getElementById("cm-next").textContent =
+      calcMcq.index < calcMcq.list.length - 1 ? "Câu tiếp theo →" : "↻ Quay về câu 1";
+
+    document.getElementById("cm-palette").innerHTML = calcMcq.list.map((item, i) => {
+      const r = state.records[item.id];
+      let cls = "pal-btn";
+      if (i === calcMcq.index) cls += " cur";
+      else if (r?.status === "correct") cls += " ok";
+      else if (r?.status === "wrong") cls += " bad";
+      else if (r?.status === "unsure") cls += " unsure";
+      return `<button class="${cls}" data-cm-pal="${i}">${i + 1}</button>`;
+    }).join("");
+
+    // Update sticky calculation side video
+    const panel = document.getElementById("cm-video-panel");
+    const clip = getClip(q.clipId);
+    const v = document.getElementById("cm-video");
+    panel.classList.remove("wrong-alert", "attention");
+    if (isAnswered && rec.status === "wrong") {
+      panel.classList.add("wrong-alert");
+      document.getElementById("cm-vp-title").textContent = "🚨 Làm sai — Xem ngay clip giảng công thức!";
+    } else {
+      document.getElementById("cm-vp-title").textContent = "🎬 Clip Giảng Công Thức Câu Này";
+    }
+    if (clip) {
+      document.getElementById("cm-vp-dur").textContent = formatDuration(clip.duration);
+      document.getElementById("cm-vp-source").textContent = `📺 ${clip.sourceLabel}`;
+      document.getElementById("cm-vp-clip").textContent = clip.title;
+      document.getElementById("cm-vp-time").textContent = `⏱ Mốc video gốc: ${clip.timeRange} (${formatDuration(clip.duration)})`;
+      if (currentView === "formulas" && currentCalcTab === "calc-mcq") {
+        if (calcMcq.loadedClip !== clip.id) {
+          bindVideoSource(v, clip, true);
+          calcMcq.loadedClip = clip.id;
+        }
+      } else {
+        v.poster = `./thumbs/${clip.id}.jpg`;
+      }
+    }
+    document.getElementById("cm-vp-drill-form").dataset.cmFormId = q.formulaId || "";
+    updateGlobalBadges();
+  }
+
+  // ---- 6D. Rapid Formula Recognition Drill (18 questions) ----
+  function renderFormulaQuiz() {
+    if (!fqState.list.length) return;
+    const item = fqState.list[fqState.index];
+    const ansRec = fqState.answered[item.id];
+    const totalAns = Object.keys(fqState.answered).length;
+    const totalOk = Object.values(fqState.answered).filter((x) => x.ok).length;
+
+    document.getElementById("fq-idx").textContent = `Thử thách ${fqState.index + 1} / ${fqState.list.length}`;
+    document.getElementById("fq-ch").textContent = `Chương ${item.chapter}`;
+    document.getElementById("fq-score").textContent = `Đúng: ${totalOk} / ${totalAns}`;
+    document.getElementById("fq-scenario").textContent = item.scenario;
+
+    document.getElementById("fq-options").innerHTML = item.options.map((opt, idx) => {
+      let cls = "opt-btn";
+      if (ansRec) {
+        if (idx === item.answer) cls += " correct";
+        else if (idx === ansRec.selected && idx !== item.answer) cls += " wrong";
+      }
+      return `
+        <button class="${cls}" data-fq-opt="${idx}" ${ansRec ? "disabled" : ""} style="font-family:'Consolas','Segoe UI',monospace; font-size:14px;">
+          <span class="opt-key">${LETTERS[idx]}</span>
+          <span>${escapeHtml(opt)}</span>
+        </button>
+      `;
+    }).join("");
+
+    const expBox = document.getElementById("fq-explain");
+    expBox.classList.remove("show", "is-correct", "is-wrong");
+    if (ansRec) {
+      expBox.classList.add("show", ansRec.ok ? "is-correct" : "is-wrong");
+      document.getElementById("fq-explain-title").textContent = ansRec.ok
+        ? `✅ Nhận diện siêu chuẩn! Công thức đúng là ${LETTERS[item.answer]}.`
+        : `❌ Nhầm bẫy rồi! Công thức đúng là ${LETTERS[item.answer]}.`;
+      document.getElementById("fq-explain-body").textContent = item.why;
+    }
+
+    document.getElementById("fq-prev").disabled = fqState.index === 0;
+    document.getElementById("fq-next").textContent =
+      fqState.index < fqState.list.length - 1 ? "Câu tiếp theo →" : "↻ Quay về câu 1";
+  }
+
   function renderFormulaTrainer() {
-    if (!currentFormulaProblem) loadFormulaProblem(0);
-    else renderFormulaList();
+    updateCalcMasteryPill();
+    populateCalcMcqFormulas();
+    switchCalcTab(currentCalcTab);
   }
 
   // ============================================================================
@@ -1211,6 +1524,10 @@
 
     // Hero buttons
     document.getElementById("hero-start-practice").addEventListener("click", () => openPracticeWithFilter({}));
+    document.getElementById("hero-open-calc").addEventListener("click", () => {
+      currentCalcTab = "handbook";
+      switchView("formulas");
+    });
     document.getElementById("hero-start-exam").addEventListener("click", () => switchView("exam"));
     document.getElementById("hero-open-videos").addEventListener("click", () => switchView("videos"));
     document.getElementById("home-go-wrong").addEventListener("click", () => switchView("wrong"));
@@ -1235,8 +1552,8 @@
         document.getElementById("vlib-chapter").value = String(ch);
         switchView("videos");
       } else if (act === "formula-ch") {
-        const idx = FORMULAS.findIndex((f) => f.chapter === ch);
-        loadFormulaProblem(idx >= 0 ? idx : 0);
+        document.getElementById("hb-chapter").value = String(ch);
+        currentCalcTab = "handbook";
         switchView("formulas");
       }
     });
@@ -1485,12 +1802,63 @@
     document.getElementById("vlib-chapter").addEventListener("change", renderVideoLibrary);
     document.getElementById("vlib-search").addEventListener("input", renderVideoLibrary);
 
-    // Formula Trainer
+    // Calculation & Formula Mastery Studio (4 Sub-tabs)
+    document.getElementById("calc-subtabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".calc-subtab");
+      if (btn) switchCalcTab(btn.dataset.calcTab);
+    });
+
+    // 6A. Handbook events
+    document.getElementById("hb-chapter").addEventListener("change", renderFormulaHandbook);
+    document.getElementById("hb-search").addEventListener("input", renderFormulaHandbook);
+    document.getElementById("hb-hot-only").addEventListener("change", renderFormulaHandbook);
+    document.getElementById("hb-toggle-mask").addEventListener("click", (e) => {
+      hbMasked = !hbMasked;
+      e.target.textContent = hbMasked ? "👁 Hiện lại tất cả công thức" : "🙈 Ẩn công thức để tự nhớ";
+      renderFormulaHandbook();
+    });
+    document.getElementById("hb-grid").addEventListener("click", (e) => {
+      const unm = e.target.closest("[data-unmask-one]");
+      if (unm && unm.classList.contains("masked")) {
+        unm.classList.remove("masked");
+        return;
+      }
+      const drillBtn = e.target.closest("[data-hb-drill]");
+      if (drillBtn) {
+        loadFormulaProblem(Number(drillBtn.dataset.hbDrill));
+        switchCalcTab("drill");
+        return;
+      }
+      const mcqBtn = e.target.closest("[data-hb-mcq]");
+      if (mcqBtn) {
+        calcMcq.chapter = "all";
+        calcMcq.formulaId = mcqBtn.dataset.hbMcq;
+        document.getElementById("cm-chapter").value = "all";
+        populateCalcMcqFormulas();
+        applyCalcMcqFilter(true);
+        switchCalcTab("calc-mcq");
+        return;
+      }
+      const clipBtn = e.target.closest("[data-hb-clip]");
+      if (clipBtn) {
+        openQuickClipModal(clipBtn.dataset.hbClip, `🎬 ${clipBtn.dataset.hbTitle}`);
+      }
+    });
+
+    // 6B. Formula Drill events
     document.getElementById("formula-list").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-fm-idx]");
       if (btn) loadFormulaProblem(Number(btn.dataset.fmIdx));
     });
+    document.getElementById("fm-mask-toggle").addEventListener("click", (e) => {
+      fmMasked = !fmMasked;
+      e.target.textContent = fmMasked ? "👁 Hiện công thức" : "🙈 Ẩn công thức để tự nhẩm";
+      document.getElementById("fm-formula").classList.toggle("masked", fmMasked);
+    });
     document.getElementById("fm-regen-btn").addEventListener("click", () => loadFormulaProblem(currentFormulaIdx));
+    document.getElementById("fm-input").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") document.getElementById("fm-check-btn").click();
+    });
     document.getElementById("fm-check-btn").addEventListener("click", () => {
       const val = parseFloat(document.getElementById("fm-input").value);
       const fb = document.getElementById("fm-feedback");
@@ -1506,17 +1874,149 @@
       const ok = Math.abs(val - currentFormulaProblem.answer) <= currentFormulaProblem.tolerance;
       fb.classList.add("show", ok ? "is-correct" : "is-wrong");
       title.textContent = ok
-        ? `✅ Chính xác! Đáp số là ${currentFormulaProblem.answer}.`
-        : `❌ Chưa đúng rồi! Đáp số đúng là ${currentFormulaProblem.answer}. Xem từng bước giải & video bên dưới nhé:`;
-      stepsEl.innerHTML = currentFormulaProblem.steps.map((s) => `<div style="margin-top:4px;">• ${escapeHtml(s)}</div>`).join("");
+        ? `✅ Chính xác tuyệt đối! Đáp số là ${currentFormulaProblem.answer}.`
+        : `❌ Chưa khớp rồi! Đáp số đúng là ${currentFormulaProblem.answer}. Xem từng bước bấm máy bên dưới:`;
+      const calcHtml = currentFormulaProblem.calcLine
+        ? `<div class="calc-keyline">🖩 Bấm máy: ${escapeHtml(currentFormulaProblem.calcLine)}</div>` : "";
+      stepsEl.innerHTML = currentFormulaProblem.steps.map((s) => `<div style="margin-top:4px;">• ${escapeHtml(s)}</div>`).join("") + calcHtml;
+      if (ok) {
+        const f = FORMULAS[currentFormulaIdx];
+        if (f) {
+          state.solvedFormulas[f.id] = true;
+          saveState();
+          renderFormulaList();
+          updateCalcMasteryPill();
+        }
+      }
     });
     document.getElementById("fm-show-sol-btn").addEventListener("click", () => {
       const fb = document.getElementById("fm-feedback");
       fb.classList.remove("is-correct", "is-wrong");
       fb.classList.add("show", "is-hint");
       document.getElementById("fm-feedback-title").textContent = `💡 Lời giải chi tiết (Đáp số: ${currentFormulaProblem.answer}):`;
+      const calcHtml = currentFormulaProblem.calcLine
+        ? `<div class="calc-keyline">🖩 Bấm máy: ${escapeHtml(currentFormulaProblem.calcLine)}</div>` : "";
       document.getElementById("fm-feedback-steps").innerHTML =
-        currentFormulaProblem.steps.map((s) => `<div style="margin-top:4px;">• ${escapeHtml(s)}</div>`).join("");
+        currentFormulaProblem.steps.map((s) => `<div style="margin-top:4px;">• ${escapeHtml(s)}</div>`).join("") + calcHtml;
+    });
+    document.getElementById("fm-go-calc-mcq").addEventListener("click", (e) => {
+      const fid = e.target.dataset.hbMcq;
+      if (!fid) return;
+      calcMcq.chapter = "all";
+      calcMcq.formulaId = fid;
+      document.getElementById("cm-chapter").value = "all";
+      populateCalcMcqFormulas();
+      applyCalcMcqFilter(true);
+      switchCalcTab("calc-mcq");
+    });
+
+    // 6C. Calculation-Only MCQ events
+    document.getElementById("cm-chapter").addEventListener("change", (e) => {
+      calcMcq.chapter = e.target.value;
+      populateCalcMcqFormulas();
+      applyCalcMcqFilter(true);
+    });
+    document.getElementById("cm-formula").addEventListener("change", (e) => {
+      calcMcq.formulaId = e.target.value;
+      applyCalcMcqFilter(true);
+    });
+    document.getElementById("cm-shuffle").addEventListener("click", () => {
+      calcMcq.list = shuffleArr(calcMcq.list);
+      calcMcq.index = 0;
+      renderCalcMcq();
+      showToast("🔀 Đã trộn thứ tự câu trắc nghiệm tính toán!");
+    });
+    document.getElementById("cm-reset").addEventListener("click", () => {
+      calcMcq.list.forEach((q) => { delete state.records[q.id]; });
+      saveState();
+      calcMcq.index = 0;
+      renderCalcMcq();
+    });
+    document.getElementById("cm-options").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-cm-opt]");
+      if (!btn || btn.disabled) return;
+      const q = calcMcq.list[calcMcq.index];
+      const idx = Number(btn.dataset.cmOpt);
+      const ok = idx === q.answer;
+      state.records[q.id] = { selected: idx, status: ok ? "correct" : "wrong" };
+      saveState();
+      renderCalcMcq();
+      if (!ok) {
+        const clip = getClip(q.clipId);
+        if (clip && state.autoplayOnWrong) safePlayVideo(document.getElementById("cm-video"), clip, { fromStart: true });
+        showToast("🚨 Bấm sai rồi — Xem công thức & clip bài giảng bên phải nhé!");
+      }
+    });
+    document.getElementById("cm-btn-hint").addEventListener("click", () => {
+      const box = document.getElementById("cm-hint-box");
+      box.classList.add("show", "is-hint");
+    });
+    document.getElementById("cm-btn-unsure").addEventListener("click", () => {
+      const q = calcMcq.list[calcMcq.index];
+      if (!q) return;
+      if (!state.records[q.id] || state.records[q.id].status === "unsure") {
+        state.records[q.id] = { selected: null, status: "unsure" };
+        saveState();
+      }
+      renderCalcMcq();
+      const clip = getClip(q.clipId);
+      if (clip) safePlayVideo(document.getElementById("cm-video"), clip, { fromStart: true });
+    });
+    document.getElementById("cm-btn-retry").addEventListener("click", () => {
+      const q = calcMcq.list[calcMcq.index];
+      if (!q) return;
+      delete state.records[q.id];
+      saveState();
+      renderCalcMcq();
+    });
+    document.getElementById("cm-prev").addEventListener("click", () => {
+      if (calcMcq.index > 0) { calcMcq.index--; renderCalcMcq(); }
+    });
+    document.getElementById("cm-next").addEventListener("click", () => {
+      calcMcq.index = calcMcq.index < calcMcq.list.length - 1 ? calcMcq.index + 1 : 0;
+      renderCalcMcq();
+    });
+    document.getElementById("cm-palette").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-cm-pal]");
+      if (btn) { calcMcq.index = Number(btn.dataset.cmPal); renderCalcMcq(); }
+    });
+    document.getElementById("cm-vp-play").addEventListener("click", () => {
+      const q = calcMcq.list[calcMcq.index];
+      const clip = q ? getClip(q.clipId) : null;
+      if (clip) safePlayVideo(document.getElementById("cm-video"), clip, { fromStart: false });
+    });
+    document.getElementById("cm-vp-drill-form").addEventListener("click", (e) => {
+      const fid = e.target.dataset.cmFormId;
+      const idx = FORMULAS.findIndex((f) => f.id === fid);
+      loadFormulaProblem(idx >= 0 ? idx : 0);
+      switchCalcTab("drill");
+    });
+
+    // 6D. Formula Recognition Drill events
+    document.getElementById("fq-options").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-fq-opt]");
+      if (!btn || btn.disabled) return;
+      const item = fqState.list[fqState.index];
+      const idx = Number(btn.dataset.fqOpt);
+      fqState.answered[item.id] = { selected: idx, ok: idx === item.answer };
+      renderFormulaQuiz();
+    });
+    document.getElementById("fq-prev").addEventListener("click", () => {
+      if (fqState.index > 0) { fqState.index--; renderFormulaQuiz(); }
+    });
+    document.getElementById("fq-next").addEventListener("click", () => {
+      fqState.index = fqState.index < fqState.list.length - 1 ? fqState.index + 1 : 0;
+      renderFormulaQuiz();
+    });
+    document.getElementById("fq-shuffle").addEventListener("click", () => {
+      fqState.list = shuffleArr(FORMULA_QUIZ);
+      fqState.index = 0;
+      fqState.answered = {};
+      renderFormulaQuiz();
+    });
+    document.getElementById("fq-watch-clip").addEventListener("click", () => {
+      const item = fqState.list[fqState.index];
+      if (item) openQuickClipModal(item.clipId, `🎬 Clip giảng công thức Chương ${item.chapter}`);
     });
 
     // Flashcards

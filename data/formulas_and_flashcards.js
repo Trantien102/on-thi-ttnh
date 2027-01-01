@@ -52,7 +52,7 @@ window.TTNH_CHAPTERS = [
     icon: "🏦",
     color: "#0369a1",
     bg: "#e0f2fe",
-    hasFormula: false,
+    hasFormula: true,
     summaryPoints: [
       { k: "Bản chất & 4 Loại hình NH", v: "Doanh nghiệp kinh doanh tiền tệ (nhận tiền gửi, cấp tín dụng, thanh toán), lợi nhuận từ chênh lệch lãi suất. 4 loại: NHTM (Cổ phần & TNHH), NH Đầu tư (IPO, M&A), NH Chuyên doanh (SME/cá nhân giàu), NH Đa năng.", clipId: "ch3_00" },
       { k: "5 Chức năng & 4 Vai trò", v: "3 Vi mô: Trung gian tín dụng (quan trọng nhất), Trung gian thanh toán, Trung gian đầu tư. 2 Vĩ mô đặc biệt: TẠO TIỀN (bút tệ, rr thấp → tạo tiền nhiều) & TRUYỀN DẪN CSTT.", clipId: "ch3_01" },
