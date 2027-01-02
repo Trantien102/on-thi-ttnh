@@ -1,4 +1,4 @@
-// Câu hỏi Chương 1–3 — bám sát 100% nội dung giáo án
+// Câu hỏi Chương 1–3 — chuẩn 100% giáo án, đã khử trùng lặp
 window.TTNH_QUESTIONS_123 = [
   {
     "id": "ch1_q01",
@@ -40,28 +40,6 @@ window.TTNH_QUESTIONS_123 = [
       "Frederic Mishkin",
       "định nghĩa tiền tệ",
       "thanh toán"
-    ]
-  },
-  {
-    "id": "ch1_q03",
-    "chapter": 1,
-    "clipId": "ch1_00",
-    "section": "1.1 Khái niệm Tiền tệ (Marx vs Mishkin) & Giá trị Tài sản thuần",
-    "difficulty": "Trung bình",
-    "question": "Khi phân biệt 3 khái niệm Tiền (Money), Thu nhập (Income) và Của cải (Wealth), nhận định nào sau đây là ĐÚNG?",
-    "options": [
-      "Thu nhập là lượng tồn kho tại một thời điểm, Của cải là dòng chảy theo thời gian, còn Tiền chỉ gồm tiền giấy và tiền xu",
-      "Tiền và Thu nhập là hai khái niệm hoàn toàn đồng nhất vì đều phản ánh dòng chảy thu về đo bằng đơn vị tiền tệ",
-      "Thu nhập là dòng chảy theo thời gian, Của cải là lượng tại một thời điểm, còn Tiền là phần của cải dùng ngay để thanh toán",
-      "Của cải chỉ gồm tiền mặt và số dư tài khoản thanh toán, không bao gồm nhà đất, trái phiếu hay các cổ phiếu doanh nghiệp"
-    ],
-    "answer": 2,
-    "explanation": "Cần phân biệt rõ: Thu nhập (Income) là biến dòng chảy đo trong một khoảng thời gian (VD: lương 15 triệu/tháng); Của cải (Wealth) là biến tồn kho tại một thời điểm (nhà, xe, cổ phiếu... sau khi trừ nợ); còn Tiền (Money) chỉ là một bộ phận của của cải có thể dùng ngay lập tức để thanh toán (tiền mặt, tiền gửi thanh toán).",
-    "keywords": [
-      "tiền",
-      "thu nhập",
-      "của cải",
-      "dòng chảy"
     ]
   },
   {
@@ -135,23 +113,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 0,
     "explanation": "Marx (1962): hàng hóa đặc biệt, độc quyền làm vật ngang giá chung. Mishkin (2019): tài sản được chấp nhận rộng rãi để thanh toán hàng hóa/dịch vụ hoặc trả nợ.",
-    "keywords": []
-  },
-  {
-    "id": "tb1_20",
-    "chapter": 1,
-    "clipId": "ch1_00",
-    "section": "1.1 Khái niệm Tiền tệ (Marx vs Mishkin) & Giá trị Tài sản thuần",
-    "difficulty": "Cơ bản",
-    "question": "Phát biểu nào sau đây phân biệt CHÍNH XÁC giữa 'Thu nhập' (Income) và 'Của cải' (Wealth) theo kinh tế học tiền tệ?",
-    "options": [
-      "Thu nhập là biến tồn kho đo lường tại một thời điểm, còn của cải là biến dòng chảy tích lũy theo từng kỳ",
-      "Thu nhập là biến dòng chảy đo theo đơn vị thời gian, còn của cải là biến tồn kho đo tại một thời điểm",
-      "Thu nhập và của cải đều chỉ tính bằng lượng tiền mặt lưu hành và số dư thanh toán đang nắm giữ thực tế",
-      "Người có thu nhập hàng tháng cao hơn luôn sở hữu khối lượng của cải ròng lớn hơn bất kể mức độ tích lũy"
-    ],
-    "answer": 1,
-    "explanation": "Thu nhập (lương 20 triệu/tháng) là dòng chảy (flow); Của cải / Tài sản thuần (tổng tài sản trừ nợ tại ngày hôm nay) là tồn kho (stock); Tiền (Money) chỉ là một bộ phận có tính lỏng cao nhất trong của cải.",
     "keywords": []
   },
   {
@@ -282,27 +243,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "wb_q01",
-    "chapter": 1,
-    "clipId": "ch1_01",
-    "section": "1.2 Ba Chức năng của Tiền tệ",
-    "difficulty": "Cơ bản",
-    "question": "Chức năng nào của tiền tệ giúp nền kinh tế khắc phục hoàn toàn hạn chế 'trùng khớp nhu cầu kép' trong trao đổi hàng đổi hàng và làm giảm mạnh chi phí giao dịch?",
-    "options": [
-      "Chức năng phương tiện lưu giữ giá trị (Store of Value)",
-      "Chức năng phương tiện trao đổi (Medium of Exchange)",
-      "Chức năng đơn vị đo lường giá trị (Unit of Account)",
-      "Chức năng tiền tệ thế giới và thanh toán quốc tế"
-    ],
-    "answer": 1,
-    "explanation": "Phương tiện trao đổi là chức năng quan trọng nhất giúp phân biệt tiền với các tài sản khác. Khi có tiền làm trung gian trao đổi, người bán không cần tìm đúng người vừa có thứ mình cần vừa cần thứ mình có (xóa bỏ trùng khớp nhu cầu kép), từ đó giảm mạnh thời gian và chi phí giao dịch.",
-    "keywords": [
-      "trùng khớp nhu cầu kép",
-      "phương tiện trao đổi",
-      "chi phí giao dịch"
-    ]
-  },
-  {
     "id": "ch1_q09",
     "chapter": 1,
     "clipId": "ch1_02",
@@ -355,23 +295,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 1,
     "explanation": "Ấn Độ: súc vật; Trung Quốc: trà; Châu Phi: vỏ sò; Mỹ: thuốc lá; Bắc Mỹ: da thú; La Mã: muối.",
-    "keywords": []
-  },
-  {
-    "id": "ch1_s08",
-    "chapter": 1,
-    "clipId": "ch1_02",
-    "section": "1.3.1 Hóa tệ (Commodity Money)",
-    "difficulty": "Cơ bản",
-    "question": "Đâu là bất lợi của hóa tệ phi kim loại?",
-    "options": [
-      "Quá khan hiếm nên không đủ để phục vụ nhu cầu trao đổi hằng ngày",
-      "Dễ hư hỏng, khó bảo quản, vận chuyển và khó chia nhỏ thành đơn vị",
-      "Chỉ có thể được cất trữ an toàn với khối lượng giao dịch rất lớn",
-      "Không được chấp nhận trao đổi tại bất kỳ vùng nào trên thế giới"
-    ],
-    "answer": 1,
-    "explanation": "Hóa tệ phi kim loại dễ hư hỏng, không bền, khó bảo quản/vận chuyển, khó chia nhỏ và không đồng nhất.",
     "keywords": []
   },
   {
@@ -524,28 +447,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "wb_q02",
-    "chapter": 1,
-    "clipId": "ch1_03",
-    "section": "1.3.2 Tiền Pháp định (Fiat Money)",
-    "difficulty": "Cơ bản",
-    "question": "Tiền giấy và tiền kim loại lưu hành hiện nay thuộc hình thái tiền pháp định (Fiat Money) có đặc điểm cốt lõi nào sau đây?",
-    "options": [
-      "Có giá trị nội tại bằng đúng mệnh giá in trên tờ tiền và luôn được đảm bảo quy đổi trực tiếp ra vàng vật chất",
-      "Có giá trị nội tại rất nhỏ so với mệnh giá, lưu hành rộng rãi nhờ quy định pháp luật và niềm tin của công chúng",
-      "Chỉ được pháp luật công nhận dùng để nộp thuế cho Nhà nước, không bắt buộc chấp nhận trong giao dịch dân cư",
-      "Do các ngân hàng thương mại lớn tự do in ấn và phát hành dựa trên quy mô vốn chủ sở hữu thực tế của ngân hàng"
-    ],
-    "answer": 1,
-    "explanation": "Tiền pháp định (Fiat Money) có giá trị vật chất (nội tại) thấp hơn rất nhiều so với mệnh giá ghi trên tiền, không còn khả năng chuyển đổi sang vàng. Nó được lưu thông rộng rãi nhờ sắc lệnh pháp luật (tiền tệ hợp pháp) và niềm tin của xã hội vào sức mua đồng tiền.",
-    "keywords": [
-      "tiền pháp định",
-      "fiat money",
-      "giá trị nội tại",
-      "giá trị danh nghĩa"
-    ]
-  },
-  {
     "id": "ch1_q17",
     "chapter": 1,
     "clipId": "ch1_04",
@@ -565,23 +466,6 @@ window.TTNH_QUESTIONS_123 = [
       "mệnh lệnh vô điều kiện",
       "số dư tài khoản"
     ]
-  },
-  {
-    "id": "ch1_s13",
-    "chapter": 1,
-    "clipId": "ch1_04",
-    "section": "1.3.3 Thanh toán bằng Séc",
-    "difficulty": "Cơ bản",
-    "question": "Séc (chi phiếu) là loại văn kiện có tính chất nào sau đây?",
-    "options": [
-      "Lời hứa trả tiền có điều kiện do người thụ hưởng tự lập ra",
-      "Giấy xác nhận số dư tài khoản do ngân hàng gửi cho khách hàng",
-      "Mệnh lệnh vô điều kiện yêu cầu ngân hàng trả tiền cho người thụ hưởng",
-      "Hợp đồng vay vốn dài hạn giữa hai doanh nghiệp với nhau"
-    ],
-    "answer": 2,
-    "explanation": "Séc là văn kiện mệnh lệnh vô điều kiện do chủ tài khoản lập để ngân hàng trích tiền trả cho người thụ hưởng.",
-    "keywords": []
   },
   {
     "id": "ch1_s14",
@@ -707,23 +591,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "ch1_s30",
-    "chapter": 1,
-    "clipId": "ch1_05",
-    "section": "1.3.4–1.3.5 Thanh toán Điện tử & Tiền Điện tử",
-    "difficulty": "Trung bình",
-    "question": "Nhược điểm nào sau đây thuộc về tiền điện tử (E-Money) khi triển khai rộng rãi trong xã hội?",
-    "options": [
-      "Chi phí in ấn tiền giấy tăng cao, nặng nề khi mang theo nhiều và không lưu được lịch sử giao dịch",
-      "Không thể thanh toán qua điện thoại di động, tốc độ chậm hơn séc giấy và khó kiểm soát số dư",
-      "Rủi ro an ninh mạng, lỗi hệ thống, phụ thuộc mức độ chấp nhận người bán và khoảng cách xã hội",
-      "Hoàn toàn không cần hạ tầng mạng, bắt buộc người dùng phải ký séc giấy và chờ nhiều ngày xử lý"
-    ],
-    "answer": 2,
-    "explanation": "5 nhược điểm E-Money: rủi ro an ninh mạng/riêng tư, phụ thuộc công nghệ & chi phí đầu tư, lỗi hệ thống, mức độ chấp nhận của người bán, khoảng cách xã hội.",
-    "keywords": []
-  },
-  {
     "id": "ch1_q21",
     "chapter": 1,
     "clipId": "ch1_06",
@@ -773,7 +640,7 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Ba thách thức lớn nhất mà các Ngân hàng Trung ương phải đối mặt khi triển khai CBDC là gì?",
     "options": [
-      "Thiếu hụt nguồn vàng dự trữ làm bản vị, chi phí vận chuyển bằng xe bọc thép tốn kém và không thể vận hành vào ngày cuối tuần",
+      "Thiếu hụt nguồn dự trữ tiền mặt vật lý, chi phí vận chuyển bằng xe bọc thép tốn kém và không thể vận hành vào ngày cuối tuần",
       "Lo ngại quyền riêng tư cá nhân, rủi ro an ninh mạng và nguy cơ rút tiền khỏi NHTM làm suy yếu vai trò trung gian của NHTM",
       "Tốc độ xử lý giao dịch rất chậm so với séc giấy, không thể truy xuất dòng tiền và không thanh toán được các giao dịch nhỏ lẻ",
       "Làm tăng mạnh chi phí in ấn tiền mặt giấy lưu thông, loại bỏ hoàn toàn chính sách tiền tệ và không hoạt động liên tục 24/7"
@@ -801,23 +668,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 2,
     "explanation": "CBDC: tiền kỹ thuật số của NHTW, quản lý và vận hành qua phương tiện điện tử, phổ cập đến công chúng.",
-    "keywords": []
-  },
-  {
-    "id": "ch1_s21",
-    "chapter": 1,
-    "clipId": "ch1_06",
-    "section": "1.3.6 Tiền kỹ thuật số của NHTW (CBDC)",
-    "difficulty": "Cơ bản",
-    "question": "CBDC bán buôn (Wholesale CBDC) được thiết kế chuyên biệt cho đối tượng nào?",
-    "options": [
-      "Các tổ chức tài chính, dùng cho giao dịch lớn giữa các ngân hàng",
-      "Cá nhân và doanh nghiệp, dùng cho giao dịch mua sắm hằng ngày",
-      "Hộ gia đình, dùng để thay thế hoàn toàn tiền giấy lưu thông",
-      "Các công ty Fintech, dùng để huy động vốn cộng đồng"
-    ],
-    "answer": 0,
-    "explanation": "CBDC bán buôn dành cho tổ chức tài chính, tương tự dự trữ tại NHTW.",
     "keywords": []
   },
   {
@@ -872,29 +722,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "wb_q04",
-    "chapter": 1,
-    "clipId": "ch1_06",
-    "section": "1.3.6 Tiền kỹ thuật số của NHTW (CBDC)",
-    "difficulty": "Vận dụng",
-    "question": "Một trong những rủi ro vĩ mô lớn nhất nếu Ngân hàng Trung ương phát hành CBDC bán lẻ (Retail CBDC) không giới hạn số dư và trả lãi suất hấp dẫn là gì?",
-    "options": [
-      "Làm tăng đột biến chi phí in ấn tiền giấy polymer, đúc tiền kim loại và chi phí vận chuyển tiền mặt của Kho bạc",
-      "Gây 'phi trung gian hóa ngân hàng' khi người dân ồ ạt rút tiền gửi khỏi NHTM chuyển sang ví CBDC an toàn hơn",
-      "Làm mất hoàn toàn khả năng truy xuất dòng tiền và gây tê liệt các biện pháp giám sát chống rửa tiền của Nhà nước",
-      "Biến đồng nội tệ pháp định thành tài sản mã hóa phi tập trung có giá biến động dữ dội không kiểm soát như Bitcoin"
-    ],
-    "answer": 1,
-    "explanation": "Vì CBDC là khoản nợ trực tiếp của NHTW (rủi ro vỡ nợ bằng 0), nếu không giới hạn số dư hoặc có trả lãi, người dân sẽ rút tiền gửi tại NHTM chuyển sang CBDC — đặc biệt khi kinh tế bất ổn — làm cạn nguồn vốn huy động và gây rủi ro thanh khoản cho hệ thống NHTM. Do đó nhiều nước áp dụng mô hình 2 tầng, không trả lãi và giới hạn số dư ví CBDC.",
-    "keywords": [
-      "CBDC",
-      "bán lẻ",
-      "rủi ro",
-      "phi trung gian hóa",
-      "mô hình 2 tầng"
-    ]
-  },
-  {
     "id": "ch1_q25",
     "chapter": 1,
     "clipId": "ch1_07",
@@ -925,7 +752,7 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Về thang đo cung tiền mở rộng từ M1 đến M4 theo tính thanh khoản giảm dần, phát biểu nào sau đây là ĐÚNG?",
     "options": [
-      "M2 = M1 + T + MMF; M3 = M2 + K (Cục Dự trữ Liên bang Mỹ ngừng công bố M3 từ năm 2006); M4 = M3 + S",
+      "M2 = M1 + T + MMF; M3 = M2 + K; M4 = M3 + S",
       "M2 = M1 + R; M3 = M2 + D; M4 chỉ bao gồm vàng dự trữ tại Kho bạc và tiền mặt ngoài ngân hàng",
       "Tính thanh khoản tăng dần từ M1 lên M4 vì khối M4 bao quát nhiều loại tài sản tài chính hơn",
       "Fed Mỹ đã ngừng công bố M1 từ năm 2006 và hiện chỉ duy trì công bố hai khối cung tiền M3, M4"
@@ -1052,57 +879,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 3,
     "explanation": "M4 = M3 + S, với S là các loại giấy tờ có giá được chấp nhận trong thanh toán.",
-    "keywords": []
-  },
-  {
-    "id": "ch1_s27",
-    "chapter": 1,
-    "clipId": "ch1_07",
-    "section": "1.4 Phép đo Tiền tệ (M0–M4)",
-    "difficulty": "Trung bình",
-    "question": "Cho C = 500; D = 1.500; T = 2.800; MMF = 200 (tỷ đồng). Khối cung tiền M2 bằng bao nhiêu?",
-    "options": [
-      "5.000 tỷ đồng",
-      "4.800 tỷ đồng",
-      "2.000 tỷ đồng",
-      "4.300 tỷ đồng"
-    ],
-    "answer": 0,
-    "explanation": "M2 = C + D + T + MMF = 500 + 1.500 + 2.800 + 200 = 5.000.",
-    "keywords": []
-  },
-  {
-    "id": "tb1_15",
-    "chapter": 1,
-    "clipId": "ch1_07",
-    "section": "1.4 Phép đo Tiền tệ (M0–M4)",
-    "difficulty": "Trung bình",
-    "question": "Khách hàng rút 50 triệu đồng tiền mặt từ tài khoản tiền gửi thanh toán (không kỳ hạn) tại cây ATM. Tác động tức thời đến khối tiền M1 và M2 là gì?",
-    "options": [
-      "M1 tăng 50 triệu, M2 tăng 50 triệu",
-      "M1 giảm 50 triệu, M2 không đổi",
-      "Cả M1 và M2 đều KHÔNG ĐỔI",
-      "M1 không đổi, M2 giảm 50 triệu"
-    ],
-    "answer": 2,
-    "explanation": "Cả tiền mặt lưu hành (C) và tiền gửi thanh toán (D) đều nằm trong M1 (M1 = C + D). Rút ATM làm C tăng 50 triệu và D giảm đúng 50 triệu ➔ M1 không đổi, kéo theo M2 = M1 + T + MMF cũng không đổi!",
-    "keywords": []
-  },
-  {
-    "id": "tb1_16",
-    "chapter": 1,
-    "clipId": "ch1_07",
-    "section": "1.4 Phép đo Tiền tệ (M0–M4)",
-    "difficulty": "Trung bình",
-    "question": "Khách hàng tất toán sổ tiết kiệm có kỳ hạn 200 triệu đồng và chuyển toàn bộ sang tài khoản thanh toán không kỳ hạn. Tác động tức thời đến M1 và M2 là gì?",
-    "options": [
-      "M1 tăng 200 triệu, M2 KHÔNG ĐỔI",
-      "M1 giảm 200 triệu, M2 tăng 200 triệu",
-      "Cả M1 và M2 đều tăng 200 triệu",
-      "Cả M1 và M2 đều không đổi"
-    ],
-    "answer": 0,
-    "explanation": "Chuyển từ tiền gửi có kỳ hạn T (nằm ngoài M1 nhưng trong M2) sang tiền gửi thanh toán D (nằm trong M1) làm M1 tăng thêm 200 triệu, còn tổng M2 = C + D + T + MMF không đổi!",
     "keywords": []
   },
   {
@@ -1250,23 +1026,6 @@ window.TTNH_QUESTIONS_123 = [
     ]
   },
   {
-    "id": "ch2_s01",
-    "chapter": 2,
-    "clipId": "ch2_00",
-    "section": "2.1 Thị trường Tiền tệ: Khái niệm, Mục đích & Chủ thể",
-    "difficulty": "Cơ bản",
-    "question": "Thị trường tiền tệ giao dịch những công cụ tài chính có đặc điểm nào sau đây?",
-    "options": [
-      "Dài hạn từ một năm trở lên, thanh khoản thấp, rủi ro vỡ nợ cao",
-      "Không có kỳ hạn đáo hạn, chỉ giao dịch các công cụ vốn chủ sở hữu",
-      "Ngắn hạn dưới một năm, tính thanh khoản cao, rủi ro vỡ nợ thấp",
-      "Chỉ giao dịch các đồng tiền của các quốc gia khác nhau"
-    ],
-    "answer": 2,
-    "explanation": "TTTT: công cụ ngắn hạn (<1 năm), thanh khoản cao, rủi ro vỡ nợ thấp.",
-    "keywords": []
-  },
-  {
     "id": "ch2_s02",
     "chapter": 2,
     "clipId": "ch2_00",
@@ -1281,23 +1040,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 1,
     "explanation": "Cổ phiếu là công cụ vốn chủ sở hữu thuộc thị trường vốn.",
-    "keywords": []
-  },
-  {
-    "id": "ch2_s03",
-    "chapter": 2,
-    "clipId": "ch2_00",
-    "section": "2.1 Thị trường Tiền tệ: Khái niệm, Mục đích & Chủ thể",
-    "difficulty": "Cơ bản",
-    "question": "Năm công cụ của thị trường tiền tệ được nêu trong bài học gồm những công cụ nào?",
-    "options": [
-      "TPKB, Cổ phiếu, Trái phiếu doanh nghiệp, Repo, Thương phiếu",
-      "Repo, Hợp đồng tương lai, Quyền chọn, CCTG, Trái phiếu",
-      "TPKB, Repo, CCTG, Thương phiếu, Chấp phiếu ngân hàng",
-      "Thương phiếu, Cổ phiếu ưu đãi, CPNH, Hoán đổi, Kỳ hạn"
-    ],
-    "answer": 2,
-    "explanation": "Công cụ TTTT: (1) TPKB, (2) Repo, (3) CCTG, (4) Thương phiếu, (5) Chấp phiếu ngân hàng.",
     "keywords": []
   },
   {
@@ -1336,71 +1078,6 @@ window.TTNH_QUESTIONS_123 = [
       "Tín phiếu Kho bạc",
       "bán chiết khấu",
       "mệnh giá"
-    ]
-  },
-  {
-    "id": "ch2_q07",
-    "chapter": 2,
-    "clipId": "ch2_01",
-    "section": "2.1.4 Tín phiếu Kho bạc (TPKB)",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Một Tín phiếu Kho bạc kỳ hạn 28 ngày có mệnh giá F = 1.000 USD được bán với giá chiết khấu P = 998 USD. Nếu nắm giữ đến đáo hạn, lãi suất chiết khấu hàng năm theo quy ước 360 ngày và lợi suất theo góc độ đầu tư 365 ngày lần lượt là bao nhiêu?",
-    "options": [
-      "2,00% và 2,03%",
-      "2,57% và 2,60%",
-      "2,58% và 2,61%",
-      "2,85% và 2,90%"
-    ],
-    "answer": 2,
-    "explanation": "Áp dụng công thức TPKB nắm giữ đến đáo hạn:\n• Theo quy ước 360 ngày: i = (F − P) / P × (360 / n) = (1.000 − 998) / 998 × (360 / 28) = (2 / 998) × 12,8571 ≈ 2,58%/năm.\n• Theo góc độ đầu tư 365 ngày: i = (1.000 − 998) / 998 × (365 / 28) ≈ 2,61%/năm.\nLưu ý mẫu số chia cho giá mua P = 998 (không chia nhầm cho F = 1.000).",
-    "keywords": [
-      "công thức TPKB",
-      "360 ngày",
-      "365 ngày",
-      "bấm máy"
-    ]
-  },
-  {
-    "id": "ch2_q08",
-    "chapter": 2,
-    "clipId": "ch2_01",
-    "section": "2.1.4 Tín phiếu Kho bạc (TPKB)",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Nhà đầu tư mua một Tín phiếu Kho bạc kỳ hạn gốc 91 ngày (mệnh giá F = 10.000 USD) với giá mua PP = 9.900 USD. Sau đúng 60 ngày nắm giữ, người này cần tiền gấp nên bán lại trên thị trường thứ cấp với giá SP = 9.970 USD. Lợi suất kỳ vọng hàng năm (tính theo năm 365 ngày) là bao nhiêu?",
-    "options": [
-      "2,84%/năm",
-      "4,05%/năm",
-      "6,14%/năm",
-      "4,30%/năm"
-    ],
-    "answer": 3,
-    "explanation": "Khi bán TPKB trước đáo hạn trên thị trường thứ cấp, áp dụng công thức: Y = (SP − PP) / PP × (365 / n), trong đó SP là giá bán thực tế (9.970 USD) và n là SỐ NGÀY THỰC TẾ NẮM GIỮ (60 ngày).\n• Thay số: Y = (9.970 − 9.900) / 9.900 × (365 / 60) = (70 / 9.900) × 6,0833 ≈ 4,30%/năm.\n• Bẫy thi cực nguy hiểm: dùng nhầm kỳ hạn gốc n = 91 ra 2,84%; dùng nhầm mệnh giá F = 10.000 thay cho SP ra 6,14%!",
-    "keywords": [
-      "bán trước đáo hạn",
-      "số ngày thực nắm",
-      "SP - PP",
-      "bẫy thi TPKB"
-    ]
-  },
-  {
-    "id": "ch2_q09",
-    "chapter": 2,
-    "clipId": "ch2_01",
-    "section": "2.1.4 Tín phiếu Kho bạc (TPKB)",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Một Tín phiếu Kho bạc kỳ hạn 90 ngày có mệnh giá 100 triệu đồng được chào bán với giá 98,5 triệu đồng. Nếu nhà đầu tư mua và nắm giữ đến ngày đáo hạn, lãi suất chiết khấu hàng năm theo quy ước 360 ngày xấp xỉ là bao nhiêu?",
-    "options": [
-      "6,09%/năm",
-      "6,00%/năm",
-      "1,52%/năm",
-      "6,18%/năm"
-    ],
-    "answer": 0,
-    "explanation": "Áp dụng công thức i = (F − P) / P × (360 / n) = (100 − 98,5) / 98,5 × (360 / 90) = (1,5 / 98,5) × 4 = 6 / 98,5 ≈ 6,09%/năm.\n• Bẫy thi: chia nhầm cho mệnh giá F = 100 sẽ ra 6,00%; quên nhân (360/90) để quy đổi ra năm sẽ ra 1,52%; dùng nhầm 365 ngày thay vì 360 ngày theo yêu cầu đề sẽ ra 6,18%.",
-    "keywords": [
-      "TPKB",
-      "lãi suất chiết khấu",
-      "bài tập bấm máy"
     ]
   },
   {
@@ -1514,27 +1191,6 @@ window.TTNH_QUESTIONS_123 = [
     ]
   },
   {
-    "id": "ch2_q11",
-    "chapter": 2,
-    "clipId": "ch2_02",
-    "section": "2.1.4 Hợp đồng Mua lại (Repo) & Chứng chỉ Tiền gửi",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Trong một hợp đồng Repo, nhà đầu tư mua lô chứng khoán với giá 998.000 USD và thỏa thuận bán lại sau đúng 15 ngày ở mức giá 1.000.000 USD. Lợi suất hàng năm của hợp đồng Repo này (tính theo quy ước 360 ngày) là bao nhiêu?",
-    "options": [
-      "2,40%/năm",
-      "4,81%/năm",
-      "4,88%/năm",
-      "5,20%/năm"
-    ],
-    "answer": 1,
-    "explanation": "Áp dụng công thức lợi suất Repo theo năm 360 ngày:\n• i = (Giá bán lại − Giá mua) / Giá mua × (360 / n) = (1.000.000 − 998.000) / 998.000 × (360 / 15) = (2.000 / 998.000) × 24 = 0,048096 ≈ 4,81%/năm.",
-    "keywords": [
-      "bấm máy Repo",
-      "4,81%",
-      "lợi suất Repo"
-    ]
-  },
-  {
     "id": "ch2_q13",
     "chapter": 2,
     "clipId": "ch2_02",
@@ -1555,23 +1211,6 @@ window.TTNH_QUESTIONS_123 = [
       "chấp phiếu ngân hàng",
       "xuất nhập khẩu"
     ]
-  },
-  {
-    "id": "ch2_s08",
-    "chapter": 2,
-    "clipId": "ch2_02",
-    "section": "2.1.4 Hợp đồng Mua lại (Repo) & Chứng chỉ Tiền gửi",
-    "difficulty": "Cơ bản",
-    "question": "Đặc điểm nào sau đây đúng với Hợp đồng mua lại (Repo)?",
-    "options": [
-      "Thời hạn dài, rủi ro cao nên lãi suất cao, giao dịch sôi động ở thị trường thứ cấp",
-      "Không có tài sản bảo đảm và thường được phát hành bởi doanh nghiệp",
-      "Là công cụ vốn chủ sở hữu không có ngày đáo hạn xác định",
-      "Thời hạn ngắn, rủi ro thấp nên lãi suất thấp, không có thị trường thứ cấp"
-    ],
-    "answer": 3,
-    "explanation": "Repo: thời hạn ngắn, rủi ro thấp ➔ lãi suất thấp; không có thị trường thứ cấp.",
-    "keywords": []
   },
   {
     "id": "ch2_s09",
@@ -1608,28 +1247,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "ch2_q12",
-    "chapter": 2,
-    "clipId": "ch2_03",
-    "section": "2.1.4 Thương phiếu & Chấp phiếu Ngân hàng",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Thương phiếu (Commercial Paper) là giấy hứa trả tiền KHÔNG có tài sản bảo đảm do doanh nghiệp lớn uy tín phát hành với thời hạn thường không quá 270 ngày. Nếu mua thương phiếu kỳ hạn 60 ngày, mệnh giá 1.000.000 USD với giá chiết khấu 990.000 USD, lợi suất hàng năm (theo quy ước 360 ngày) là bao nhiêu?",
-    "options": [
-      "6,00%/năm",
-      "1,01%/năm",
-      "6,14%/năm",
-      "6,06%/năm"
-    ],
-    "answer": 3,
-    "explanation": "Thương phiếu bán chiết khấu tương tự TPKB. Ta tính:\n• i = (F − P) / P × (360 / n) = (1.000.000 − 990.000) / 990.000 × (360 / 60) = (10.000 / 990.000) × 6 = 60 / 990 ≈ 6,06%/năm.\n• Bẫy thi: chia nhầm cho mệnh giá 1.000.000 sẽ ra 6,00%.",
-    "keywords": [
-      "thương phiếu",
-      "không bảo đảm",
-      "270 ngày",
-      "6,06%"
-    ]
-  },
-  {
     "id": "ch2_s11",
     "chapter": 2,
     "clipId": "ch2_03",
@@ -1661,23 +1278,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 0,
     "explanation": "Thương phiếu không được trả lãi trực tiếp (giống TPKB).",
-    "keywords": []
-  },
-  {
-    "id": "ch2_s13",
-    "chapter": 2,
-    "clipId": "ch2_03",
-    "section": "2.1.4 Thương phiếu & Chấp phiếu Ngân hàng",
-    "difficulty": "Trung bình",
-    "question": "Chấp phiếu ngân hàng (CPNH) được hình thành khi nào?",
-    "options": [
-      "Khi doanh nghiệp tự cam kết trả nợ mà không cần ngân hàng",
-      "Khi ngân hàng đóng dấu “chấp nhận” thanh toán trên hối phiếu đòi nợ",
-      "Khi Kho bạc Nhà nước phát hành để bù đắp thâm hụt ngân sách",
-      "Khi cổ đông ủy quyền cho ngân hàng chi trả cổ tức"
-    ],
-    "answer": 1,
-    "explanation": "CPNH: ngân hàng chấp nhận thanh toán hối phiếu, đóng dấu “chấp nhận”.",
     "keywords": []
   },
   {
@@ -1830,23 +1430,6 @@ window.TTNH_QUESTIONS_123 = [
     "keywords": []
   },
   {
-    "id": "ch2_s18",
-    "chapter": 2,
-    "clipId": "ch2_04",
-    "section": "2.2 Thị trường Vốn & Trái phiếu",
-    "difficulty": "Trung bình",
-    "question": "Mối quan hệ giữa lợi suất trái phiếu và giá trái phiếu ở hiện tại là gì?",
-    "options": [
-      "Quan hệ ngược chiều: lợi suất tăng thì giá hiện tại giảm",
-      "Quan hệ cùng chiều: lợi suất tăng thì giá hiện tại tăng",
-      "Không có mối quan hệ nào giữa hai biến số này",
-      "Quan hệ cùng chiều chỉ đối với trái phiếu đô thị"
-    ],
-    "answer": 0,
-    "explanation": "Lợi suất trái phiếu có mối quan hệ ngược chiều với giá trái phiếu ở hiện tại.",
-    "keywords": []
-  },
-  {
     "id": "ch2_s30",
     "chapter": 2,
     "clipId": "ch2_04",
@@ -1943,23 +1526,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 1,
     "explanation": "Lợi tức cổ phiếu: tăng giá cổ phiếu và/hoặc cổ tức.",
-    "keywords": []
-  },
-  {
-    "id": "ch2_s20",
-    "chapter": 2,
-    "clipId": "ch2_05",
-    "section": "2.2.4 Cổ phiếu, Vay Thế chấp & Cho thuê Tài chính",
-    "difficulty": "Trung bình",
-    "question": "Cổ đông sở hữu cổ phiếu ưu đãi thường có đặc điểm nào sau đây?",
-    "options": [
-      "Nhận cổ tức biến động và luôn có quyền bỏ phiếu",
-      "Nhận lãi coupon và được hoàn gốc vào ngày đáo hạn",
-      "Nhận cổ tức cố định và thường không có quyền bỏ phiếu",
-      "Không được bồi thường khi công ty phá sản"
-    ],
-    "answer": 2,
-    "explanation": "Cổ phiếu ưu đãi: cổ tức cố định, thường không có quyền bỏ phiếu, bồi thường trước cổ đông phổ thông.",
     "keywords": []
   },
   {
@@ -2169,23 +1735,6 @@ window.TTNH_QUESTIONS_123 = [
     ],
     "answer": 2,
     "explanation": "Swap: một giao dịch mua và một giao dịch bán cùng số lượng một loại tiền, khác ngày thực hiện.",
-    "keywords": []
-  },
-  {
-    "id": "ch2_s26",
-    "chapter": 2,
-    "clipId": "ch2_07",
-    "section": "2.3.4 Hoán đổi & Quyền chọn Tiền tệ",
-    "difficulty": "Trung bình",
-    "question": "Quyền chọn mua (Call Option) tiền tệ cho người nắm giữ quyền gì?",
-    "options": [
-      "Nghĩa vụ bắt buộc phải mua ngoại tệ tại mức tỷ giá thị trường",
-      "Quyền nhưng không có nghĩa vụ bán một lượng ngoại tệ ở tỷ giá thỏa thuận",
-      "Nghĩa vụ bắt buộc phải bán ngoại tệ vào ngày đáo hạn hợp đồng",
-      "Quyền nhưng không có nghĩa vụ mua một lượng ngoại tệ ở tỷ giá thỏa thuận trước"
-    ],
-    "answer": 3,
-    "explanation": "Call: quyền (không nghĩa vụ) mua ngoại tệ; Put: quyền (không nghĩa vụ) bán ngoại tệ.",
     "keywords": []
   },
   {
@@ -2597,27 +2146,6 @@ window.TTNH_QUESTIONS_123 = [
     ]
   },
   {
-    "id": "wb_q10",
-    "chapter": 3,
-    "clipId": "ch3_01",
-    "section": "3.2. Ngân hàng Đầu tư, Chuyên doanh & Đa năng",
-    "difficulty": "Trung bình",
-    "question": "Mô hình 'Ngân hàng Đa năng' (Universal Bank) có đặc điểm nổi bật nào sau đây?",
-    "options": [
-      "Chỉ được phép nhận tiền gửi tiết kiệm ngắn hạn từ hộ gia đình và bị cấm hoàn toàn hoạt động cho vay hay bảo lãnh doanh nghiệp",
-      "Kết hợp cung cấp đồng thời cả dịch vụ ngân hàng thương mại truyền thống lẫn ngân hàng đầu tư (bảo lãnh phát hành, chứng khoán...)",
-      "Chỉ hoạt động chuyên biệt duy nhất trong lĩnh vực tài trợ sản xuất nông nghiệp, tín dụng nông thôn và các hợp tác xã địa phương",
-      "Được hoạt động tự do toàn cầu mà không thuộc đối tượng giám sát an toàn vốn, tỷ lệ thanh khoản hay kiểm tra của Ngân hàng Trung ương"
-    ],
-    "answer": 1,
-    "explanation": "Ngân hàng đa năng (Universal Bank) kết hợp trọn gói dịch vụ của cả ngân hàng thương mại (huy động vốn, cho vay, thanh toán) và ngân hàng đầu tư (tư vấn M&A, IPO, chứng khoán, bảo hiểm, quản lý tài sản) trong cùng một định chế hoặc tập đoàn tài chính.",
-    "keywords": [
-      "ngân hàng đa năng",
-      "universal bank",
-      "ngân hàng đầu tư"
-    ]
-  },
-  {
     "id": "ch3_q05",
     "chapter": 3,
     "clipId": "ch3_02",
@@ -2957,27 +2485,6 @@ window.TTNH_QUESTIONS_123 = [
     ]
   },
   {
-    "id": "ch3_s15",
-    "chapter": 3,
-    "clipId": "ch3_03",
-    "section": "3.4.1. Huy động, Thanh toán & Cho vay / Tài trợ",
-    "difficulty": "Trung bình",
-    "question": "Điểm phân biệt chính xác giữa 'Tài trợ bất động sản thương mại' và 'Tài trợ xuất khẩu' trong nhóm hoạt động cấp tín dụng của NHTM là gì?",
-    "options": [
-      "Tài trợ BĐS thương mại dành cho công ty xây dựng BĐS công nghiệp – thương mại; Tài trợ xuất khẩu hỗ trợ từ khâu chuẩn bị nguyên liệu đến khi giao hàng",
-      "Tài trợ BĐS thương mại chỉ cấp vốn cho hộ gia đình mua nhà ở; Tài trợ xuất khẩu chỉ cấp tín dụng sau khi người mua nước ngoài đã thanh toán đủ tiền",
-      "Tài trợ BĐS thương mại là nghiệp vụ nhận tiền gửi tiết kiệm dài hạn; Tài trợ xuất khẩu là nghiệp vụ phát hành trái phiếu doanh nghiệp trên sàn quốc tế",
-      "Cả hai hình thức đều chỉ phục vụ thanh toán hóa đơn nội địa ngắn hạn và hoàn toàn không liên quan đến quá trình chuẩn bị hàng hóa hay xây dựng dự án"
-    ],
-    "answer": 0,
-    "explanation": "Tài trợ BĐS thương mại là hình thức tài trợ chuyên biệt cho các công ty phát triển và xây dựng BĐS công nghiệp – thương mại; còn Tài trợ xuất khẩu cung cấp giải pháp tài chính hỗ trợ người xuất khẩu từ khâu chuẩn bị nguyên liệu đến khi giao hàng cho người nhập khẩu ở nước ngoài.",
-    "keywords": [
-      "tài trợ BĐS thương mại",
-      "tài trợ xuất khẩu",
-      "cấp tín dụng"
-    ]
-  },
-  {
     "id": "ch3_s16",
     "chapter": 3,
     "clipId": "ch3_03",
@@ -2997,23 +2504,6 @@ window.TTNH_QUESTIONS_123 = [
       "trung gian thanh toán",
       "người mua người bán"
     ]
-  },
-  {
-    "id": "ch3_s29",
-    "chapter": 3,
-    "clipId": "ch3_03",
-    "section": "3.4.1 Hoạt động Truyền thống & Cấp Tín dụng",
-    "difficulty": "Trung bình",
-    "question": "Đặc điểm cốt lõi phân biệt Tài trợ dự án với hoạt động cho vay doanh nghiệp thông thường là gì?",
-    "options": [
-      "Việc hoàn trả khoản vay phụ thuộc vào dòng tiền nội bộ của chính dự án thay vì tài sản công ty chủ quản",
-      "Khoản vay luôn được bảo đảm bằng trái phiếu chính phủ và không cần thẩm định dòng tiền dự án",
-      "Ngân hàng trực tiếp đứng tên sở hữu toàn bộ tài sản dự án thay cho công ty chủ quản ngay từ đầu",
-      "Khoản vay chỉ có kỳ hạn dưới 30 ngày và bắt buộc hoàn trả thông qua phát hành cổ phiếu ưu đãi"
-    ],
-    "answer": 0,
-    "explanation": "Tài trợ dự án: việc hoàn trả phụ thuộc vào dòng tiền nội bộ của chính dự án thay vì tài sản hoặc dòng tiền tổng thể của công ty chủ quản.",
-    "keywords": []
   },
   {
     "id": "ch3_q15",
@@ -3187,23 +2677,6 @@ window.TTNH_QUESTIONS_123 = [
     ]
   },
   {
-    "id": "ch3_s30",
-    "chapter": 3,
-    "clipId": "ch3_04",
-    "section": "3.4.1 Bao thanh toán, Bảo lãnh & Chiết khấu",
-    "difficulty": "Trung bình",
-    "question": "Ở Việt Nam hiện nay, bao thanh toán được chia thành bao nhiêu loại hình và bao nhiêu hình thức?",
-    "options": [
-      "Có 3 loại hình bao thanh toán và 4 hình thức bao thanh toán cụ thể",
-      "Có 2 loại hình bao thanh toán và 2 hình thức bao thanh toán cụ thể",
-      "Có 4 loại hình bao thanh toán và 3 hình thức bao thanh toán cụ thể",
-      "Có 5 loại hình bao thanh toán và 3 hình thức bao thanh toán cụ thể"
-    ],
-    "answer": 2,
-    "explanation": "4 loại hình: bên bán, bên mua, trong nước, quốc tế. 3 hình thức: theo món, theo hạn mức, đồng bao thanh toán.",
-    "keywords": []
-  },
-  {
     "id": "wb_q12",
     "chapter": 3,
     "clipId": "ch3_04",
@@ -3371,23 +2844,6 @@ window.TTNH_QUESTIONS_123 = [
       "hạn chế",
       "digital banking"
     ]
-  },
-  {
-    "id": "ch3_s31",
-    "chapter": 3,
-    "clipId": "ch3_05",
-    "section": "3.4.2 Ngân hàng Hiện đại: E-Banking & Digital Banking",
-    "difficulty": "Trung bình",
-    "question": "Điểm khác biệt cốt lõi giữa E-Banking và Dịch vụ Ngân hàng số (Digital Banking) là gì?",
-    "options": [
-      "E-Banking không dùng internet; Digital Banking bắt buộc khách hàng phải luôn đến giao dịch tại quầy vật lý",
-      "E-Banking hỗ trợ nghiệp vụ qua mạng; Digital Banking số hóa toàn bộ quy trình từ hoạt động lõi đến vận hành",
-      "E-Banking chỉ dùng cho doanh nghiệp lớn; Digital Banking chỉ cung cấp duy nhất dịch vụ chuyển tiền nội bộ",
-      "E-Banking thay thế hoàn toàn hệ thống chi nhánh; Digital Banking chỉ chạy được trên máy tính để bàn"
-    ],
-    "answer": 1,
-    "explanation": "E-Banking hỗ trợ chuyển tiền, tra soát trên web/di động; Digital Banking số hóa toàn bộ công việc, quy trình lõi đến vận hành.",
-    "keywords": []
   },
   {
     "id": "ch3_q21",

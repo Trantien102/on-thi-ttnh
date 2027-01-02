@@ -135,7 +135,7 @@
       <h1>Học Sâu &amp; Luyện Đề Thông Minh — Sai Câu Nào Xem Ngay Clip Giải Thích</h1>
       <p>Toàn bộ 2 học phần <strong>Tiền tệ, Ngân hàng &amp; Fintech (Bản V3 chuẩn giáo án)</strong> và <strong>Triết học Mác – Lênin</strong> được gộp chung trong một nền tảng duy nhất. Tiến độ làm bài, câu sai và thẻ ghi nhớ của từng môn được lưu tự động ngay trên trình duyệt của bạn.</p>
       <div class="hero-stats">
-        <div class="hstat"><div class="v">792</div><div class="l">Tổng câu trắc nghiệm (2 môn)</div></div>
+        <div class="hstat"><div class="v">726</div><div class="l">Tổng câu trắc nghiệm (2 môn)</div></div>
         <div class="hstat"><div class="v">91</div><div class="l">Clip bài giảng &amp; công thức</div></div>
         <div class="hstat"><div class="v">9</div><div class="l">Chương học phủ kín đề thi</div></div>
         <div class="hstat"><div class="v" id="portal-total-done">0</div><div class="l">Tổng số câu bạn đã luyện</div></div>
@@ -152,14 +152,14 @@
         </div>
         <div class="card-body">
           <div class="metrics">
-            <div class="m-box"><div class="mv">431</div><div class="ml">Câu (66 tính toán)</div></div>
+            <div class="m-box"><div class="mv">365</div><div class="ml">Câu (66 tính toán)</div></div>
             <div class="m-box"><div class="mv">55</div><div class="ml">Clip (11 chuyên CT)</div></div>
             <div class="m-box"><div class="mv">11</div><div class="ml">Công thức bấm máy</div></div>
           </div>
           <div class="prog-wrap">
             <div class="prog-row">
               <span>Tiến độ đã luyện</span>
-              <span id="ttnh-prog-text">0 / 431 câu (0%)</span>
+              <span id="ttnh-prog-text">0 / 365 câu (0%)</span>
             </div>
             <div class="prog-bar"><div class="prog-fill ttnh" id="ttnh-prog-fill"></div></div>
           </div>
@@ -227,10 +227,10 @@
         } catch (_) { return { done: 0, wrong: 0, pct: 0 }; }
       }
       function refreshPortalStats() {
-        const t1 = readDone("ttnh_quiz_state_v1", 431);
+        const t1 = readDone("ttnh_quiz_state_v1", 365);
         const t2 = readDone("triet_quiz_state_v1", 361);
         document.getElementById("portal-total-done").textContent = t1.done + t2.done;
-        document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 431 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
+        document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 365 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
         document.getElementById("ttnh-prog-fill").style.width = t1.pct + "%";
         document.getElementById("triet-prog-text").textContent = `${t2.done} / 361 câu (${t2.pct}%)${t2.wrong ? " · " + t2.wrong + " câu cần ôn" : ""}`;
         document.getElementById("triet-prog-fill").style.width = t2.pct + "%";
