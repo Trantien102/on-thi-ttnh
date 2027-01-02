@@ -36,12 +36,14 @@
       if (raw) {
         const parsed = JSON.parse(raw);
         return {
-          records: parsed.records || {},        // { [qid]: { selected: number|null, status: 'correct'|'wrong'|'unsure' } }
+          records: parsed.records || {},        // { [qid]: { selected: number|null, status: 'correct'|'wrong'|'unsure', ts: number } }
           bookmarks: parsed.bookmarks || {},    // { [qid]: true }
           solvedFormulas: parsed.solvedFormulas || {},
           customQuestions: Array.isArray(parsed.customQuestions) ? parsed.customQuestions : [],
           autoplayOnWrong: !!parsed.autoplayOnWrong,
-          playbackSpeed: parsed.playbackSpeed || 1
+          playbackSpeed: parsed.playbackSpeed || 1,
+          resetAt: Number(parsed.resetAt) || 0,
+          updatedAt: Number(parsed.updatedAt) || 0
         };
       }
     } catch (_) {}
@@ -51,12 +53,15 @@
       solvedFormulas: {},
       customQuestions: [],
       autoplayOnWrong: false,
-      playbackSpeed: 1
+      playbackSpeed: 1,
+      resetAt: 0,
+      updatedAt: 0
     };
   }
 
   const state = loadState();
   function saveState() {
+    state.updatedAt = Date.now();
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
   }
 
@@ -586,7 +591,8 @@
     const isCorrect = optIdx === q.answer;
     state.records[q.id] = {
       selected: optIdx,
-      status: isCorrect ? "correct" : "wrong"
+      status: isCorrect ? "correct" : "wrong",
+      ts: Date.now()
     };
     saveState();
     renderPracticeQuestion();
@@ -604,7 +610,7 @@
     if (!q) return;
     const existing = state.records[q.id];
     if (!existing || existing.status === "unsure") {
-      state.records[q.id] = { selected: null, status: "unsure" };
+      state.records[q.id] = { selected: null, status: "unsure", ts: Date.now() };
       saveState();
     }
     renderPracticeQuestion();
@@ -742,13 +748,14 @@
       if (!chStats[q.chapter]) chStats[q.chapter] = { total: 0, ok: 0 };
       chStats[q.chapter].total++;
       const picked = exam.answers[q.id];
+      const nowTs = Date.now();
       if (picked === q.answer) {
         correctCount++;
         chStats[q.chapter].ok++;
-        state.records[q.id] = { selected: picked, status: "correct" };
+        state.records[q.id] = { selected: picked, status: "correct", ts: nowTs };
       } else {
         missed.push({ num: idx + 1, q, picked });
-        state.records[q.id] = { selected: picked !== undefined ? picked : null, status: "wrong" };
+        state.records[q.id] = { selected: picked !== undefined ? picked : null, status: "wrong", ts: nowTs };
       }
     });
     saveState();
@@ -1535,6 +1542,7 @@
     document.getElementById("btn-reset-progress").addEventListener("click", () => {
       if (!confirm("Bạn có chắc muốn xóa toàn bộ lịch sử đúng/sai để luyện lại từ đầu?")) return;
       state.records = {};
+      state.resetAt = Date.now();
       saveState();
       renderHome();
       showToast("↺ Đã đặt lại toàn bộ tiến độ làm bài.");
@@ -1767,7 +1775,7 @@
         const qid = mBtn.dataset.markMastered;
         const qObj = getAllQuestions().find((q) => q.id === qid);
         if (qObj) {
-          state.records[qid] = { selected: qObj.answer, status: "correct" };
+          state.records[qid] = { selected: qObj.answer, status: "correct", ts: Date.now() };
           saveState();
           renderWrongView();
           updateGlobalBadges();
@@ -1938,7 +1946,7 @@
       const q = calcMcq.list[calcMcq.index];
       const idx = Number(btn.dataset.cmOpt);
       const ok = idx === q.answer;
-      state.records[q.id] = { selected: idx, status: ok ? "correct" : "wrong" };
+      state.records[q.id] = { selected: idx, status: ok ? "correct" : "wrong", ts: Date.now() };
       saveState();
       renderCalcMcq();
       if (!ok) {
@@ -1955,7 +1963,7 @@
       const q = calcMcq.list[calcMcq.index];
       if (!q) return;
       if (!state.records[q.id] || state.records[q.id].status === "unsure") {
-        state.records[q.id] = { selected: null, status: "unsure" };
+        state.records[q.id] = { selected: null, status: "unsure", ts: Date.now() };
         saveState();
       }
       renderCalcMcq();
@@ -2153,6 +2161,25 @@ D. Doanh nghiệp xuất nhập khẩu nông sản`;
       }
     });
   }
+
+  // ---- Live Cross-Device Cloud Sync Refresh ----
+  window.addEventListener("onthi-state-synced", () => {
+    Object.assign(state, loadState());
+    const chkAuto = document.getElementById("chk-autoplay-wrong");
+    if (chkAuto) chkAuto.checked = !!state.autoplayOnWrong;
+    document.querySelectorAll(".speed-btn").forEach((b) => {
+      b.classList.toggle("active", Number(b.dataset.speed) === (state.playbackSpeed || 1));
+    });
+    updateGlobalBadges();
+    updateCustomCount();
+    updateCalcMasteryPill();
+    renderHome();
+    if (currentView === "practice") applyPracticeFilters(false);
+    else if (currentView === "wrong") renderWrongView();
+    else if (currentView === "videos") renderVideoLibrary();
+    else if (currentView === "formulas") renderFormulaTrainer();
+    else if (currentView === "flashcards") renderFlashcard();
+  });
 
   // ---- Boot ----
   bindEvents();

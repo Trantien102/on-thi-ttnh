@@ -2396,9 +2396,9 @@
     "question": "Tiếp hợp đồng Quyền chọn MUA 100.000 USD ở K = 25.000 (phí 200 VND/USD). Nếu lúc đáo hạn tỷ giá thị trường giảm mạnh xuống còn 24.400 VND/USD, nhà đầu tư làm gì và kết quả lỗ/lãi là bao nhiêu?",
     "options": [
       "Bỏ không thực hiện quyền chọn; lỗ đúng bằng tiền phí 20 triệu đồng",
-      "Bắt buộc mua giá 25.000 và lỗ 80 triệu đồng",
-      "Lời ròng 40 triệu đồng",
-      "Không lỗ đồng nào vì được hoàn phí"
+      "Bắt buộc thực hiện mua giá 25.000; lỗ tổng cộng 80 triệu đồng",
+      "Thực hiện quyền chọn mua ngay; thu lợi nhuận ròng 40 triệu đồng",
+      "Hủy bỏ hợp đồng quyền chọn; hòa vốn hoàn toàn do được hoàn phí"
     ],
     "answer": 0,
     "explanation": "Option cho bạn QUYỀN chứ KHÔNG có nghĩa vụ! Mua ngoài thị trường rẻ hơn (24.400 < 25.000) nên bỏ quyền chọn ➔ lỗ tối đa đúng bằng phí = 200 × 100.000 = 20 triệu đồng."
@@ -2415,8 +2415,8 @@
     "options": [
       "USD tăng giá khoảng 1,96% so với VND",
       "USD giảm giá khoảng 1,96% so với VND",
-      "USD tăng giá 6,00%",
-      "Không đổi"
+      "USD tăng giá ở mức 6,00% so với VND",
+      "USD không thay đổi giá trị so với VND"
     ],
     "answer": 0,
     "explanation": "e_f(USD) = (1 + 0,04) / (1 + 0,02) − 1 = 1,04 / 1,02 − 1 = +1,96%. Việt Nam lạm phát cao hơn Mỹ nên USD tăng giá 1,96% (VND mất giá)."
@@ -2433,8 +2433,8 @@
     "options": [
       "JPY tăng giá khoảng 3,96% so với USD",
       "JPY giảm giá khoảng 3,96% so với USD",
-      "JPY giảm giá 4,00%",
-      "JPY tăng giá 6,00%"
+      "JPY giảm giá ở mức 4,00% so với USD",
+      "JPY tăng giá ở mức 6,00% so với USD"
     ],
     "answer": 0,
     "explanation": "e_f(JPY) = (1 + 0,05) / (1 + 0,01) − 1 = 1,05 / 1,01 − 1 = +3,96% (Nhật lãi suất thấp hơn nên JPY dự báo tăng giá so với USD)."
@@ -2593,9 +2593,9 @@
     "difficulty": "Trung bình",
     "question": "Ngân hàng đang có Vốn tự có 14.000 tỷ đồng và Tổng Tài sản Có rủi ro RWA = 200.000 tỷ đồng. Để đáp ứng chuẩn tối thiểu CAR = 8%, ngân hàng cần tăng thêm ít nhất bao nhiêu Vốn tự có?",
     "options": [
-      "2.000 tỷ đồng",
-      "1.600 tỷ đồng",
-      "6.000 tỷ đồng",
+      "Cần tăng thêm 2.000 tỷ đồng",
+      "Cần tăng thêm 1.600 tỷ đồng",
+      "Cần tăng thêm 6.000 tỷ đồng",
       "Đã đạt chuẩn, không cần tăng"
     ],
     "answer": 0,
@@ -2990,9 +2990,9 @@
     "question": "Cổng Open API xử lý ổn định 2.000 bản ghi/giây liên tục trong 5 phút (300 giây), mỗi bản ghi nặng 5 kB. Tổng dung lượng dữ liệu truyền tải (1 MB = 1.000 kB) là:",
     "options": [
       "3.000 MB (3 GB)",
-      "300 MB",
-      "1.500 MB",
-      "50 MB"
+      "300 MB (0,3 GB)",
+      "1.500 MB (1,5 GB)",
+      "50 MB (0,05 GB)"
     ],
     "answer": 0,
     "explanation": "Bước 1: Tổng bản ghi = 2.000 × 300 = 600.000 bản ghi. Bước 2: Dung lượng = 600.000 × 5 kB = 3.000.000 kB = 3.000 MB (3 GB)!"
@@ -3107,10 +3107,10 @@
     "clipId": "calc_07",
     "scenario": "Tính Tổng lợi tức của nhà đầu tư khi mua Chứng chỉ tiền gửi (CCTG), nhận lãi rồi bán lại trên thị trường thứ cấp.",
     "options": [
-      "Chỉ bằng Tiền lãi danh nghĩa",
+      "Chỉ tính riêng phần tiền lãi danh nghĩa",
       "Tiền lãi nhận được + (Giá bán − Giá mua)",
-      "Giá bán − Giá mua (không có tiền lãi)",
-      "Mệnh giá × (360 / n)"
+      "Giá bán − Giá mua (không tính tiền lãi)",
+      "Mệnh giá × (360 / số ngày nắm giữ n)"
     ],
     "answer": 1,
     "why": "CCTG vừa trả lãi vừa là công cụ vô danh có thể chuyển nhượng nên Tổng lợi tức = Tiền lãi + Chênh lệch giá mua bán."
@@ -3124,7 +3124,7 @@
       "P = (F + C) × (1 + r)",
       "P = (F + C) / (1 + r)",
       "P = F / (1 + r) − C",
-      "P = C / r"
+      "P = (F − C) / (1 + r)"
     ],
     "answer": 1,
     "why": "Chiết khấu tổng dòng tiền chắc chắn nhận sau 1 năm (F + C) về hiện tại bằng cách chia cho (1 + r) — r tăng làm mẫu tăng nên P giảm!"
@@ -3149,10 +3149,10 @@
     "clipId": "calc_10",
     "scenario": "Mua trái phiếu giá P₀, nhận tiền lãi coupon C trong năm rồi bán lại cuối năm với giá P₁. Tính tỷ suất sinh lời RET.",
     "options": [
-      "RET = C / P₀",
+      "RET = [C + (P₀ − P₁)] / P₀",
       "RET = [C + (P₁ − P₀)] / P₀",
-      "RET = (P₁ − P₀) / P₁",
-      "RET = (C + P₁) / F"
+      "RET = [C + (P₁ − P₀)] / P₁",
+      "RET = [C + (P₁ − P₀)] / F"
     ],
     "answer": 1,
     "why": "RET bao gồm cả Lợi suất hiện hành (C / P₀) CỘNG với Tỷ suất lãi/lỗ vốn [(P₁ − P₀) / P₀]."
@@ -3164,9 +3164,9 @@
     "scenario": "Doanh nghiệp mang hối phiếu mệnh giá F còn n ngày đáo hạn đi chiết khấu tại NHTM (lãi suất d/năm, cơ sở 360 ngày). Tính tiền DN thực nhận.",
     "options": [
       "F − [F × d × (n / 360)] − Phí",
-      "F + [F × d × (n / 360)]",
-      "F / (1 + d)",
-      "F × d × (360 / n)"
+      "F + [F × d × (n / 360)] − Phí",
+      "F − [F × d × (360 / n)] − Phí",
+      "F − [F × d × (n / 360)] + Phí"
     ],
     "answer": 0,
     "why": "Ngân hàng khấu trừ ngay tiền lãi chiết khấu L = F × d × (n/360) và phí (nếu có) ra khỏi mệnh giá F."
@@ -3178,9 +3178,9 @@
     "scenario": "Tính Tỷ lệ Thu nhập lãi cận biên (NIM) đo hiệu quả sinh lời cốt lõi của một Ngân hàng Thương mại.",
     "options": [
       "NIM = [(Thu nhập lãi − Chi phí lãi) / Tổng Tài sản sinh lời] × 100%",
-      "NIM = (Tổng Cho vay / Tổng Tiền gửi) × 100%",
-      "NIM = (Thu nhập lãi / Chi phí lãi) × 100%",
-      "NIM = (Vốn chủ sở hữu / Tổng Tài sản) × 100%"
+      "NIM = [(Thu nhập lãi + Chi phí lãi) / Tổng Tài sản sinh lời] × 100%",
+      "NIM = [(Thu nhập lãi − Chi phí lãi) / Tổng Tiền gửi huy động] × 100%",
+      "NIM = [(Thu nhập lãi − Chi phí lãi) / Tổng Vốn chủ sở hữu] × 100%"
     ],
     "answer": 0,
     "why": "NIM = Thu nhập lãi thuần (NII = Thu nhập lãi − Chi phí lãi) chia cho Tổng Tài sản sinh lời bình quân."
@@ -3193,8 +3193,8 @@
     "options": [
       "(1 / rr) × ΔD₀",
       "(1 − rr) × ΔD₀",
-      "rr × ΔD₀",
-      "[(1 + c) / (rr + c)] × ΔD₀"
+      "(1 + rr) × ΔD₀",
+      "[(1−rr)/rr] × ΔD₀"
     ],
     "answer": 1,
     "why": "Bẫy kinh điển! Một NH đơn lẻ phải giữ lại rr × ΔD₀, chỉ được cho vay tối đa phần còn lại (1 − rr) × ΔD₀. Chỉ CẢ HỆ THỐNG mới nhân (1 / rr)!"
@@ -3235,8 +3235,8 @@
     "options": [
       "m2 = (1 + c + t + f) / (rr + e + c)",
       "m2 = (1 + c) / (rr + e + c + t + f)",
-      "m2 = (1 + t + f) / (rr + e)",
-      "m2 = m1 × (t + f)"
+      "m2 = (rr + e + c) / (1 + c + t + f)",
+      "m2 = (1 + c + t + f) / (1 + rr + e)"
     ],
     "answer": 0,
     "why": "Tử số mở rộng thêm (t + f) vì tiền gửi tiết kiệm và MMF thuộc M2, còn mẫu số (rr + e + c) giữ nguyên (với quy ước đơn giản không trích rr cho T)."
@@ -3261,10 +3261,10 @@
     "clipId": "calc_17",
     "scenario": "Đề cho Vốn cấp 1, Vốn cấp 2 và các nhóm Tài sản Có kèm trọng số rủi ro (0%, 50%, 100%), yêu cầu đánh giá ngân hàng có đạt chuẩn an toàn vốn Basel II hay không.",
     "options": [
-      "CAR = (Vốn cấp 1 + Vốn cấp 2) / Tổng RWA × 100% (chuẩn ≥ 8%)",
-      "NIM = (Lãi thu − Lãi trả) / Tổng TS sinh lời",
-      "GAP = RSA − RSL",
-      "m1 = (1+c) / (rr+e+c)"
+      "CAR = (Vốn cấp 1 + Vốn cấp 2) / Tổng RWA × 100%",
+      "NIM = (Lãi thu − Lãi trả) / Tổng TS sinh lời × 100%",
+      "GAP = TS nhạy cảm lãi suất (RSA) − Nợ nhạy cảm (RSL)",
+      "m1 = (1 + c) / (rr + e + c) (Số nhân cung tiền M1)"
     ],
     "answer": 0,
     "why": "Tỷ lệ an toàn vốn tối thiểu CAR luôn lấy Tổng Vốn tự có (Cấp 1 + Cấp 2) chia Tổng Tài sản Có quy đổi rủi ro RWA!"
@@ -3275,10 +3275,10 @@
     "clipId": "calc_23",
     "scenario": "Đề cho thu nhập tháng và tỷ trọng chi tiêu từng nhóm (Thiết yếu, Mong muốn) trên ứng dụng tài chính cá nhân, yêu cầu tính số tiền còn lại để tiết kiệm.",
     "options": [
-      "Còn lại = Thu nhập − Tổng đã phân bổ = Thu nhập × (1 − Tổng tỷ trọng)",
-      "M2 = M1 + T + MMF",
-      "Số cặp giá = N(N−1)/2",
-      "P = F × (1 − i_d × n/360)"
+      "Còn lại = Thu nhập − Tổng phân bổ = Thu nhập × (1 − Tổng tỷ trọng)",
+      "Cung tiền M2 = M1 + Tiền gửi có kỳ hạn (T) + Quỹ thị trường tiền tệ (MMF)",
+      "Số cặp giá trao đổi trực tiếp = N × (N − 1) / 2 (với N loại hàng hóa)",
+      "Giá mua chiết khấu P = Mệnh giá F × (1 − Lãi suất chiết khấu i_d × n/360)"
     ],
     "answer": 0,
     "why": "Số tiền một mục = Thu nhập × tỷ trọng; phần còn lại = Thu nhập trừ đi tổng các khoản đã phân bổ."
@@ -3289,10 +3289,10 @@
     "clipId": "calc_24",
     "scenario": "Đề cho số bản ghi giao dịch xử lý trong số phút nhất định và kích thước kB mỗi bản ghi, yêu cầu tính tốc độ bản ghi/giây và dung lượng MB (1 MB = 1.000 kB).",
     "options": [
-      "Tốc độ = Bản ghi / Giây  |  Dung lượng (MB) = (Bản ghi × kB) / 1.000",
-      "CAR = Vốn tự có / RWA",
-      "V = (P × Y) / M",
-      "i = (F − P)/P × 360/n"
+      "Tốc độ = Bản ghi / Giây | Dung lượng (MB) = (Bản ghi × kB) / 1.000",
+      "Tỷ lệ an toàn vốn CAR = (Vốn cấp 1 + Vốn cấp 2) / Tổng RWA × 100%",
+      "Vòng quay tiền V = (Mức giá P × Sản lượng thực Y) / Cung tiền M",
+      "Lãi suất đầu tư i = [(Mệnh giá F − Giá mua P) / P] × (360 / n)"
     ],
     "answer": 0,
     "why": "Công thức Chương 6 Big Data: đổi thời gian ra giây để tính Velocity và chia 1.000 từ kB sang MB theo hệ thập phân!"
@@ -3304,9 +3304,9 @@
     "scenario": "Đề cho lãi suất danh nghĩa i = 10% và lạm phát dự kiến π = 4%, yêu cầu tính lãi suất thực r CHÍNH XÁC theo hiệu ứng Fisher.",
     "options": [
       "r = (1 + i)/(1 + π) − 1 (Xấp xỉ: r ≈ i − π)",
-      "i_c = Coupon / P",
-      "e_f = (1+I_h)/(1+I_f) − 1",
-      "P = (C + F)/(1 + r)"
+      "i_c = Tiền lãi coupon C / Giá thị trường P",
+      "e_f = (1 + I_h)/(1 + I_f) − 1 (e_f ≈ I_h − I_f)",
+      "P = (Tiền lãi C + Mệnh giá F) / (1 + r)"
     ],
     "answer": 0,
     "why": "Phương trình Fisher chính xác là (1 + i) = (1 + r)(1 + π) ➔ r = (1+i)/(1+π) − 1."
@@ -3317,10 +3317,10 @@
     "clipId": "calc_14",
     "scenario": "Đề cho lạm phát trong nước và lạm phát nước ngoài, yêu cầu dự báo phần trăm tăng/giảm giá của đồng ngoại tệ theo Ngang giá Sức mua (PPP).",
     "options": [
-      "e_f = (1 + I_h)/(1 + I_f) − 1",
-      "RET = [C + (P1 − P0)] / P0",
-      "ΔD = ΔR / rr",
-      "ΔNII = GAP × Δi"
+      "e_f = (1 + I_h) / (1 + I_f) − 1",
+      "RET = (C / P₀) + (P₁ − P₀) / P₀",
+      "ΔD = (1 / rr) × ΔR (với c = e = 0)",
+      "ΔNII = GAP × Δi = (RSA − RSL) × Δi"
     ],
     "answer": 0,
     "why": "Ngang giá sức mua tương đối (PPP) xác định biến động ngoại tệ qua tỷ số (1 + I_h)/(1 + I_f) − 1."
@@ -3331,10 +3331,10 @@
     "clipId": "calc_18",
     "scenario": "Đề cho Tài sản nhạy cảm lãi suất (RSA), Nợ nhạy cảm lãi suất (RSL) và mức thay đổi lãi suất thị trường Δi, hỏi Thu nhập lãi thuần NII tăng hay giảm bao nhiêu tỷ.",
     "options": [
-      "GAP = RSA − RSL  ➔  ΔNII = GAP × Δi",
+      "GAP = RSA − RSL ➔ ΔNII = GAP × Δi",
       "NII = Thu nhập lãi − Chi phí lãi",
-      "CAR = (Cấp 1 + Cấp 2) / RWA",
-      "m = 1 / rr"
+      "CAR = (Vốn cấp 1 + Vốn cấp 2) / RWA",
+      "m = 1 / rr ➔ ΔD = (1 / rr) × ΔR"
     ],
     "answer": 0,
     "why": "Mô hình Khe hở nhạy cảm lãi suất (GAP) tính ngay tác động biến động lãi suất tới lợi nhuận NH bằng ΔNII = (RSA − RSL) × Δi!"

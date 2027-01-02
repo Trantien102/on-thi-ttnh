@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cổng Ôn Thi Trắc Nghiệm Kèm Video Bài Giảng — TTNH &amp; Triết Học</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36' fill='%23fde047'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #f6f4ef;
@@ -40,11 +41,18 @@
       position: relative;
       overflow: hidden;
     }
+    .hero-top-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap; margin-bottom: 14px;
+    }
     .hero-badge {
       display: inline-flex; align-items: center; gap: 8px;
       background: rgba(255,255,255,0.13); border: 1px solid rgba(253,224,71,0.45);
       color: #fef08a; border-radius: 999px; padding: 6px 14px;
-      font-size: 13px; font-weight: 800; margin-bottom: 14px;
+      font-size: 13px; font-weight: 800; max-width: 100%;
+    }
+    #onthi-portal-sync-slot {
+      display: flex; align-items: center; gap: 8px; flex-shrink: 0; max-width: 100%;
     }
     .hero h1 { font-size: clamp(26px, 4vw, 38px); font-weight: 900; letter-spacing: -0.02em; margin-bottom: 10px; }
     .hero p { max-width: 760px; color: rgba(255,255,255,0.86); font-size: 15.5px; margin-bottom: 22px; }
@@ -120,7 +128,10 @@
 <body>
   <div class="wrap">
     <section class="hero">
-      <div class="hero-badge">🎓 CỔNG ÔN THI TỔNG HỢP 2 MÔN · TRẮC NGHIỆM KÈM VIDEO BÀI GIẢNG</div>
+      <div class="hero-top-row">
+        <div class="hero-badge">🎓 CỔNG ÔN THI TỔNG HỢP 2 MÔN · TRẮC NGHIỆM KÈM VIDEO BÀI GIẢNG</div>
+        <div id="onthi-portal-sync-slot"></div>
+      </div>
       <h1>Học Sâu &amp; Luyện Đề Thông Minh — Sai Câu Nào Xem Ngay Clip Giải Thích</h1>
       <p>Toàn bộ 2 học phần <strong>Tiền tệ, Ngân hàng &amp; Fintech (Bản V2 mới nhất)</strong> và <strong>Triết học Mác – Lênin</strong> được gộp chung trong một nền tảng duy nhất. Tiến độ làm bài, câu sai và thẻ ghi nhớ của từng môn được lưu tự động ngay trên trình duyệt của bạn.</p>
       <div class="hero-stats">
@@ -215,14 +226,20 @@
           return { done, wrong, pct: Math.min(100, Math.round((done / total) * 100)) };
         } catch (_) { return { done: 0, wrong: 0, pct: 0 }; }
       }
-      const t1 = readDone("ttnh_quiz_state_v1", 462);
-      const t2 = readDone("triet_quiz_state_v1", 361);
-      document.getElementById("portal-total-done").textContent = t1.done + t2.done;
-      document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 462 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
-      document.getElementById("ttnh-prog-fill").style.width = t1.pct + "%";
-      document.getElementById("triet-prog-text").textContent = `${t2.done} / 361 câu (${t2.pct}%)${t2.wrong ? " · " + t2.wrong + " câu cần ôn" : ""}`;
-      document.getElementById("triet-prog-fill").style.width = t2.pct + "%";
+      function refreshPortalStats() {
+        const t1 = readDone("ttnh_quiz_state_v1", 462);
+        const t2 = readDone("triet_quiz_state_v1", 361);
+        document.getElementById("portal-total-done").textContent = t1.done + t2.done;
+        document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 462 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
+        document.getElementById("ttnh-prog-fill").style.width = t1.pct + "%";
+        document.getElementById("triet-prog-text").textContent = `${t2.done} / 361 câu (${t2.pct}%)${t2.wrong ? " · " + t2.wrong + " câu cần ôn" : ""}`;
+        document.getElementById("triet-prog-fill").style.width = t2.pct + "%";
+      }
+      refreshPortalStats();
+      window.addEventListener("onthi-state-synced", refreshPortalStats);
+      window.addEventListener("storage", refreshPortalStats);
     })();
   </script>
+  <script src="./cloud_sync.js?v=1"></script>
 </body>
 </html>

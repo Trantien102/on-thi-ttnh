@@ -8,10 +8,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Triết học ra đời dựa trên mấy nguồn gốc cơ bản? (Cẩn thận bẫy tách nguồn gốc giai cấp!)",
     "options": [
-      "1 nguồn gốc duy nhất (nhận thức)",
+      "1 nguồn gốc duy nhất: Nguồn gốc nhận thức khái quát",
       "2 nguồn gốc: Nguồn gốc nhận thức và Nguồn gốc xã hội",
-      "3 nguồn gốc: Tự nhiên, xã hội và giai cấp",
-      "4 nguồn gốc: Tự nhiên, xã hội, tư duy và tôn giáo"
+      "3 nguồn gốc: Nguồn gốc tự nhiên, xã hội và giai cấp",
+      "4 nguồn gốc: Nguồn gốc tự nhiên, xã hội, tư duy, tôn giáo"
     ],
     "answer": 1,
     "explanation": "Bẫy thi kinh điển: Triết học chỉ có ĐÚNG 2 nguồn gốc là Nguồn gốc nhận thức (tư duy khái quát) và Nguồn gốc xã hội (phân công lao động trí óc – chân tay và phân chia giai cấp). Nguồn gốc giai cấp nằm bên trong nguồn gốc xã hội chứ không tách thành nguồn gốc thứ 3!",
@@ -31,8 +31,8 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong lịch sử triết học, đỉnh cao cuối cùng của quan niệm 'Triết học là khoa học của mọi khoa học' gắn liền với nhà triết học nào?",
     "options": [
-      "Arixtốt thời Hy Lạp cổ đại",
-      "Tôma Đacanh thời Trung cổ",
+      "Arixtốt trong Triết học Hy Lạp cổ đại",
+      "Tôma Đacanh trong Triết học Tây Âu Trung cổ",
       "G.W.F. Hêghen trong Triết học cổ điển Đức",
       "L. Phoiơbắc trong Triết học cổ điển Đức"
     ],
@@ -54,10 +54,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Sự khác biệt căn bản nhất giữa Thế giới quan triết học với Thế giới quan thần thoại và tôn giáo nằm ở đâu?",
     "options": [
-      "Thế giới quan triết học dựa trên đức tin và cảm tính",
-      "Thế giới quan triết học dùng hệ thống khái niệm, phạm trù, quy luật và hướng về lý trí, kiểm nghiệm",
-      "Thế giới quan triết học chỉ nghiên cứu thế giới tâm linh",
-      "Thế giới quan triết học xuất hiện sớm nhất trong lịch sử loài người"
+      "Thế giới quan triết học giải thích vạn vật chủ yếu bằng trực giác cảm tính, biểu tượng và đức tin",
+      "Thế giới quan triết học dùng khái niệm, phạm trù, quy luật, hướng về lý trí và sự kiểm nghiệm",
+      "Thế giới quan triết học chỉ tập trung mô tả thế giới siêu nhiên và các thực thể tâm linh thuần túy",
+      "Thế giới quan triết học xuất hiện sớm nhất, có trước mọi hình thức tư duy thần thoại nguyên thủy"
     ],
     "answer": 1,
     "explanation": "Thần thoại và tôn giáo dựa chủ yếu vào cảm tính và đức tin; còn Thế giới quan triết học diễn tả bằng hệ thống phạm trù, quy luật chặt chẽ, hướng về lý trí và đòi hỏi kiểm nghiệm những điều hoài nghi.",
@@ -77,8 +77,8 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong tác phẩm nào Ph.Ăngghen đã trình bày kinh điển định nghĩa Vấn đề cơ bản của triết học?",
     "options": [
-      "Chống Đuyrinh",
-      "Biện chứng của tự nhiên",
+      "Ông Ơgien Đuyrinh đảo lộn khoa học (Chống Đuyrinh)",
+      "Sự phát triển của chủ nghĩa xã hội từ không tưởng đến khoa học",
       "Lútvích Phoiơbắc và sự cáo chung của triết học cổ điển Đức",
       "Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước"
     ],
@@ -169,10 +169,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Công lao tích cực lớn nhất của Chủ nghĩa duy vật chất phác thời cổ đại là gì?",
     "options": [
-      "Đưa ra phương pháp luận biện chứng khoa học",
+      "Xây dựng hoàn chỉnh hệ thống phương pháp luận biện chứng duy vật mang tính khoa học",
       "Xuất phát từ chính bản thân giới tự nhiên để giải thích thế giới thay vì thần linh",
-      "Phân tích sâu sắc các quy luật phát triển xã hội",
-      "Chứng minh cấu tạo nguyên tử bằng thực nghiệm vật lý hiện đại"
+      "Phân tích có hệ thống các quy luật kinh tế và động lực vận động của lịch sử xã hội",
+      "Chứng minh chính xác cấu tạo hạ nguyên tử nhờ các phương pháp thực nghiệm hiện đại"
     ],
     "answer": 1,
     "explanation": "Dù còn mộc mạc trực quan và đồng nhất vật chất với vật thể cụ thể, công lao lớn của CNDV cổ đại là lấy chính giới tự nhiên để giải thích giới tự nhiên.",
@@ -192,10 +192,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Theo Ph.Ăngghen, đòn phản bác sắc bén và thuyết phục nhất để bác bỏ thuyết Bất khả tri ('vật tự nó' của Cantơ) là gì?",
     "options": [
-      "Lập luận lôgic thuần túy trong sách vở",
+      "Những lập luận lôgic hình thức thuần túy được suy diễn trong sách vở",
       "Hoạt động thực tiễn, đặc biệt là thực nghiệm và sản xuất công nghiệp",
-      "Niềm tin tôn giáo về trí tuệ con người",
-      "Trực giác cá nhân của các nhà triết học"
+      "Niềm tin tôn giáo khẳng định khả năng nhận thức vô hạn của con người",
+      "Trực giác cảm tính riêng lẻ và suy tư thuần túy của các nhà triết học"
     ],
     "answer": 1,
     "explanation": "Ph.Ăngghen chỉ rõ: khi con người bằng thực nghiệm và công nghiệp tự tạo ra được vật chất mà trước đó tưởng là bí ẩn, thì 'vật tự nó' của Cantơ lập tức biến thành 'vật cho ta'.",
@@ -215,10 +215,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Một chủ quán cà phê thấy doanh thu sụt giảm liền chỉ đổ lỗi duy nhất cho 'tháng này trời mưa' mà không xem xét chất lượng đồ uống, giá cả, phục vụ và đối thủ. Chủ quán đang mắc lối tư duy nào?",
     "options": [
-      "Tư duy biện chứng toàn diện",
+      "Phương pháp tư duy biện chứng toàn diện",
       "Phương pháp tư duy siêu hình, phiến diện",
-      "Chủ nghĩa khả tri",
-      "Phương pháp lịch sử – cụ thể"
+      "Quan điểm triết học của thuyết khả tri",
+      "Phương pháp nhận thức lịch sử – cụ thể"
     ],
     "answer": 1,
     "explanation": "Tách rời sự việc khỏi mạng lưới mối liên hệ đa chiều và chỉ nhìn một yếu tố cô lập bên ngoài chính là biểu hiện thực tiễn của phương pháp tư duy siêu hình, phiến diện.",
@@ -241,7 +241,7 @@ window.TRIET_QUESTIONS_BONUS = [
       "Thế giới quan duy vật nhưng phương pháp luận siêu hình",
       "Thế giới quan duy tâm nhưng phương pháp luận biện chứng",
       "Cả thế giới quan và phương pháp luận đều duy tâm siêu hình",
-      "Chỉ dừng ở trực quan tự phát cổ đại"
+      "Thế giới quan tự phát, chỉ dừng ở biện chứng trực quan cổ đại"
     ],
     "answer": 1,
     "explanation": "Hêghen xây dựng hệ thống phép biện chứng rất đồ sộ (PPL biện chứng), nhưng lại đặt trên nền tảng 'ý niệm tuyệt đối' sản sinh ra tự nhiên và xã hội (TGQ duy tâm).",
@@ -284,10 +284,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Ba phong trào đấu tranh tiêu biểu của giai cấp vô sản Tây Âu thập niên 1830–1840 tạo tiền đề xã hội cho Triết học Mác ra đời là:",
     "options": [
-      "Công xã Pari, Cách mạng Tháng Mười, Phong trào Hiến chương",
+      "Công xã Pari (Pháp), Cách mạng Tháng Mười (Nga) và Phong trào Hiến chương công nhân (Anh)",
       "Khởi nghĩa công nhân dệt Lyon (Pháp), công nhân Silesia (Đức) và Phong trào Hiến chương (Anh)",
-      "Cách mạng tư sản Pháp, Chiến tranh giành độc lập Mỹ, Cách mạng công nghiệp Anh",
-      "Cách mạng Tân Hợi, Cách mạng Nga 1905, Công xã Pari"
+      "Cách mạng tư sản Pháp (1789), Chiến tranh giành độc lập Mỹ và Cách mạng công nghiệp tại Anh",
+      "Cách mạng Tân Hợi (Trung Quốc), Cách mạng dân chủ tư sản Nga (1905) và Công xã Pari (Pháp)"
     ],
     "answer": 1,
     "explanation": "Ba phong trào công nhân lớn chứng tỏ giai cấp vô sản đã xuất hiện thành lực lượng chính trị độc lập thập niên 1830–1840 là Lyon (Pháp), Silesia (Đức) và Hiến chương (Anh).",
@@ -308,9 +308,9 @@ window.TRIET_QUESTIONS_BONUS = [
     "question": "Phát minh khoa học nào dưới đây KHÔNG nằm trong bộ 3 tiền đề khoa học tự nhiên đầu thế kỷ XIX dẫn tới sự ra đời của Triết học Mác?",
     "options": [
       "Định luật bảo toàn và chuyển hóa năng lượng",
-      "Học thuyết tế bào",
-      "Học thuyết tiến hóa của Đácuyn",
-      "Thuyết tương đối của Anhxtanh"
+      "Học thuyết tế bào về cấu tạo cơ thể sống",
+      "Học thuyết tiến hóa các loài của Đácuyn",
+      "Thuyết tương đối hẹp và rộng của Anhxtanh"
     ],
     "answer": 3,
     "explanation": "Bẫy thi cực hay gặp: Thuyết tương đối của Anhxtanh ra đời đầu thế kỷ XX (1905/1915) — gắn với bối cảnh Lênin bảo vệ vật chất ở Chương 2, KHÔNG phải 1 trong 3 phát minh KHTN tiền đề ra đời Triết học Mác!",
@@ -330,10 +330,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Khi kế thừa Triết học cổ điển Đức, C.Mác đã kế thừa trực tiếp yếu tố tích cực nào từ L. Phoiơbắc và khắc phục hạn chế nào của ông?",
     "options": [
-      "Kế thừa phép biện chứng, khắc phục duy tâm",
+      "Kế thừa phép biện chứng sâu sắc, khắc phục lập trường duy tâm khách quan thần bí",
       "Kế thừa chủ nghĩa duy vật, khắc phục tính siêu hình và duy tâm về lịch sử xã hội",
-      "Kế thừa học thuyết giá trị lao động, khắc phục không tưởng",
-      "Kế thừa thuyết tiến hóa, khắc phục bất khả tri"
+      "Kế thừa học thuyết giá trị lao động, khắc phục tính không tưởng trong xã hội học",
+      "Kế thừa thuyết tiến hóa tự nhiên, khắc phục chủ nghĩa bất khả tri về nhận thức"
     ],
     "answer": 1,
     "explanation": "Từ Hêghen, Mác kế thừa 'hạt nhân hợp lý' là Phép biện chứng (gạt bỏ duy tâm); còn từ Phoiơbắc, Mác kế thừa Chủ nghĩa duy vật (khắc phục siêu hình và duy tâm lịch sử).",
@@ -355,7 +355,7 @@ window.TRIET_QUESTIONS_BONUS = [
     "options": [
       "Bản thảo kinh tế – triết học (1844)",
       "Hệ tư tưởng Đức (1845–1846)",
-      "Chống Đuyrinh (1878)",
+      "Sự khốn cùng của triết học (1847)",
       "Bút ký triết học (1914–1916)"
     ],
     "answer": 1,
@@ -376,10 +376,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Vì sao nói Chủ nghĩa duy vật lịch sử là cống hiến vĩ đại nhất của C.Mác trong lịch sử triết học?",
     "options": [
-      "Vì trước Mác chưa có ai nghiên cứu giới tự nhiên",
-      "Vì lần đầu tiên đưa chủ nghĩa duy vật triệt để vào lĩnh vực lịch sử xã hội, giải mã quy luật vận động các HTKTXH",
-      "Vì đã biến triết học thành khoa học của mọi khoa học",
-      "Vì xóa bỏ hoàn toàn vai trò của ý thức xã hội"
+      "Vì trước C.Mác chưa từng có trường phái duy vật nào nghiên cứu bản chất giới tự nhiên và quy luật vật lý",
+      "Vì lần đầu đưa chủ nghĩa duy vật triệt để vào lĩnh vực xã hội, phát hiện quy luật vận động các HTKTXH",
+      "Vì đã khôi phục vị thế triết học làm khoa học của mọi khoa học, thay thế toàn bộ khoa học chuyên ngành",
+      "Vì đã xóa bỏ hoàn toàn tính độc lập tương đối và mọi vai trò tác động trở lại của ý thức xã hội"
     ],
     "answer": 1,
     "explanation": "Các nhà duy vật trước Mác đều 'nửa vời': duy vật về tự nhiên nhưng rơi vào duy tâm khi giải thích xã hội. C.Mác đã xây dựng CNDVLS giúp chủ nghĩa duy vật trở nên triệt để cả tự nhiên lẫn xã hội.",
@@ -399,10 +399,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Tác phẩm triết học kinh điển nào của V.I.Lênin ra đời năm 1909 nhằm đấu tranh chống chủ nghĩa duy tâm và bảo vệ phạm trù vật chất?",
     "options": [
-      "Nhà nước và cách mạng",
+      "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản",
       "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
-      "Chính sách kinh tế mới (NEP)",
-      "Làm gì?"
+      "Ba nguồn gốc và ba bộ phận cấu thành của chủ nghĩa Mác",
+      "Bệnh ấu trĩ “tả khuynh” trong phong trào cộng sản"
     ],
     "answer": 1,
     "explanation": "Năm 1909, V.I.Lênin xuất bản 'Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán' chứa đựng Định nghĩa vật chất bất hủ giải tỏa khủng hoảng vật lý học.",
@@ -422,10 +422,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Nếu tuyệt đối hóa vai trò của triết học, biến các nguyên lý triết học thành công thức cứng nhắc thay thế khoa học chuyên ngành sẽ dẫn đến sai lầm nào?",
     "options": [
-      "Chủ nghĩa thực chứng",
+      "Chủ nghĩa thực chứng cực đoan",
       "Chủ nghĩa giáo điều, rập khuôn",
-      "Chủ nghĩa hoài nghi",
-      "Bệnh mò mẫm tự phát"
+      "Chủ nghĩa hoài nghi bất khả tri",
+      "Bệnh kinh nghiệm, mò mẫm tự phát"
     ],
     "answer": 1,
     "explanation": "Cần tránh cả 2 cực đoan: xem thường triết học → sa vào mò mẫm mất phương hướng; tuyệt đối hóa triết học → sa vào chủ nghĩa giáo điều, thiếu sáng tạo!",
@@ -445,10 +445,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Bài học thực tiễn lớn nhất từ công cuộc Đổi mới ở Việt Nam từ năm 1986 dưới ánh sáng Triết học Mác – Lênin là gì?",
     "options": [
-      "Đóng cửa kinh tế để giữ ổn định",
-      "Đổi mới tư duy lý luận, tôn trọng quy luật khách quan, phát triển kinh tế thị trường định hướng XHCN nhiều thành phần",
-      "Xóa bỏ mọi thành phần kinh tế tư nhân ngay lập tức",
-      "Chỉ cần đổi mới công nghệ, không cần đổi mới tư duy"
+      "Duy trì triệt để cơ chế kế hoạch hóa tập trung bao cấp, đóng cửa kinh tế để bảo đảm sự ổn định tuyệt đối",
+      "Đổi mới tư duy, tôn trọng quy luật khách quan, xây dựng kinh tế thị trường định hướng XHCN nhiều thành phần",
+      "Xóa bỏ ngay lập tức mọi thành phần kinh tế tư nhân, thiết lập chế độ công hữu thuần nhất trên toàn quốc",
+      "Chỉ cần tập trung nhập khẩu công nghệ kỹ thuật hiện đại mà không cần đổi mới tư duy và thể chế quản lý"
     ],
     "answer": 1,
     "explanation": "Đổi mới từ 1986 là kết quả trực tiếp của việc vận dụng sáng tạo thế giới quan và phương pháp luận duy vật biện chứng, từ bỏ duy ý chí bao cấp để tôn trọng quy luật khách quan.",
@@ -491,10 +491,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trước các phát hiện về tia X (Rơnghen), phóng xạ (Béccơren) và điện tử (Tômxơn), kết luận triết học sắc bén nhất của V.I.Lênin là gì?",
     "options": [
-      "Vật chất đã biến mất thành năng lượng thuần túy",
+      "Vật chất đã hoàn toàn biến mất, tan biến thành các dòng năng lượng và phương trình toán học",
       "Cái bị tiêu tan không phải vật chất mà là giới hạn hiểu biết cũ của con người về vật chất",
-      "Vật lý học đã hoàn toàn phá sản không còn đáng tin",
-      "Nguyên tử vẫn là hạt nhỏ nhất không thể phân chia"
+      "Khoa học vật lý hiện đại đã hoàn toàn phá sản và không còn khả năng phản ánh thế giới khách quan",
+      "Nguyên tử vẫn giữ nguyên tính bất biến, là hạt nhỏ nhất và tuyệt đối không thể phân chia tiếp"
     ],
     "answer": 1,
     "explanation": "Lênin khẳng định các phát minh mới không hề bác bỏ vật chất mà chỉ phá bỏ quan niệm siêu hình cũ, mở rộng hiểu biết sâu sắc hơn của nhân loại về cấu trúc vật chất vô tận.",
@@ -514,10 +514,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Vì sao V.I.Lênin sử dụng phương pháp định nghĩa đặc biệt (đối lập Vật chất với Ý thức) để định nghĩa phạm trù Vật chất?",
     "options": [
-      "Vì vật chất là một dạng vật thể hữu hình cụ thể",
+      "Vì vật chất chỉ là một dạng vật thể hữu hình cụ thể có khối lượng đo đếm được",
       "Vì vật chất là phạm trù rộng nhất, không thể quy về một khái niệm nào rộng hơn nó",
-      "Vì thời Lênin khoa học chưa biết đến nguyên tử",
-      "Vì ý thức rộng hơn vật chất"
+      "Vì vào đầu thế kỷ XX khoa học tự nhiên vẫn chưa khám phá được cấu tạo nguyên tử",
+      "Vì phạm trù ý thức có ngoại diên rộng lớn hơn nên bao trùm toàn bộ phạm trù vật chất"
     ],
     "answer": 1,
     "explanation": "Định nghĩa thông thường quy khái niệm hẹp vào khái niệm rộng hơn. Do Vật chất là phạm trù triết học rộng nhất nên chỉ có thể định nghĩa bằng cách đối lập trực tiếp với mặt đối lập của nó là Ý thức.",
@@ -560,10 +560,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Hiện tượng con vẹt bắt chước nói tiếng người hay con chó vẫy đuôi mừng chủ về bản chất thuộc trình độ phản ánh nào?",
     "options": [
-      "Phản ánh ý thức như con người",
+      "Phản ánh ý thức xã hội hoàn chỉnh giống như con người",
       "Phản ánh tâm lý (sinh học bậc cao), CHƯA phải ý thức",
-      "Phản ánh vật lý – hóa học thụ động",
-      "Tư duy trừu tượng lý tính"
+      "Phản ánh vật lý – hóa học thụ động của giới vô sinh",
+      "Phản ánh tư duy trừu tượng, khái quát trình độ lý tính"
     ],
     "answer": 1,
     "explanation": "Động vật bậc cao chỉ có phản ánh tâm lý (phản xạ có điều kiện), chưa có lao động chế tạo công cụ và hệ thống ngôn ngữ tư duy trừu tượng nên KHÔNG phải ý thức!",
@@ -583,10 +583,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Theo Triết học Mác – Lênin, so sánh giữa Trí tuệ nhân tạo (AI / máy tính hiện đại) với Ý thức con người, nhận định nào ĐÚNG?",
     "options": [
-      "AI mạnh hơn sẽ tự có ý thức xã hội hoàn toàn giống con người",
-      "AI và ý thức người là hai quá trình khác nhau về bản chất: AI chỉ là công cụ vật chất vận hành theo thuật toán con người thiết kế",
-      "Máy tính có thể tự tạo ra ý thức mà không cần con người",
-      "Ý thức con người cũng chỉ là một phần mềm giống AI"
+      "Khi năng lực tính toán đủ lớn, AI sẽ tự hình thành ý thức xã hội và cảm xúc đạo đức giống hệt con người",
+      "AI và ý thức khác nhau về bản chất: AI chỉ là công cụ vật chất vận hành theo thuật toán con người tạo ra",
+      "Hệ thống máy tính thế hệ mới có thể tự sản sinh ý thức độc lập mà không cần thực tiễn xã hội của con người",
+      "Ý thức con người về bản chất cũng chỉ là một chương trình phần mềm sinh học vận hành giống như AI"
     ],
     "answer": 1,
     "explanation": "Bẫy công nghệ thời đại 4.0: Máy tính/AI xử lý tín hiệu điện tử theo chương trình con người viết, không có đời sống thực tiễn xã hội, cảm xúc, nhu cầu và tự ý thức nên khác hẳn về bản chất với ý thức người.",
@@ -606,10 +606,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong câu nói nổi tiếng của C.Mác: 'Ý thức chẳng qua chỉ là vật chất được đem chuyển vào trong đầu óc của con người và được cải biến đi ở trong đó', cụm từ 'được cải biến đi' nhấn mạnh đặc điểm nào của ý thức?",
     "options": [
-      "Ý thức sao chép thụ động nguyên xi hiện thực",
+      "Ý thức chỉ sao chép thụ động, rập khuôn nguyên xi các sự vật khách quan",
       "Ý thức có tính năng động, sáng tạo (hình ảnh chủ quan của thế giới khách quan)",
-      "Ý thức tách rời hoàn toàn khỏi vật chất",
-      "Ý thức do thần linh ban tặng"
+      "Ý thức tồn tại độc lập, tách rời hoàn toàn khỏi thế giới vật chất bên ngoài",
+      "Ý thức mang bản chất siêu nhiên, do lực lượng thần linh tuyệt đối ban tặng"
     ],
     "answer": 1,
     "explanation": "'Cải biến đi ở trong đó' khẳng định ý thức không phải tấm gương chụp thụ động mà là sự phản ánh tích cực, chọn lọc, khái quát và sáng tạo.",
@@ -630,9 +630,9 @@ window.TRIET_QUESTIONS_BONUS = [
     "question": "Một sinh viên chưa ôn tập kiến thức nền nhưng tin rằng chỉ cần 'suy nghĩ tích cực và cầu nguyện' là chắc chắn qua môn điểm A. Sinh viên này đang mắc sai lầm nào?",
     "options": [
       "Bệnh chủ quan, duy ý chí (rơi vào chủ nghĩa duy tâm)",
-      "Chủ nghĩa duy vật siêu hình thụ động",
-      "Chủ nghĩa kinh nghiệm",
-      "Quan điểm toàn diện"
+      "Chủ nghĩa duy vật siêu hình, thụ động trước thực tế",
+      "Chủ nghĩa kinh nghiệm hẹp hòi, tuyệt đối hóa cảm tính",
+      "Quan điểm toàn diện gắn với nguyên tắc lịch sử – cụ thể"
     ],
     "answer": 0,
     "explanation": "Cường điệu sức mạnh của mong muốn chủ quan, bất chấp điều kiện thực tế và hành động thực tiễn là biểu hiện điển hình của bệnh chủ quan duy ý chí.",
@@ -652,10 +652,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Ý thức có thể trực tiếp tự mình làm biến đổi thế giới vật chất hay không?",
     "options": [
-      "Có, chỉ cần ý thức đủ mạnh sẽ tự làm thay đổi vật chất",
-      "Không, ý thức hoàn toàn bất lực không ảnh hưởng tới vật chất",
-      "Không trực tiếp, mà chỉ tác động làm biến đổi vật chất THÔNG QUA hoạt động thực tiễn của con người",
-      "Chỉ đúng trong lĩnh vực tự nhiên, sai trong xã hội"
+      "Có thể tác động trực tiếp: chỉ cần ý chí chủ quan đủ mạnh sẽ tự làm biến đổi thế giới vật chất",
+      "Hoàn toàn không: ý thức chỉ là cái bóng thụ động, bất lực và không hề ảnh hưởng tới vật chất",
+      "Không trực tiếp, mà chỉ làm biến đổi vật chất THÔNG QUA hoạt động thực tiễn của con người",
+      "Chỉ có thể biến đổi trực tiếp trong giới tự nhiên vô sinh, còn trong xã hội thì hoàn toàn không"
     ],
     "answer": 2,
     "explanation": "Bẫy thi kinh điển: Ý thức tự nó không di chuyển nổi một viên sỏi, nhưng thông qua hoạt động thực tiễn của con người, ý thức chỉ đạo hành động biến đổi sâu sắc thế giới vật chất.",
@@ -698,10 +698,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong quan điểm toàn diện, sai lầm nào xảy ra khi ta xem xét mọi mối liên hệ ngang bằng dàn trải, không phân biệt đâu là trọng tâm, đâu là bản chất?",
     "options": [
-      "Chủ nghĩa giáo điều",
+      "Chủ nghĩa giáo điều (rập khuôn)",
       "Chủ nghĩa chiết trung (cào bằng)",
-      "Chủ nghĩa duy cảm",
-      "Chủ nghĩa duy lý"
+      "Chủ nghĩa duy cảm (thuần cảm tính)",
+      "Chủ nghĩa duy lý (thuần lý tính)"
     ],
     "answer": 1,
     "explanation": "Quan điểm toàn diện yêu cầu chống cả 2 sai lầm: Phiến diện (chỉ thấy 1 mặt) và Chiết trung (ghép nối vô nguyên tắc, cào bằng mọi mặt không có trọng tâm trọng điểm) cùng Ngụy biện!",
@@ -721,10 +721,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Phân biệt khái niệm 'Tiến hóa' và 'Tiến bộ' trong Nguyên lý về sự phát triển:",
     "options": [
-      "Tiến hóa là biến đổi đột biến; Tiến bộ là đứng im",
-      "Tiến hóa là dạng phát triển diễn ra từ từ từ đơn giản đến phức tạp; Tiến bộ là quá trình cải thiện thực trạng xã hội hoàn thiện hơn",
-      "Tiến hóa và Tiến bộ hoàn toàn đối lập với phát triển",
-      "Tiến bộ chỉ có ở sinh giới, Tiến hóa chỉ có ở xã hội"
+      "Tiến hóa là những biến đổi đột biến làm đứt đoạn sự vật; còn Tiến bộ là trạng thái đứng im cân bằng tuyệt đối của xã hội",
+      "Tiến hóa là phát triển dần dần từ đơn giản đến phức tạp; còn Tiến bộ là quá trình cải thiện xã hội ngày càng hoàn thiện",
+      "Tiến hóa và Tiến bộ đều là hai xu hướng vận động hoàn toàn đối lập, tách rời và loại trừ hẳn quy luật phát triển chung",
+      "Tiến bộ chỉ xuất hiện trong giới sinh vật tự nhiên; còn Tiến hóa chỉ diễn ra riêng trong lĩnh vực chính trị – xã hội"
     ],
     "answer": 1,
     "explanation": "Tiến hóa (biến đổi dần dần từ đơn giản đến phức tạp) và Tiến bộ (cải thiện thực trạng xã hội lên trình độ hoàn thiện hơn) đều là những biểu hiện cụ thể của Phạm trù Phát triển.",
@@ -744,10 +744,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Mối quan hệ giữa 'Ngày và Đêm' kế tiếp nhau đều đặn hằng ngày có phải là mối quan hệ Nguyên nhân – Kết quả không?",
     "options": [
-      "Có, vì ngày luôn có trước đêm nên ngày sinh ra đêm",
-      "Không, vì tuy kế tiếp nhau về thời gian nhưng ngày không sản sinh ra đêm (cả hai cùng do Trái Đất tự quay quanh trục trước Mặt Trời)",
-      "Có, vì đó là quy luật tự nhiên",
-      "Chỉ là nguyên nhân vào mùa hè"
+      "Có, vì theo nguyên tắc nhân quả thì mọi hiện tượng xuất hiện trước về thời gian đều trực tiếp sinh ra cái sau",
+      "Không, vì ngày chỉ kế tiếp chứ không sản sinh ra đêm; cả hai cùng do Trái Đất tự quay quanh trục trước Mặt Trời",
+      "Có, vì mọi hiện tượng tự nhiên diễn ra tuần hoàn lặp đi lặp lại đều đặn hằng ngày đều là quan hệ nhân quả",
+      "Chỉ là quan hệ nguyên nhân – kết quả vào mùa hạ khi thời gian ban ngày dài hơn hẳn thời gian ban đêm"
     ],
     "answer": 1,
     "explanation": "Bẫy thi kinh điển: Nguyên nhân luôn có trước kết quả, nhưng KHÔNG phải mọi cái có trước đều là nguyên nhân của cái có sau — bắt buộc phải có mối liên hệ sản sinh!",
@@ -790,10 +790,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Nhận định nào sau đây ĐÚNG về mối quan hệ giữa Cái riêng và Cái chung?",
     "options": [
-      "Cái chung phong phú hơn cái riêng; cái riêng sâu sắc hơn cái chung",
-      "Cái riêng là cái toàn bộ nên phong phú hơn cái chung; còn cái chung là cái bộ phận nhưng sâu sắc hơn cái riêng",
-      "Cái chung tồn tại độc lập bên ngoài cái riêng",
-      "Cái riêng và cái chung đồng nhất hoàn toàn"
+      "Cái chung là cái toàn bộ nên phong phú hơn cái riêng; còn cái riêng chỉ là bộ phận nhưng sâu sắc hơn",
+      "Cái riêng là cái toàn bộ nên phong phú hơn cái chung; còn cái chung là bộ phận nhưng sâu sắc hơn",
+      "Cái chung có thể tồn tại độc lập ở bên ngoài cái riêng, không phụ thuộc vào sự tồn tại của cái riêng",
+      "Cái riêng và cái chung hoàn toàn đồng nhất nhau về cả nội dung, phạm vi phản ánh lẫn vai trò nhận thức"
     ],
     "answer": 1,
     "explanation": "Cái riêng bao gồm cái chung + cái đơn nhất nên phong phú hơn; còn cái chung phản ánh thuộc tính bản chất lặp lại ở nhiều cái riêng nên sâu sắc hơn!",
@@ -813,10 +813,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong quá trình học đại học 4 năm của sinh viên, việc tích lũy từng tín chỉ học phần qua các học kỳ là sự biến đổi về gì, còn lễ tốt nghiệp trở thành cử nhân là gì?",
     "options": [
-      "Đều là biến đổi về chất",
-      "Tích lũy tín chỉ là biến đổi về Lượng trong giới hạn Độ; đủ tín chỉ là Điểm nút; tốt nghiệp thành cử nhân là Bước nhảy thay đổi về Chất",
-      "Tích lũy tín chỉ là bước nhảy đột biến; tốt nghiệp là độ",
-      "Tất cả chỉ là thay đổi hình thức"
+      "Tích lũy từng tín chỉ và lễ tốt nghiệp cử nhân đều là các bước nhảy thay đổi trực tiếp về Chất ngay sau mỗi kỳ học",
+      "Tích lũy tín chỉ là biến đổi Lượng trong Độ; đủ tín chỉ là Điểm nút; tốt nghiệp thành cử nhân là Bước nhảy đổi Chất",
+      "Tích lũy tín chỉ là Bước nhảy đột biến liên tục; đạt đủ tín chỉ là Độ; còn tốt nghiệp chỉ là sự tích lũy thêm về Lượng",
+      "Cả quá trình học tập lẫn lễ tốt nghiệp chỉ là thay đổi hình thức bên ngoài, chưa hề tạo ra sự biến đổi nào về Chất"
     ],
     "answer": 1,
     "explanation": "Ví dụ kinh điển của Quy luật Lượng – Chất: tích lũy tín chỉ = Lượng thay đổi trong Độ; đạt đủ điều kiện tốt nghiệp = Điểm nút; từ sinh viên thành cử nhân = Bước nhảy đổi Chất!",
@@ -838,8 +838,8 @@ window.TRIET_QUESTIONS_BONUS = [
     "options": [
       "Tả khuynh (chủ quan nóng vội)",
       "Hữu khuynh (bảo thủ trì trệ)",
-      "Chủ nghĩa hoài nghi",
-      "Bất khả tri luận"
+      "Chủ nghĩa hoài nghi cực đoan",
+      "Bất khả tri luận (không thể biết)"
     ],
     "answer": 0,
     "explanation": "Trong Quy luật Lượng – Chất cần chống 2 bệnh: Tả khuynh (nóng vội đốt cháy giai đoạn khi chưa đủ lượng) và Hữu khuynh (bảo thủ, do dự không dám thực hiện bước nhảy khi lượng đã đạt điểm nút).",
@@ -859,10 +859,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Sự khác biệt căn bản nhất giữa Phủ định biện chứng và Phủ định siêu hình là gì?",
     "options": [
-      "Phủ định biện chứng do nguyên nhân bên ngoài tác động xóa sạch cái cũ",
-      "Phủ định biện chứng là tự phủ định do mâu thuẫn bên trong và có tính kế thừa chọn lọc cải tạo yếu tố tích cực của cái cũ",
-      "Phủ định siêu hình tạo ra đường xoáy ốc đi lên",
-      "Phủ định biện chứng chỉ diễn ra trong tư duy"
+      "Phủ định biện chứng xuất phát từ lực tác động bên ngoài nhằm xóa bỏ sạch trơn toàn bộ yếu tố của sự vật cũ",
+      "Phủ định biện chứng là tự phủ định do mâu thuẫn bên trong và có kế thừa chọn lọc yếu tố tích cực của cái cũ",
+      "Phủ định siêu hình giúp sự vật phát triển tiến lên theo đường xoáy ốc, còn phủ định biện chứng đi theo vòng tròn",
+      "Phủ định biện chứng chỉ diễn ra trong lĩnh vực tư duy lý luận, không tồn tại trong thế giới tự nhiên và xã hội"
     ],
     "answer": 1,
     "explanation": "Phủ định siêu hình bác bỏ sạch trơn do lực bên ngoài, cắt đứt sự phát triển; Phủ định biện chứng là tự thân giải quyết mâu thuẫn và kế thừa biện chứng để phát triển cao hơn.",
@@ -882,10 +882,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Thí nghiệm thả hai quả cầu nặng nhẹ khác nhau từ tháp nghiêng Pisa của Galilê bác bỏ quan niệm hàng nghìn năm của Arixtốt là minh chứng kinh điển cho vai trò nào của Thực tiễn?",
     "options": [
-      "Thực tiễn là động lực duy nhất của sản xuất",
+      "Thực tiễn là nguồn động lực duy nhất của mọi sản xuất",
       "Thực tiễn là tiêu chuẩn duy nhất để kiểm tra chân lý",
-      "Thực tiễn chỉ là nhận thức cảm tính",
-      "Thực tiễn thay thế hoàn toàn tư duy lý luận"
+      "Thực tiễn chỉ là một giai đoạn nhận thức cảm tính đơn lẻ",
+      "Thực tiễn thay thế hoàn toàn vai trò của tư duy lý luận"
     ],
     "answer": 1,
     "explanation": "Chỉ có thông qua thực nghiệm (một trong 3 hình thức cơ bản của thực tiễn) mới kiểm chứng khách quan được tính đúng sai của một lý thuyết khoa học.",
@@ -928,10 +928,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Tuyệt đối hóa vai trò của nhận thức cảm tính và hạ thấp tư duy lý tính sẽ dẫn đến khuynh hướng sai lầm nào?",
     "options": [
-      "Chủ nghĩa duy lý cực đoan",
+      "Chủ nghĩa duy lý (tuyệt đối hóa lý tính)",
       "Chủ nghĩa duy cảm (kinh nghiệm hẹp hòi)",
-      "Chủ nghĩa bất khả tri",
-      "Chủ nghĩa duy tâm khách quan"
+      "Chủ nghĩa bất khả tri (phủ nhận tri thức)",
+      "Chủ nghĩa duy tâm khách quan thần bí"
     ],
     "answer": 1,
     "explanation": "Nhận thức cảm tính và lý tính thống nhất bổ sung nhau: tuyệt đối hóa cảm tính → Chủ nghĩa duy cảm; phủ nhận cảm tính, tuyệt đối lý tính → Chủ nghĩa duy lý cực đoan.",
@@ -951,10 +951,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Ba tính chất cơ bản của Chân lý theo Lý luận nhận thức duy vật biện chứng là gì?",
     "options": [
-      "Tính chủ quan, tính bất biến, tính phổ quát",
-      "Tính khách quan, tính cụ thể, và sự thống nhất giữa tính tương đối với tính tuyệt đối",
-      "Tính giai cấp, tính lịch sử, tính bất biến",
-      "Tính cảm tính, tính lý tính, tính trực quan"
+      "Tính chủ quan, tính bất biến và sự tách rời giữa tính tương đối với tuyệt đối",
+      "Tính khách quan, tính cụ thể và sự thống nhất giữa tính tương đối – tuyệt đối",
+      "Tính giai cấp, tính vĩnh cửu và sự đồng nhất hoàn toàn giữa lý luận – cảm tính",
+      "Tính cảm tính, tính trực quan và sự đối lập tuyệt đối giữa chủ thể – khách thể"
     ],
     "answer": 1,
     "explanation": "Chân lý luôn có 3 tính chất: Tính khách quan (nội dung phù hợp hiện thực), Tính cụ thể (gắn với điều kiện không gian thời gian xác định) và thống nhất Tương đối – Tuyệt đối.",
@@ -974,10 +974,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong 3 quan hệ tạo thành Quan hệ sản xuất (Sở hữu, Tổ chức quản lý, Phân phối), quan hệ nào giữ vai trò QUYẾT ĐỊNH và chi phối hai quan hệ còn lại?",
     "options": [
-      "Quan hệ tổ chức, quản lý sản xuất",
-      "Quan hệ phân phối sản phẩm xã hội",
+      "Quan hệ tổ chức và quản lý quá trình sản xuất",
+      "Quan hệ phân phối sản phẩm lao động trong xã hội",
       "Quan hệ sở hữu đối với tư liệu sản xuất chủ yếu",
-      "Cả ba quan hệ có vai trò ngang nhau tuyệt đối"
+      "Cả ba quan hệ đều có vai trò ngang nhau tuyệt đối"
     ],
     "answer": 2,
     "explanation": "Ai nắm quyền sở hữu tư liệu sản xuất chủ yếu thì người đó nắm quyền tổ chức quản lý sản xuất và quyết định cách thức phân phối sản phẩm xã hội.",
@@ -998,9 +998,9 @@ window.TRIET_QUESTIONS_BONUS = [
     "question": "Trong kết cấu của Tư liệu sản xuất, yếu tố nào được coi là năng động nhất, cách mạng nhất, phản ánh rõ nhất trình độ chinh phục tự nhiên của con người qua các thời đại?",
     "options": [
       "Đối tượng lao động tự nhiên",
-      "Công cụ lao động",
+      "Hệ thống công cụ lao động",
       "Phương tiện bảo quản, kho tàng",
-      "Quan hệ phân phối"
+      "Quan hệ phân phối sản phẩm"
     ],
     "answer": 1,
     "explanation": "C.Mác nhấn mạnh các thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì mà sản xuất bằng CÔNG CỤ LAO ĐỘNG nào (đồ đá, đồ đồng, máy hơi nước, máy tính, AI).",
@@ -1020,10 +1020,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Biểu hiện nào sau đây chứng minh 'Khoa học ngày nay đã trở thành lực lượng sản xuất trực tiếp'?",
     "options": [
-      "Khoa học chỉ nằm trong thư viện nghiên cứu hàn lâm",
-      "Tri thức khoa học kết tinh trực tiếp vào người lao động, quản trị và 'vật hóa' thành công cụ, công nghệ sản xuất làm năng suất tăng vọt",
-      "Khoa học thay thế hoàn toàn vai trò của con người",
-      "Khoa học chỉ thuộc về kiến trúc thượng tầng"
+      "Tri thức khoa học chỉ tồn tại tách biệt trong viện nghiên cứu hàn lâm, hầu như không gắn với sản xuất vật chất",
+      "Tri thức khoa học kết tinh vào người lao động, quản trị và 'vật hóa' thành công cụ, công nghệ nâng cao năng suất",
+      "Khoa học và máy móc tự động đã hoàn toàn thay thế con người, trở thành chủ thể duy nhất tạo ra giá trị vật chất",
+      "Khoa học chỉ là một bộ phận của kiến trúc thượng tầng và chỉ tác động gián tiếp qua các thiết chế chính trị"
     ],
     "answer": 1,
     "explanation": "Khoa học ngày nay rút ngắn cực nhanh khoảng cách từ phát minh đến ứng dụng, thấm sâu và 'vật hóa' trực tiếp vào công cụ lao động, đối tượng lao động và kỹ năng người lao động.",
@@ -1043,10 +1043,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trước năm 1986 ở Việt Nam, việc nóng vội xóa bỏ ngay sở hữu tư nhân và thiết lập công hữu thuần nhất khi trình độ lực lượng sản xuất còn thấp đã vi phạm trực tiếp quy luật xã hội nào?",
     "options": [
-      "Quy luật phủ định của phủ định",
+      "Quy luật phủ định của phủ định quy định khuynh hướng phát triển tiến lên theo đường xoáy ốc",
       "Quy luật quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất",
-      "Quy luật bảo toàn năng lượng",
-      "Quy luật cạnh tranh"
+      "Quy luật bảo toàn và chuyển hóa năng lượng trong vận động của các hệ thống tự nhiên",
+      "Quy luật cạnh tranh tuyệt đối giữa các tập đoàn độc quyền trong kinh tế thị trường"
     ],
     "answer": 1,
     "explanation": "Áp đặt quan hệ sản xuất đi quá xa, vượt trước giả tạo so với trình độ thực tế của lực lượng sản xuất cũng gây kìm hãm sản xuất nặng nề chẳng kém gì quan hệ sản xuất lạc hậu!",
@@ -1066,10 +1066,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trạng thái vận động biện chứng của mâu thuẫn giữa Lực lượng sản xuất và Quan hệ sản xuất diễn ra theo chu trình nào?",
     "options": [
-      "Luôn phù hợp vĩnh viễn không bao giờ mâu thuẫn",
+      "Phù hợp tuyệt đối → Ổn định vĩnh viễn → Không bao giờ mâu thuẫn",
       "Phù hợp → Không phù hợp → Phù hợp mới ở trình độ cao hơn → ...",
-      "Không phù hợp → Luôn kìm hãm → Sụp đổ",
-      "QHSX thay đổi trước rồi mới kéo LLSX theo"
+      "Không phù hợp → Kìm hãm tuyệt đối → Sụp đổ hoàn toàn nền sản xuất",
+      "QHSX biến đổi trước → Kéo LLSX thay đổi theo → Ổn định bất biến"
     ],
     "answer": 1,
     "explanation": "LLSX liên tục phát triển phá vỡ sự phù hợp cũ → xuất hiện mâu thuẫn (không phù hợp) → cải biến QHSX xác lập sự phù hợp mới cao hơn.",
@@ -1089,10 +1089,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Cảnh giác bẫy khái niệm: Trong Triết học Mác – Lênin, 'Cơ sở hạ tầng' (CSHT) dùng để chỉ cái gì?",
     "options": [
-      "Hệ thống đường cao tốc, sân bay, cầu cảng, điện lưới quốc gia",
+      "Toàn bộ hệ thống đường cao tốc, sân bay, cầu cảng, viễn thông và điện lưới quốc gia",
       "Toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội nhất định",
-      "Toàn bộ máy móc, nhà xưởng và công cụ lao động",
-      "Bộ máy nhà nước và hệ thống pháp luật"
+      "Toàn bộ máy móc, nhà xưởng, nguyên liệu và công cụ lao động của nền sản xuất",
+      "Toàn bộ bộ máy nhà nước, đảng phái chính trị, hệ thống pháp luật và tòa án xã hội"
     ],
     "answer": 1,
     "explanation": "Bẫy thi số 1 Chương 3: Đừng nhầm với 'kết cấu hạ tầng kỹ thuật' (đường, điện, cầu)! Trong Triết học, Cơ sở hạ tầng = tổng thể các Quan hệ sản xuất (thống trị + tàn dư + mầm mống) hợp thành cơ cấu kinh tế xã hội.",
@@ -1135,10 +1135,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Khi kiến trúc thượng tầng (như hệ thống pháp luật, chính sách kinh tế) ban hành đúng quy luật kinh tế khách quan thì sẽ tác động thế nào tới cơ sở hạ tầng?",
     "options": [
-      "Không ảnh hưởng gì vì kinh tế tự vận động",
+      "Không gây ảnh hưởng nào vì cơ sở hạ tầng luôn tự vận động",
       "Thúc đẩy mạnh mẽ cơ sở hạ tầng và nền kinh tế phát triển",
-      "Luôn kìm hãm sự phát triển kinh tế",
-      "Xóa bỏ hoàn toàn cơ sở hạ tầng"
+      "Luôn kìm hãm và cản trở tốc độ phát triển của nền kinh tế",
+      "Lập tức xóa bỏ hoàn toàn cơ sở hạ tầng kinh tế hiện hữu"
     ],
     "answer": 1,
     "explanation": "KTTT tác động trở lại CSHT theo 2 chiều: cùng chiều quy luật kinh tế → thúc đẩy mạnh mẽ; ngược chiều quy luật kinh tế → kìm hãm, thậm chí phá hoại kinh tế.",
@@ -1158,10 +1158,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Thực chất của việc Việt Nam quá độ lên chủ nghĩa xã hội 'bỏ qua chế độ tư bản chủ nghĩa' được hiểu đúng theo Chủ nghĩa duy vật lịch sử là gì?",
     "options": [
-      "Đốt cháy giai đoạn, phủ nhận sạch trơn mọi thành tựu của chủ nghĩa tư bản",
-      "Bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT tư bản chủ nghĩa, nhưng kế thừa chọn lọc thành tựu KHCN và quản trị để phát triển nhảy vọt LLSX",
-      "Không cần phát triển lực lượng sản xuất hiện đại",
-      "Chỉ áp dụng cho nước đã công nghiệp hóa hoàn toàn"
+      "Đốt cháy giai đoạn lịch sử, phủ nhận sạch trơn toàn bộ thành tựu khoa học, công nghệ và kinh nghiệm quản lý của chủ nghĩa tư bản",
+      "Bỏ qua vị trí thống trị của QHSX và KTTT tư bản chủ nghĩa, nhưng kế thừa thành tựu KHCN và quản trị để phát triển nhảy vọt LLSX",
+      "Duy trì nền sản xuất nông nghiệp thủ công lạc hậu, không cần phát triển lực lượng sản xuất hiện đại hay công nghiệp hóa đất nước",
+      "Chỉ được thực hiện tại những quốc gia đã hoàn thành công nghiệp hóa hiện đại và trải qua trọn vẹn giai đoạn tư bản phát triển cao"
     ],
     "answer": 1,
     "explanation": "'Bỏ qua' là bỏ qua sự thống trị của QHSX & KTTT TBCN, đồng thời kế thừa mạnh mẽ tinh hoa khoa học công nghệ, kinh nghiệm tổ chức sản xuất của nhân loại để rút ngắn tiến trình phát triển.",
@@ -1204,10 +1204,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Nguyên nhân SÂU XA dẫn đến sự xuất hiện của giai cấp trong lịch sử xã hội loài người là gì? (Phân biệt với nguyên nhân trực tiếp!)",
     "options": [
-      "Sự xuất hiện của chế độ tư hữu về tư liệu sản xuất",
+      "Sự xác lập và phổ biến chế độ chiếm hữu tư nhân về các tư liệu sản xuất chủ yếu trong xã hội",
       "Sự phát triển của lực lượng sản xuất làm tăng năng suất lao động và xuất hiện 'của dư' tương đối",
-      "Chiến tranh giữa các quốc gia phong kiến",
-      "Sự ra đời của tôn giáo"
+      "Các cuộc chiến tranh thôn tính lãnh thổ liên miên giữa các bộ tộc và vương quốc thời kỳ cổ đại",
+      "Sự ra đời và lan rộng của các giáo lý tôn giáo cùng hệ thống thiết chế nhà nước chuyên chế"
     ],
     "answer": 1,
     "explanation": "Phân biệt chuẩn bẫy thi: Nguyên nhân SÂU XA ra đời giai cấp = LLSX phát triển tạo ra 'của dư' | Nguyên nhân TRỰC TIẾP ra đời giai cấp = Sự xuất hiện chế độ TƯ HỮU về TLSX!",
@@ -1250,10 +1250,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Sự khác nhau cơ bản giữa quá trình hình thành Dân tộc ở châu Âu phương Tây so với ở phương Đông (trong đó có Việt Nam) là gì?",
     "options": [
-      "Ở châu Âu dân tộc hình thành từ thời đồ đá",
-      "Ở châu Âu dân tộc hình thành gắn với sự ra đời của CNTB; còn ở phương Đông dân tộc hình thành rất sớm, gắn với nhu cầu trị thủy và chống giặc ngoại xâm",
-      "Ở phương Đông dân tộc ra đời muộn hơn châu Âu",
-      "Không có sự khác biệt nào"
+      "Ở châu Âu dân tộc đã hình thành hoàn chỉnh từ thời đồ đá; còn ở phương Đông dân tộc chỉ mới xuất hiện sau cách mạng công nghiệp",
+      "Ở châu Âu dân tộc gắn với sự ra đời của CNTB; còn ở phương Đông hình thành rất sớm, gắn với nhu cầu trị thủy và chống ngoại xâm",
+      "Ở phương Đông dân tộc ra đời muộn hơn hẳn châu Âu vì phụ thuộc hoàn toàn vào sự mở rộng thị trường và giao thương tư bản chủ nghĩa",
+      "Quá trình hình thành dân tộc ở phương Đông và châu Âu phương Tây diễn ra hoàn toàn giống nhau về thời điểm, nguyên nhân và lộ trình"
     ],
     "answer": 1,
     "explanation": "Châu Âu: dân tộc gắn liền với sự hình thành thị trường tư bản chủ nghĩa. Phương Đông & Việt Nam: dân tộc hình thành từ rất sớm do yêu cầu đoàn kết cải tạo thiên nhiên và dựng nước, giữ nước.",
@@ -1273,9 +1273,9 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong các kiểu nhà nước sau đây, kiểu nhà nước nào được V.I.Lênin gọi là 'kiểu nhà nước đặc biệt' (nhà nước không còn nguyên nghĩa, nửa nhà nước)?",
     "options": [
-      "Nhà nước chiếm hữu nô lệ",
-      "Nhà nước phong kiến",
-      "Nhà nước tư sản",
+      "Nhà nước chiếm hữu nô lệ (cổ đại)",
+      "Nhà nước phong kiến (trung đại)",
+      "Nhà nước tư sản (tư bản chủ nghĩa)",
       "Nhà nước vô sản (xã hội chủ nghĩa)"
     ],
     "answer": 3,
@@ -1319,10 +1319,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Phân biệt 'Cách mạng xã hội' với 'Cải cách xã hội' và 'Đảo chính':",
     "options": [
-      "Đảo chính luôn làm thay đổi hình thái kinh tế – xã hội",
-      "Cách mạng xã hội làm thay đổi căn bản về chất một HTKTXH; Cải cách chỉ thay đổi từng bộ phận trong khuôn khổ chế độ cũ; Đảo chính chỉ tranh giành quyền lực giữa các phe nhóm",
-      "Cải cách và Cách mạng xã hội hoàn toàn đồng nhất",
-      "Cách mạng xã hội chỉ diễn ra bằng phương pháp bạo lực"
+      "Đảo chính luôn thay đổi căn bản về chất một HTKTXH; Cách mạng chỉ điều chỉnh cục bộ bộ máy hành chính; Cải cách là tranh giành quyền lực giữa các phe nhóm",
+      "Cách mạng xã hội thay đổi căn bản về chất một HTKTXH; Cải cách chỉ sửa đổi bộ phận trong khuôn khổ cũ; Đảo chính chỉ tranh giành quyền lực giữa phe nhóm",
+      "Cải cách và Cách mạng xã hội đồng nhất về mục tiêu thay đổi chế độ; còn Đảo chính là bước phát triển cao hơn giúp thiết lập ngay hình thái kinh tế – xã hội mới",
+      "Cách mạng xã hội chỉ diễn ra duy nhất bằng bạo lực vũ trang; Cải cách luôn xóa bỏ hoàn toàn chế độ cũ; Đảo chính do toàn thể quần chúng nhân dân tự giác thực hiện"
     ],
     "answer": 1,
     "explanation": "Cách mạng xã hội là bước nhảy vọt thay đổi căn bản chất của cả chế độ xã hội; khác với cải cách (điều chỉnh cục bộ trong khuôn khổ cũ) và đảo chính (thay người cầm quyền không đổi bản chất giai cấp).",
@@ -1342,10 +1342,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Phân biệt hai trình độ trong kết cấu của Ý thức xã hội: 'Tâm lý xã hội' và 'Hệ tư tưởng':",
     "options": [
-      "Tâm lý xã hội là trình độ lý luận cao nhất; Hệ tư tưởng mang tính tự phát",
-      "Tâm lý xã hội phản ánh trực tiếp, tự phát đời sống hàng ngày (tình cảm, thói quen, tập quán); Hệ tư tưởng là trình độ lý luận khái quát thành học thuyết có hệ thống",
-      "Tâm lý xã hội không mang tính giai cấp",
-      "Hệ tư tưởng chỉ có trong tôn giáo"
+      "Tâm lý xã hội là trình độ lý luận sâu sắc do các nhà tư tưởng khái quát thành học thuyết; Hệ tư tưởng hình thành tự phát từ thói quen hàng ngày",
+      "Tâm lý xã hội phản ánh trực tiếp, tự phát đời sống hàng ngày (tình cảm, tập quán); Hệ tư tưởng là trình độ lý luận khái quát thành học thuyết",
+      "Tâm lý xã hội hoàn toàn không mang tính giai cấp trong xã hội có giai cấp; còn Hệ tư tưởng không phản ánh lợi ích của bất kỳ lực lượng nào",
+      "Tâm lý xã hội chỉ tồn tại trong hoạt động nghệ thuật và đạo đức; còn Hệ tư tưởng chỉ xuất hiện duy nhất trong lĩnh vực tín ngưỡng tôn giáo"
     ],
     "answer": 1,
     "explanation": "Ý thức XH gồm 2 cấp độ: Tâm lý XH (thông thường, trực tiếp, tự phát) và Hệ tư tưởng (lý luận sâu sắc, tự giác, được các nhà tư tưởng khái quát thành hệ thống).",
@@ -1365,10 +1365,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Dù xã hội hiện đại đã có pháp luật bình đẳng giới và kinh tế phát triển, nhưng tư tưởng 'trọng nam khinh nữ' vẫn còn tồn tại dai dẳng ở một số nơi. Điều này thể hiện biểu hiện nào của tính độc lập tương đối của Ý thức xã hội?",
     "options": [
-      "Ý thức xã hội có thể vượt trước tồn tại xã hội",
+      "Ý thức xã hội có thể dự báo vượt trước tồn tại xã hội",
       "Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội",
-      "Ý thức xã hội hoàn toàn quyết định tồn tại xã hội",
-      "Các hình thái ý thức xã hội tách rời nhau"
+      "Ý thức xã hội luôn hoàn toàn quyết định tồn tại xã hội",
+      "Các hình thái ý thức xã hội tồn tại tách rời độc lập nhau"
     ],
     "answer": 1,
     "explanation": "Sức mạnh của thói quen, tập quán truyền thống lâu đời cùng lợi ích của các thế lực bảo thủ khiến nhiều yếu tố của YTXH thường lạc hậu hơn so với biến đổi nhanh của TTXH.",
@@ -1388,10 +1388,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Học thuyết khoa học của C.Mác dự báo trước quy luật vận động của xã hội tương lai là minh chứng tiêu biểu cho biểu hiện nào của Ý thức xã hội?",
     "options": [
-      "Ý thức xã hội luôn đi sau tồn tại xã hội",
-      "Ý thức xã hội (những tư tưởng khoa học tiên tiến) có thể vượt trước tồn tại xã hội",
-      "Ý thức xã hội bất biến không thay đổi",
-      "Ý thức xã hội tách rời thực tiễn"
+      "Ý thức xã hội luôn tuyệt đối đi sau và thụ động trước tồn tại xã hội",
+      "Ý thức xã hội (tư tưởng khoa học tiên tiến) có thể vượt trước tồn tại xã hội",
+      "Ý thức xã hội mang tính bất biến, cố định và không phụ thuộc điều kiện lịch sử",
+      "Ý thức xã hội tồn tại tách rời hoàn toàn khỏi đời sống thực tiễn của con người"
     ],
     "answer": 1,
     "explanation": "Trong điều kiện nhất định, các tư tưởng khoa học tiên tiến phản ánh đúng quy luật khách quan có thể dự báo vượt trước tồn tại xã hội, định hướng hành động thực tiễn.",
@@ -1411,10 +1411,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Vì sao C.Mác khẳng định: 'Trong tính hiện thực của nó, bản chất con người là tổng hòa các quan hệ xã hội'?",
     "options": [
-      "Vì con người không có yếu tố sinh học",
-      "Vì bản chất con người không phải cái trừu tượng bẩm sinh cố định, mà hình thành và biến đổi thông qua toàn bộ các quan hệ xã hội hiện thực lịch sử",
-      "Vì mọi cá nhân đều hoàn toàn giống nhau",
-      "Vì con người chỉ chịu tác động của môi trường tự nhiên"
+      "Vì con người chỉ là một thực thể xã hội thuần túy, hoàn toàn không tồn tại bản năng hay yếu tố sinh học tự nhiên trong cơ thể",
+      "Vì bản chất con người không bẩm sinh cố định, mà hình thành và biến đổi qua toàn bộ các quan hệ xã hội hiện thực lịch sử",
+      "Vì mọi cá nhân sống trong cùng một thời đại lịch sử đều bị quy định giống hệt nhau về nhân cách, năng lực và nhu cầu cá nhân",
+      "Vì sự phát triển bản chất của con người chỉ chịu tác động quyết định duy nhất từ hoàn cảnh địa lý và môi trường tự nhiên"
     ],
     "answer": 1,
     "explanation": "Con người thống nhất 2 mặt sinh học và xã hội, nhưng mặt xã hội (tổng hòa các quan hệ kinh tế, chính trị, gia đình, văn hóa...) mới quy định bản chất thực sự làm con người khác động vật.",
@@ -1434,10 +1434,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Theo Triết học Mác – Lênin, hạt nhân cơ bản nhất cấu thành khái niệm 'Quần chúng nhân dân' là lực lượng nào?",
     "options": [
-      "Toàn bộ tầng lớp quý tộc và chủ sở hữu",
+      "Toàn bộ tầng lớp quý tộc phong kiến và giai cấp nắm quyền sở hữu tư liệu sản xuất",
       "Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần cho xã hội",
-      "Chỉ riêng các nhà khoa học kiệt xuất",
-      "Chỉ những người nắm giữ bộ máy nhà nước"
+      "Chỉ riêng đội ngũ trí thức tinh hoa và các nhà khoa học, vĩ nhân kiệt xuất trong lịch sử",
+      "Chỉ riêng những cá nhân trực tiếp nắm giữ và điều hành bộ máy quyền lực của nhà nước"
     ],
     "answer": 1,
     "explanation": "Quần chúng nhân dân là phạm trù lịch sử biến đổi theo từng thời đại, trong đó lực lượng hạt nhân cơ bản nhất luôn là những người trực tiếp lao động sản xuất ra của cải vật chất và giá trị tinh thần.",
@@ -1457,10 +1457,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Sai lầm 'tệ sùng bái cá nhân' trong lịch sử xảy ra khi người ta mắc lỗi nhận thức nào về mối quan hệ Quần chúng nhân dân và Lãnh tụ?",
     "options": [
-      "Tuyệt đối hóa vai trò của quần chúng nhân dân",
-      "Tuyệt đối hóa vai trò cá nhân lãnh tụ, coi lãnh tụ là người duy nhất sáng tạo lịch sử mà hạ thấp sức mạnh quần chúng",
-      "Kết hợp hài hòa quần chúng và lãnh tụ",
-      "Phát huy sáng kiến cá nhân trong tập thể"
+      "Tuyệt đối hóa vai trò của quần chúng nhân dân, phủ nhận hoàn toàn vai trò tổ chức và định hướng của lãnh tụ",
+      "Tuyệt đối hóa vai trò cá nhân lãnh tụ, coi họ là người duy nhất sáng tạo lịch sử và hạ thấp sức mạnh quần chúng",
+      "Kết hợp hài hòa vai trò quyết định của quần chúng nhân dân với vai trò dẫn dắt của cá nhân lãnh tụ kiệt xuất",
+      "Đề cao dân chủ tập thể gắn với phát huy trách nhiệm, năng lực và sáng kiến đổi mới của từng cá nhân lao động"
     ],
     "answer": 1,
     "explanation": "Quan điểm duy vật lịch sử đòi hỏi tránh cả 2 cực đoan: tuyệt đối hóa lãnh tụ → tệ sùng bái cá nhân; tuyệt đối hóa quần chúng mà phủ nhận vai trò lãnh tụ → vô chính phủ, mất định hướng.",
@@ -1480,10 +1480,10 @@ window.TRIET_QUESTIONS_BONUS = [
     "source": "🔥 Bẫy thi & Vận dụng mở rộng",
     "question": "Trong hiện tượng tha hóa con người mà C.Mác phân tích, đâu là biểu hiện rõ nét nhất của 'tha hóa lao động' dưới chủ nghĩa tư bản?",
     "options": [
-      "Người lao động làm chủ hoàn toàn sản phẩm và công việc của mình",
-      "Lao động từ hoạt động sáng tạo tự nguyện biến thành lao động cưỡng bức kiếm sống, còn sản phẩm do công nhân làm ra quay lại thống trị chính họ",
-      "Con người không còn cần lao động nữa",
-      "Lao động chỉ diễn ra trong nông nghiệp"
+      "Người lao động làm chủ hoàn toàn tư liệu sản xuất, tự do sáng tạo trong công việc và thụ hưởng trọn vẹn giá trị sản phẩm mình tạo ra",
+      "Lao động sáng tạo tự nguyện biến thành lao động cưỡng bức kiếm sống, còn sản phẩm công nhân làm ra lại quay về thống trị chính họ",
+      "Sự phát triển máy móc hiện đại khiến con người không còn cần tham gia lao động sản xuất mà vẫn thỏa mãn mọi nhu cầu vật chất tinh thần",
+      "Hoạt động lao động bị thu hẹp hoàn toàn trong lĩnh vực nông nghiệp tự cấp tự túc và hoàn toàn biến mất trong các ngành đại công nghiệp"
     ],
     "answer": 1,
     "explanation": "Dưới chế độ tư hữu tư bản, sản phẩm lao động thuộc về chủ sở hữu tư liệu sản xuất, biến thành sức mạnh tư bản thống trị ngược lại người lao động — đó chính là thực chất tha hóa lao động.",

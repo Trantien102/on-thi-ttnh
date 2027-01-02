@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ôn thi Tiền tệ, Ngân hàng &amp; Fintech — Trắc nghiệm kèm Video Bài giảng</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6247'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='36' fill='%23f4b935'%3E%E2%82%AB%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./styles.css?v=3" />
   <style>
     /* Bổ sung tiện ích giao diện cho bài tập công thức, chữa đề thi, nhập đề & toast */
@@ -212,7 +213,7 @@
   </style>
   <style>
     .portal-switcher {
-      display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0;
+      display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0; flex-wrap: wrap;
     }
     .portal-pill {
       display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
@@ -224,6 +225,7 @@
     .portal-pill.to-triet { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
     .portal-pill.to-ttnh  { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
     @media (max-width: 900px) { .portal-switcher { width: 100%; justify-content: flex-start; margin-top: 4px; } }
+    @media (max-width: 480px) { .portal-pill { padding: 5px 10px; font-size: 11.8px; } }
 </style>
 </head>
 <body>
@@ -946,6 +948,7 @@ D. Thương phiếu"></textarea>
   <script src="./data/questions_ch4_ch5_ch6.js"></script>
   <script src="./data/questions_web_bonus.js"></script>
   <script src="./data/calc_studio_data.js?v=3"></script>
+  <script src="./cloud_sync.js?v=1"></script>
   <script src="./app.js?v=3"></script>
 <script>if(location.hash==='#videos'){window.addEventListener('load',()=>{const b=document.querySelector('[data-view="videos"]');if(b)b.click();});}</script>
 </body>

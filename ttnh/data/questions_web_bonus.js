@@ -8,10 +8,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Phát biểu nào sau đây phân biệt CHÍNH XÁC giữa 'Thu nhập' (Income) và 'Của cải' (Wealth) theo kinh tế học tiền tệ?",
     "options": [
-      "Thu nhập là biến tồn kho đo tại một thời điểm, còn của cải là dòng chảy theo thời gian",
-      "Thu nhập là biến dòng chảy (tính trên một đơn vị thời gian như tháng/năm), còn của cải là biến tồn kho (tổng tài sản thuần đo tại một thời điểm)",
-      "Thu nhập và của cải đều chỉ tính bằng tiền mặt đang cầm trên tay",
-      "Người có thu nhập cao chắc chắn luôn có của cải lớn hơn người có thu nhập thấp"
+      "Thu nhập là biến tồn kho đo lường tại một thời điểm, còn của cải là biến dòng chảy tích lũy theo từng kỳ",
+      "Thu nhập là biến dòng chảy đo theo đơn vị thời gian, còn của cải là biến tồn kho đo tại một thời điểm",
+      "Thu nhập và của cải đều chỉ tính bằng lượng tiền mặt lưu hành và số dư thanh toán đang nắm giữ thực tế",
+      "Người có thu nhập hàng tháng cao hơn luôn sở hữu khối lượng của cải ròng lớn hơn bất kể mức độ tích lũy"
     ],
     "answer": 1,
     "explanation": "Thu nhập (lương 20 triệu/tháng) là dòng chảy (flow); Của cải / Tài sản thuần (tổng tài sản trừ nợ tại ngày hôm nay) là tồn kho (stock); Tiền (Money) chỉ là một bộ phận có tính lỏng cao nhất trong của cải.",
@@ -25,10 +25,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Để một vật/tài sản có thể trở thành tiền tệ trong nền kinh tế, điều kiện tiên quyết và quan trọng nhất là gì?",
     "options": [
-      "Phải được đúc từ vàng hoặc bạc nguyên chất",
+      "Phải được đúc trực tiếp từ kim loại quý như vàng hoặc bạc có hàm lượng thuần khiết",
       "Được cộng đồng xã hội chấp nhận rộng rãi làm phương tiện thanh toán và trả nợ",
-      "Phải có giá trị nội tại cao hơn mệnh giá ghi trên nó",
-      "Phải sinh ra lãi suất cố định hàng tháng"
+      "Phải sở hữu giá trị nội tại bằng vật chất cao hơn hẳn mệnh giá ghi trên bề mặt",
+      "Phải mang lại mức lãi suất danh nghĩa cố định hàng tháng cho người đang nắm giữ"
     ],
     "answer": 1,
     "explanation": "Theo Mishkin, yếu tố cốt lõi của tiền là tính chấp nhận chung (general acceptability) — bất cứ thứ gì được xã hội thừa nhận rộng rãi để đổi lấy hàng hóa, dịch vụ và trả nợ đều là tiền.",
@@ -59,10 +59,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong điều kiện nền kinh tế xảy ra siêu lạm phát nghiêm trọng, chức năng nào của đồng tiền nội địa bị suy giảm và tê liệt ĐẦU TIÊN và nặng nề nhất?",
     "options": [
-      "Chức năng lưu giữ giá trị (Store of Value)",
-      "Chức năng làm vật trang sức",
-      "Chức năng thanh toán qua thẻ quốc tế",
-      "Chức năng thu thuế nhập khẩu"
+      "Chức năng lưu giữ giá trị (Store of Value) của đồng nội tệ",
+      "Chức năng làm phương tiện nộp thuế bắt buộc theo luật định",
+      "Chức năng thanh toán giao dịch trực tuyến qua thẻ quốc tế",
+      "Chức năng tạo ra thu nhập lãi cố định cho người giữ tiền mặt"
     ],
     "answer": 0,
     "explanation": "Khi lạm phát phi mã, sức mua của đồng tiền bốc hơi từng ngày khiến người dân không thể giữ tiền để cất trữ tài sản (chức năng lưu giữ giá trị suy sụp trước tiên), sau đó mới lan sang đơn vị đo lường và phương tiện trao đổi.",
@@ -76,9 +76,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Nội dung cốt lõi của Quy luật Gresham trong lưu thông tiền tệ là gì?",
     "options": [
-      "Tiền tốt đuổi tiền xấu ra khỏi lưu thông",
-      "Tiền xấu đuổi tiền tốt ra khỏi lưu thông",
-      "Tiền giấy luôn thay thế hoàn toàn tiền điện tử",
+      "Tiền tốt đuổi tiền xấu ra khỏi lưu thông khi cùng mệnh giá pháp lý",
+      "Tiền xấu đuổi tiền tốt ra khỏi lưu thông khi cùng mệnh giá pháp lý",
+      "Tiền giấy pháp định tự động thay thế hoàn toàn các loại tiền điện tử",
       "Vàng và bạc luôn giữ tỷ giá thị trường bằng đúng tỷ giá pháp định"
     ],
     "answer": 1,
@@ -94,9 +94,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong chế độ song bản vị (vàng và bạc), nếu tỷ lệ định giá pháp định của vàng thấp hơn tỷ lệ thị trường tự do, hiện tượng nào sẽ xảy ra?",
     "options": [
       "Tiền vàng bị cất trữ, nấu chảy hoặc rút khỏi lưu thông, chỉ còn tiền bạc lưu hành",
-      "Tiền bạc biến mất hoàn toàn khỏi lưu thông",
-      "Giá cả hàng hóa giảm mạnh xuống bằng không",
-      "Ngân hàng Trung ương buộc phải ngừng phát hành mọi loại tiền xu"
+      "Tiền bạc bị găm giữ, nấu chảy và biến mất hoàn toàn, chỉ còn tiền vàng lưu hành",
+      "Mức giá chung của hàng hóa trong nền kinh tế giảm mạnh và ổn định quanh mức không",
+      "Ngân hàng Trung ương buộc phải ngừng đúc và thu hồi toàn bộ tiền xu bằng kim loại"
     ],
     "answer": 0,
     "explanation": "Theo Quy luật Gresham, kim loại bị định giá pháp định thấp hơn giá thị trường (tiền tốt) sẽ bị công chúng giữ lại để cất trữ hoặc bán ra thị trường, khiến nó biến mất khỏi lưu thông.",
@@ -127,10 +127,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Hệ thống Bretton Woods chính thức sụp đổ vào năm 1971 do nguyên nhân trực tiếp nào?",
     "options": [
-      "Các nước châu Âu phát hiện ra quá nhiều mỏ vàng mới",
-      "Mỹ thâm hụt cán cân thanh toán kéo dài, in quá nhiều USD khiến dự trữ vàng không đủ bảo đảm quy đổi nên tuyên bố ngừng đổi USD ra vàng",
-      "Quỹ Tiền tệ Quốc tế (IMF) giải thể",
-      "Tiền mã hóa thay thế đồng USD trong thương mại quốc tế"
+      "Các quốc gia Tây Âu đồng loạt khai thác quá nhiều mỏ vàng mới làm sụt giảm mạnh giá trị kim loại quý",
+      "Mỹ thâm hụt cán cân thanh toán kéo dài, dự trữ vàng không đủ bảo chứng nên ngừng đổi USD ra vàng",
+      "Quỹ Tiền tệ Quốc tế (IMF) và Ngân hàng Thế giới tuyên bố giải thể toàn bộ cơ chế thanh toán đa phương",
+      "Các đồng tiền kỹ thuật số phi tập trung thay thế đồng USD trong vai trò đồng tiền dự trữ quốc tế"
     ],
     "answer": 1,
     "explanation": "Năm 1971, trước tình trạng thâm hụt kép và lượng USD lưu hành ngoài nước vượt xa dự trữ vàng tại Fort Knox, Tổng thống Mỹ Nixon tuyên bố chấm dứt việc đổi USD ra vàng, mở ra kỷ nguyên tỷ giá thả nổi và tiền pháp định toàn cầu.",
@@ -144,10 +144,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Dưới chế độ bản vị vàng cổ điển (1875–1914), khi một quốc gia có cán cân thanh toán thặng dư, cơ chế tự điều chỉnh diễn ra như thế nào?",
     "options": [
-      "Vàng chảy vào trong nước làm tăng cung tiền và mức giá nội địa",
-      "Vàng chảy ra nước ngoài làm cung tiền giảm mạnh",
-      "Chính phủ phải phá giá đồng nội tệ ngay lập tức",
-      "Ngân hàng Trung ương cấm xuất khẩu hàng hóa"
+      "Vàng chảy vào trong nước làm tăng cung tiền và nâng mức giá nội địa",
+      "Vàng chảy ra nước ngoài làm cung tiền co hẹp và giảm giá hàng hóa",
+      "Chính phủ buộc phải phá giá mạnh đồng nội tệ để cân bằng thương mại",
+      "Ngân hàng Trung ương ban hành lệnh cấm xuất khẩu mọi loại hàng hóa"
     ],
     "answer": 0,
     "explanation": "Theo cơ chế dòng chảy kim loại quý (Price-Specie Flow Mechanism), thặng dư cán cân thanh toán khiến vàng chảy vào nước đó, mở rộng lượng tiền trong lưu thông, kéo giá nội địa tăng và dần tự cân bằng cán cân thương mại.",
@@ -161,10 +161,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo Luật Ngân hàng Nhà nước Việt Nam, cơ quan nào có thẩm quyền độc quyền phát hành tiền giấy và tiền kim loại của nước CHXHCN Việt Nam?",
     "options": [
-      "Bộ Tài chính",
-      "Kho bạc Nhà nước",
+      "Bộ Tài chính và Kho bạc Nhà nước",
+      "Ủy ban Giám sát Tài chính Quốc gia",
       "Ngân hàng Nhà nước Việt Nam",
-      "Liên hiệp các Ngân hàng thương mại nhà nước"
+      "Các ngân hàng thương mại nhà nước"
     ],
     "answer": 2,
     "explanation": "Điều 17 Luật NHNN Việt Nam quy định Ngân hàng Nhà nước là cơ quan duy nhất phát hành tiền giấy, tiền kim loại của nước CHXHCN Việt Nam, làm phương tiện thanh toán không hạn chế trên lãnh thổ Việt Nam.",
@@ -178,10 +178,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo quy định pháp luật về tiền tệ tại Việt Nam, hành vi nào sau đây bị NGHIÊM CẤM tuyệt đối?",
     "options": [
-      "Chuyển đổi tiền rách nát đủ tiêu chuẩn lưu thông tại ngân hàng",
+      "Đổi tiền rách nát hư hỏng do quá trình lưu thông tại quầy giao dịch ngân hàng",
       "Từ chối nhận, lưu hành đồng tiền đủ tiêu chuẩn lưu thông do NHNN phát hành",
-      "Gửi tiền tiết kiệm bằng đồng Việt Nam có kỳ hạn",
-      "Thanh toán hóa đơn bằng chuyển khoản ngân hàng thay cho tiền mặt"
+      "Gửi tiền tiết kiệm có kỳ hạn bằng đồng Việt Nam tại các tổ chức tín dụng",
+      "Thanh toán hóa đơn hàng hóa bằng chuyển khoản ngân hàng thay cho tiền mặt"
     ],
     "answer": 1,
     "explanation": "Pháp luật quy định đồng tiền do NHNN phát hành là phương tiện thanh toán hợp pháp; hành vi từ chối nhận, lưu hành đồng tiền đủ tiêu chuẩn lưu thông, làm tiền giả, phá hoại tiền tệ đều bị nghiêm cấm.",
@@ -195,10 +195,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo Nghị định 52/2024/NĐ-CP về thanh toán không dùng tiền mặt (hiệu lực từ 01/07/2024), 'Tiền điện tử' tại Việt Nam được định nghĩa chính xác là gì?",
     "options": [
-      "Các loại tiền mã hóa phi tập trung như Bitcoin, Ethereum chạy trên blockchain công khai",
-      "Giá trị tiền Việt Nam đồng lưu trữ trên phương tiện điện tử được cung ứng trên cơ sở đối ứng 1:1 với số tiền khách hàng trả trước cho ngân hàng hoặc tổ chức trung gian thanh toán ví điện tử",
-      "Toàn bộ hạn mức thẻ tín dụng mà ngân hàng cấp cho khách hàng",
-      "Điểm thưởng tích lũy mua sắm của các sàn thương mại điện tử"
+      "Các loại tiền mã hóa phi tập trung như Bitcoin, Ethereum vận hành trên blockchain công khai không có cơ quan phát hành tập trung",
+      "Giá trị tiền VND lưu trữ trên phương tiện điện tử, đối ứng 1:1 với số tiền khách hàng trả trước cho ngân hàng hoặc tổ chức ví điện tử",
+      "Toàn bộ hạn mức thấu chi và hạn mức thẻ tín dụng không cần ký quỹ mà ngân hàng thương mại cấp sẵn cho khách hàng thanh toán",
+      "Điểm thưởng tích lũy mua sắm và voucher điện tử do các sàn thương mại điện tử phát hành để quy đổi hàng hóa trong hệ sinh thái"
     ],
     "answer": 1,
     "explanation": "Nghị định 52/2024/NĐ-CP chuẩn hóa pháp lý khái niệm Tiền điện tử: là giá trị VND lưu trữ trên phương tiện điện tử (ví điện tử, thẻ trả trước) đối ứng 1:1 với số tiền khách hàng đã trả trước — hoàn toàn KHÁC với tiền ảo/tiền mã hóa.",
@@ -212,7 +212,7 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo Nghị định 52/2024/NĐ-CP, cơ quan nào có thẩm quyền cấp và thu hồi Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán (như ví điện tử, cổng thanh toán) cho tổ chức không phải ngân hàng?",
     "options": [
-      "Bộ Tài chính",
+      "Bộ Tài chính và Tổng cục Thuế",
       "Bộ Thông tin và Truyền thông",
       "Ngân hàng Nhà nước Việt Nam",
       "Ủy ban Chứng khoán Nhà nước"
@@ -229,10 +229,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Tài khoản thanh toán của khách hàng tại ngân hàng bị phong tỏa một phần hoặc toàn bộ trong trường hợp nào theo Nghị định 52/2024/NĐ-CP?",
     "options": [
-      "Khách hàng không giao dịch trong vòng 15 ngày",
-      "Có quyết định hoặc yêu cầu bằng văn bản của cơ quan có thẩm quyền theo quy định pháp luật, hoặc có nghi ngờ gian lận/vi phạm pháp luật liên quan đến giao dịch thanh toán",
-      "Khách hàng mở thêm tài khoản ở ngân hàng khác",
-      "Khách hàng rút tiền mặt tại cây ATM khác hệ thống"
+      "Khách hàng không phát sinh bất kỳ giao dịch chuyển khoản hay nộp rút tiền mặt nào trong vòng 15 ngày liên tục",
+      "Có văn bản yêu cầu của cơ quan có thẩm quyền theo luật định, hoặc có dấu hiệu gian lận, vi phạm pháp luật thanh toán",
+      "Khách hàng thực hiện mở thêm tài khoản thanh toán mới bằng đồng Việt Nam tại một ngân hàng thương mại khác hệ thống",
+      "Khách hàng dùng thẻ ghi nợ nội địa rút tiền mặt vượt quá 3 lần trong một ngày tại máy ATM của ngân hàng khác hệ thống"
     ],
     "answer": 1,
     "explanation": "Nghị định 52/2024/NĐ-CP quy định chặt chẽ các trường hợp phong tỏa tài khoản nhằm bảo đảm an toàn giao dịch, phòng chống rửa tiền và ngăn chặn lừa đảo tài chính.",
@@ -246,10 +246,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Khó",
     "question": "Rủi ro vĩ mô đáng lo ngại nhất đối với hệ thống ngân hàng thương mại khi NHTW triển khai CBDC bán lẻ trả lãi suất cao và không giới hạn số dư là gì?",
     "options": [
-      "Người dân rút ồ ạt tiền gửi từ NHTM sang ví CBDC tại NHTW (hiện tượng phi trung gian hóa tài chính — disintermediation), làm cạn kiệt nguồn vốn cho vay và gây rủi ro thanh khoản cho NHTM",
-      "NHTW bị thiếu giấy in tiền",
-      "Tỷ lệ dự trữ bắt buộc tự động giảm về âm",
-      "Người dân không thể thanh toán bằng mã QR được nữa"
+      "Người dân rút ồ ạt tiền gửi từ NHTM sang ví CBDC tại NHTW (phi trung gian hóa), làm cạn nguồn vốn cho vay và gây sốc thanh khoản",
+      "Ngân hàng Trung ương cạn kiệt nguồn cung giấy cotton và mực in bảo mật nên phải đình chỉ hoàn toàn hoạt động phát hành tiền mặt",
+      "Tỷ lệ dự trữ bắt buộc của toàn hệ thống ngân hàng tự động chuyển sang giá trị âm khiến số nhân tiền tệ tăng không thể kiểm soát",
+      "Hệ thống thanh toán liên ngân hàng ngừng hỗ trợ mã QR và chuyển khoản nhanh khiến người dân buộc phải quay lại giao dịch tiền mặt"
     ],
     "answer": 0,
     "explanation": "Vì CBDC là khoản nợ phi rủi ro trực tiếp của NHTW, nếu không giới hạn số dư hoặc trả lãi cao, người dân (đặc biệt lúc khủng hoảng) sẽ rút tiền khỏi NHTM chuyển sang CBDC trong vài giây, làm suy yếu vai trò huy động và cấp tín dụng của NHTM.",
@@ -348,10 +348,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Thẻ tín dụng (Credit Card) có được tính trực tiếp vào khối tiền M1 hoặc M2 hay không? Vì sao?",
     "options": [
-      "Có, được tính vào M1 vì thanh toán rất nhanh",
-      "Có, được tính vào M2 như tiền gửi tiết kiệm",
-      "KHÔNG — vì thẻ tín dụng thực chất là một khoản vay ngắn hạn từ tổ chức phát hành thẻ chứ không phải tài sản tiền tệ thuộc sở hữu của người dùng",
-      "Chỉ tính vào M0 (MB)"
+      "Có, được tính trực tiếp vào khối tiền M1 vì thẻ tín dụng có thể thanh toán ngay tương đương tiền mặt",
+      "Có, được tính vào khối tiền M2 vì hạn mức thẻ có tính thanh khoản tương đương tiền gửi tiết kiệm ngắn hạn",
+      "Không, vì thẻ tín dụng thực chất là khoản vay ngắn hạn từ tổ chức phát hành, không phải tài sản tiền tệ",
+      "Chỉ tính vào cơ sở tiền tệ M0 (MB) vì hạn mức chi tiêu thẻ do Ngân hàng Trung ương trực tiếp phát hành"
     ],
     "answer": 2,
     "explanation": "Bẫy kinh điển của Mishkin: Quẹt thẻ tín dụng là bạn đang VAY tạm ngân hàng và trả lại vào cuối kỳ sao kê, nên hạn mức thẻ tín dụng KHÔNG được tính vào M1 hay M2!",
@@ -365,10 +365,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Chức năng kinh tế cơ bản và quan trọng nhất của Hệ thống Tài chính là gì?",
     "options": [
-      "In tiền giấy cho Chính phủ chi tiêu",
-      "Dẫn vốn từ các chủ thể thặng dư vốn (người tiết kiệm) đến các chủ thể thiếu hụt vốn (người đầu tư có cơ hội sinh lời)",
-      "Ấn định giá bán lẻ mọi hàng hóa tiêu dùng",
-      "Thu thuế thu nhập cá nhân thay Bộ Tài chính"
+      "Trực tiếp in ấn và phát hành tiền giấy pháp định nhằm bù đắp thâm hụt chi tiêu cho Chính phủ",
+      "Dẫn vốn từ các chủ thể thặng dư vốn (tiết kiệm) đến các chủ thể thiếu vốn có cơ hội đầu tư",
+      "Ấn định trực tiếp mức giá bán lẻ cố định cho mọi nhóm hàng hóa thiết yếu trên toàn thị trường",
+      "Tổ chức thu thuế thu nhập cá nhân và thuế doanh nghiệp thay mặt cho cơ quan thuế của Nhà nước"
     ],
     "answer": 1,
     "explanation": "Chức năng cốt lõi của hệ thống tài chính là phân bổ vốn hiệu quả từ nơi thừa vốn (tiết kiệm) đến nơi thiếu vốn (đầu tư sản xuất kinh doanh), thúc đẩy tăng trưởng kinh tế.",
@@ -382,10 +382,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Tình trạng một bên tham gia giao dịch tài chính nắm giữ ít thông tin chính xác hơn bên còn lại (ví dụ ngân hàng biết ít về rủi ro dự án hơn người đi vay) được gọi là gì?",
     "options": [
-      "Cạnh tranh hoàn hảo",
+      "Cạnh tranh hoàn hảo (Perfect Competition)",
       "Thông tin bất cân xứng (Asymmetric Information)",
-      "Hiệu ứng Fisher",
-      "Ngang giá sức mua"
+      "Hiệu ứng Fisher quốc tế (International Fisher Effect)",
+      "Ngang giá sức mua (Purchasing Power Parity)"
     ],
     "answer": 1,
     "explanation": "Thông tin bất cân xứng (Asymmetric Information) là nguyên nhân gốc rễ sinh ra hai vấn đề lớn trên thị trường tài chính: Lựa chọn đối nghịch (trước giao dịch) và Rủi ro đạo đức (sau giao dịch).",
@@ -399,10 +399,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Sự khác biệt quyết định về THỜI ĐIỂM phát sinh giữa 'Lựa chọn đối nghịch' (Adverse Selection) và 'Rủi ro đạo đức' (Moral Hazard) là gì?",
     "options": [
-      "Lựa chọn đối nghịch xảy ra TRƯỚC khi giao dịch diễn ra; Rủi ro đạo đức xảy ra SAU khi giao dịch đã được ký kết",
-      "Lựa chọn đối nghịch xảy ra SAU giao dịch; Rủi ro đạo đức xảy ra TRƯỚC giao dịch",
-      "Cả hai đều chỉ xảy ra sau khi người vay đã vỡ nợ",
-      "Cả hai đều chỉ xuất hiện trên thị trường ngoại hối"
+      "Lựa chọn đối nghịch xảy ra TRƯỚC khi giao dịch diễn ra; Rủi ro đạo đức xảy ra SAU khi ký kết",
+      "Lựa chọn đối nghịch xảy ra SAU khi giao dịch hoàn tất; Rủi ro đạo đức xảy ra TRƯỚC khi ký kết",
+      "Cả hai hiện tượng đều chỉ phát sinh SAU thời điểm bên đi vay chính thức mất khả năng trả nợ",
+      "Cả hai hiện tượng đều chỉ xuất hiện TRƯỚC phiên giao dịch trên thị trường ngoại hối liên ngân hàng"
     ],
     "answer": 0,
     "explanation": "Bẫy trắc nghiệm kinh điển tại các trường Kinh tế – Luật: Adverse Selection = TRƯỚC giao dịch (người vay rủi ro cao tích cực đi vay nhất); Moral Hazard = SAU giao dịch (vay xong dùng tiền làm việc liều lĩnh hơn cam kết).",
@@ -417,9 +417,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Sau khi nhận được khoản vay 5 tỷ đồng từ ngân hàng để mở xưởng sản xuất, chủ doanh nghiệp lại lén mang tiền đi đầu tư chứng khoán phái sinh rủi ro cao. Đây là biểu hiện điển hình của hiện tượng nào?",
     "options": [
       "Lựa chọn đối nghịch (Adverse Selection)",
-      "Rủi ro đạo đức (Moral Hazard)",
-      "Quy luật Gresham",
-      "Bẫy thanh khoản"
+      "Rủi ro đạo đức tín dụng (Moral Hazard)",
+      "Quy luật Gresham tiền tệ (Gresham's Law)",
+      "Bẫy thanh khoản Keynes (Liquidity Trap)"
     ],
     "answer": 1,
     "explanation": "Hành vi thay đổi mục đích sử dụng vốn sang hoạt động liều lĩnh SAU KHI đã ký hợp đồng vay chính là Rủi ro đạo đức (Moral Hazard).",
@@ -433,10 +433,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong kinh doanh tài chính, nhóm giải pháp nào sau đây chủ yếu nhằm hạn chế vấn đề LỰA CHỌN ĐỐI NGHỊCH (trước khi cấp vốn)?",
     "options": [
-      "Sàng lọc hồ sơ, yêu cầu tài sản thế chấp, minh bạch hóa báo cáo tài chính và sử dụng dịch vụ xếp hạng tín nhiệm (CIC, Moody's, S&P)",
-      "Chỉ giảm lãi suất cho vay xuống mức 0%",
-      "Không yêu cầu bất kỳ hợp đồng hay chứng từ nào",
-      "Chỉ cho phép giao dịch bằng tiền mặt"
+      "Sàng lọc hồ sơ, yêu cầu tài sản thế chấp, minh bạch báo cáo tài chính và tra cứu xếp hạng tín nhiệm",
+      "Đẩy lãi suất cho vay lên mức thật cao với kỳ vọng tự động loại bỏ nhóm khách hàng có rủi ro vỡ nợ cao",
+      "Chỉ theo dõi tiến độ trả nợ sau khi đã giải ngân mà không cần thẩm định lịch sử tín dụng ban đầu",
+      "Yêu cầu toàn bộ khoản vay doanh nghiệp phải giải ngân trực tiếp bằng tiền mặt thay vì chuyển khoản"
     ],
     "answer": 0,
     "explanation": "Tài sản thế chấp, vốn tự có tham gia (net worth), xếp hạng tín nhiệm và sàng lọc thông tin giúp phân biệt người vay tốt/xấu TRƯỚC khi giải ngân, qua đó giảm Lựa chọn đối nghịch.",
@@ -451,9 +451,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Các điều khoản hạn chế trong hợp đồng tín dụng (Restrictive Covenants — như cấm bán tài sản bảo đảm, yêu cầu duy trì tỷ lệ thanh toán hiện hành tối thiểu) được ngân hàng đưa vào chủ yếu để kiểm soát vấn đề nào?",
     "options": [
       "Rủi ro đạo đức (Moral Hazard) sau khi giải ngân",
-      "Chi phí in tiền của Ngân hàng Trung ương",
-      "Lạm phát chi phí đẩy",
-      "Sai lệch của ngang giá sức mua"
+      "Lựa chọn đối nghịch (Adverse Selection) trước ký kết",
+      "Áp lực lạm phát chi phí đẩy trong dài hạn vĩ mô",
+      "Độ lệch ngắn hạn của thuyết ngang giá sức mua PPP"
     ],
     "answer": 0,
     "explanation": "Điều khoản hạn chế và hoạt động giám sát sau cho vay giúp ngăn người đi vay thực hiện các hành vi gây hại cho chủ nợ SAU KHI đã nhận tiền (kiểm soát Moral Hazard).",
@@ -467,10 +467,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Giao dịch nào sau đây thuộc kênh tài chính TRỰC TIẾP (Direct Finance)?",
     "options": [
-      "Hộ gia đình gửi tiết kiệm vào Ngân hàng thương mại rồi ngân hàng cho doanh nghiệp vay",
-      "Doanh nghiệp phát hành trái phiếu doanh nghiệp bán thẳng cho các nhà đầu tư trên thị trường tài chính",
-      "Khách hàng mua bảo hiểm nhân thọ của công ty bảo hiểm",
-      "Khách hàng vay tiền qua công ty tài chính tiêu dùng"
+      "Hộ gia đình gửi tiết kiệm vào ngân hàng thương mại rồi ngân hàng dùng vốn đó cho doanh nghiệp vay",
+      "Doanh nghiệp trực tiếp phát hành trái phiếu bán cho các nhà đầu tư trên thị trường tài chính",
+      "Khách hàng đóng phí mua hợp đồng bảo hiểm nhân thọ để công ty bảo hiểm đầu tư lại vào nền kinh tế",
+      "Cá nhân đăng ký vay vốn tiêu dùng trả góp trực tiếp thông qua một công ty tài chính tiêu dùng"
     ],
     "answer": 1,
     "explanation": "Kênh tài chính trực tiếp là người cần vốn phát hành trực tiếp chứng khoán (cổ phiếu, trái phiếu) bán cho người thừa vốn trên thị trường tài chính, không qua trung gian tài chính biến đổi tài sản.",
@@ -501,10 +501,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Thị trường thứ cấp (như sàn chứng khoán HOSE) KHÔNG trực tiếp mang vốn mới về cho doanh nghiệp phát hành, nhưng vẫn cực kỳ quan trọng vì 2 vai trò nào?",
     "options": [
-      "Tạo tính thanh khoản cho chứng khoán và xác định giá thị trường làm căn cứ cho các đợt phát hành mới trên thị trường sơ cấp",
-      "Trực tiếp phát hành tiền mặt và thu thuế doanh nghiệp",
-      "Xóa bỏ hoàn toàn rủi ro thua lỗ cho mọi nhà đầu tư",
-      "Thay thế vai trò của Ngân hàng Trung ương"
+      "Tạo tính thanh khoản cho chứng khoán và xác định giá thị trường làm căn cứ cho các đợt phát hành mới",
+      "Trực tiếp in ấn tiền mặt lưu thông và thu hộ toàn bộ thuế thu nhập doanh nghiệp cho ngân sách nhà nước",
+      "Bảo lãnh cam kết lợi nhuận cố định và xóa bỏ hoàn toàn rủi ro thua lỗ cho mọi nhà đầu tư trên sàn",
+      "Độc quyền điều hành lãi suất cơ bản và thay thế vai trò cho vay cứu cánh cuối cùng của NHTW"
     ],
     "answer": 0,
     "explanation": "Nhờ thị trường thứ cấp giúp nhà đầu tư dễ dàng bán lại chứng khoán lấy tiền mặt (thanh khoản) và định giá minh bạch, họ mới sẵn sàng mua chứng khoán ở thị trường sơ cấp.",
@@ -518,10 +518,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Công cụ nào sau đây KHÔNG thuộc Thị trường Tiền tệ (Money Market)?",
     "options": [
-      "Tín phiếu Kho bạc kỳ hạn 91 ngày",
-      "Hợp đồng mua lại (Repo) kỳ hạn 14 ngày",
-      "Trái phiếu doanh thu kỳ hạn 10 năm",
-      "Chấp phiếu ngân hàng (Banker's Acceptance) kỳ hạn 180 ngày"
+      "Tín phiếu Kho bạc Nhà nước có kỳ hạn 91 ngày",
+      "Hợp đồng mua lại chứng khoán (Repo) kỳ hạn 14 ngày",
+      "Trái phiếu doanh thu hạ tầng có kỳ hạn 10 năm",
+      "Chấp phiếu ngân hàng (Banker's Acceptance) 180 ngày"
     ],
     "answer": 2,
     "explanation": "Thị trường tiền tệ chỉ giao dịch công cụ nợ ngắn hạn (< 1 năm). Trái phiếu doanh thu kỳ hạn 10 năm thuộc Thị trường Vốn (≥ 1 năm)!",
@@ -535,10 +535,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Đồng Eurodollar (Đô la châu Âu) trên thị trường tiền tệ quốc tế được hiểu chính xác là gì?",
     "options": [
-      "Đồng tiền chung Euro lưu hành tại Liên minh châu Âu",
-      "Các khoản tiền gửi ghi bằng đồng USD tại các ngân hàng nằm NGOÀI lãnh thổ nước Mỹ (không chỉ ở châu Âu)",
-      "Trái phiếu dài hạn do Chính phủ Mỹ phát hành tại London",
-      "Tiền giấy USD đã cũ bị thu hồi tại châu Âu"
+      "Đồng tiền chung Euro được phát hành và lưu hành chính thức tại khu vực Liên minh châu Âu",
+      "Các khoản tiền gửi ghi bằng đồng USD tại các ngân hàng nằm ngoài lãnh thổ nước Mỹ",
+      "Các loại trái phiếu dài hạn bằng đồng bảng Anh do Chính phủ Mỹ phát hành tại London",
+      "Lượng tiền giấy USD cũ bị thu hồi và niêm phong tại các ngân hàng trung ương châu Âu"
     ],
     "answer": 1,
     "explanation": "Eurodollar là tiền gửi bằng USD tại các ngân hàng nước ngoài hoặc chi nhánh ngân hàng Mỹ ở ngoài nước Mỹ (London, Singapore, Tokyo...) — là nguồn vốn ngắn hạn cực kỳ quan trọng trên thị trường tiền tệ quốc tế.",
@@ -552,10 +552,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Tại sao trái phiếu Chính quyền địa phương (Trái phiếu đô thị) tại Mỹ thường có lãi suất danh nghĩa THẤP HƠN cả trái phiếu Chính phủ Liên bang cùng kỳ hạn dù rủi ro vỡ nợ cao hơn một chút?",
     "options": [
-      "Vì thu nhập lãi từ trái phiếu đô thị được MIỄN THUẾ thu nhập liên bang (ưu đãi thuế)",
-      "Vì trái phiếu đô thị có tính thanh khoản cao hơn trái phiếu Chính phủ",
-      "Vì trái phiếu đô thị được in trực tiếp bởi Cục Dự trữ Liên bang",
-      "Vì kỳ hạn của trái phiếu đô thị luôn dưới 30 ngày"
+      "Vì thu nhập lãi từ trái phiếu đô thị được miễn thuế thu nhập liên bang",
+      "Vì trái phiếu đô thị có tính thanh khoản cao hơn trái phiếu Chính phủ Mỹ",
+      "Vì trái phiếu đô thị được phát hành trực tiếp bởi Cục Dự trữ Liên bang",
+      "Vì kỳ hạn đáo hạn của trái phiếu đô thị luôn ngắn hơn mức 30 ngày"
     ],
     "answer": 0,
     "explanation": "Đây là minh họa kinh điển của yếu tố thứ 3 trong Cấu trúc rủi ro lãi suất (Mishkin): Ưu đãi miễn thuế giúp lợi suất sau thuế của trái phiếu đô thị vẫn hấp dẫn dù lãi suất danh nghĩa thấp hơn!",
@@ -569,10 +569,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo kinh tế học tài chính (Mishkin), thước đo chính xác nhất phản ánh lãi suất thực sự của một công cụ nợ là gì?",
     "options": [
-      "Lãi suất danh nghĩa ghi trên mặt trái phiếu (Coupon rate)",
-      "Lãi suất hoàn vốn / Lãi suất đáo hạn (Yield to Maturity — YTM)",
-      "Tỷ lệ lạm phát hàng năm",
-      "Lợi suất cổ tức hiện hành"
+      "Lãi suất danh nghĩa ghi trên mặt trái phiếu (Coupon Rate)",
+      "Lãi suất đáo hạn / hoàn vốn (Yield to Maturity — YTM)",
+      "Tỷ lệ lạm phát thực tế đo theo chỉ số giá tiêu dùng (CPI)",
+      "Lợi suất hiện hành tính theo lãi năm chia thị giá (CY)"
     ],
     "answer": 1,
     "explanation": "YTM (Yield to Maturity) là mức lãi suất làm cân bằng giá trị hiện tại (PV) của toàn bộ dòng tiền tương lai nhận được từ công cụ nợ với giá thị trường hiện tại của nó — là thước đo chuẩn xác nhất.",
@@ -620,10 +620,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Phương trình Fisher (xấp xỉ) biểu diễn mối quan hệ giữa lãi suất danh nghĩa (i), lãi suất thực dự kiến (r) và tỷ lệ lạm phát kỳ vọng (π^e) là gì?",
     "options": [
-      "i = r + π^e (hay r = i − π^e)",
-      "i = r − π^e",
-      "r = i + π^e",
-      "i = r × π^e"
+      "i = r + π^e (tương đương r = i − π^e)",
+      "i = r − π^e (tương đương r = i + π^e)",
+      "i = π^e − r (tương đương r = π^e − i)",
+      "i = r × π^e (tương đương r = i / π^e)"
     ],
     "answer": 0,
     "explanation": "Phương trình Fisher: i ≈ r + π^e (chính xác: 1 + i = (1 + r)(1 + π^e)). Khi lạm phát kỳ vọng tăng thêm 1% (r không đổi), lãi suất danh nghĩa sẽ tăng tương ứng khoảng 1% (Hiệu ứng Fisher).",
@@ -637,10 +637,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Một ngân hàng cho vay với lãi suất danh nghĩa 9%/năm trong khi tỷ lệ lạm phát thực tế năm đó là 11%/năm. Lãi suất thực mà người cho vay nhận được là khoảng bao nhiêu và ai là người được lợi?",
     "options": [
-      "Khoảng +2%/năm; người cho vay được lợi",
-      "Khoảng −2%/năm; người đi vay được lợi (trả lại số tiền có sức mua thực thấp hơn)",
-      "Khoảng +20%/năm; cả hai cùng có lợi",
-      "Bằng 0%; không ai bị ảnh hưởng"
+      "Khoảng +2%/năm; người cho vay được lợi về sức mua thực",
+      "Khoảng −2%/năm; người đi vay được lợi về sức mua thực",
+      "Khoảng +20%/năm; cả bên cho vay và đi vay đều có lợi",
+      "Bằng 0%/năm; sức mua thực của hai bên không thay đổi"
     ],
     "answer": 1,
     "explanation": "r ≈ i − π = 9% − 11% = −2%/năm (âm!). Khi lạm phát thực tế bất ngờ cao hơn lãi suất danh nghĩa, sức mua khoản tiền hoàn trả giảm mạnh nên NGƯỜI ĐI VAY được lợi và NGƯỜI CHO VAY bị thiệt.",
@@ -654,10 +654,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo mô hình cung – cầu trái phiếu, khi tỷ lệ LẠM PHÁT KỲ VỌNG tăng mạnh (các yếu tố khác không đổi), đường cung và đường cầu trái phiếu dịch chuyển thế nào, làm lãi suất cân bằng ra sao?",
     "options": [
-      "Cung trái phiếu tăng (dịch phải), Cầu trái phiếu giảm (dịch trái) ➔ Giá trái phiếu giảm, Lãi suất thị trường TĂNG",
-      "Cung trái phiếu giảm, Cầu trái phiếu tăng ➔ Lãi suất giảm",
-      "Cả cung và cầu đều tăng ➔ Lãi suất không đổi",
-      "Cả cung và cầu đều giảm ➔ Giá trái phiếu tăng"
+      "Cung trái phiếu dịch phải, Cầu trái phiếu dịch trái ➔ Giá trái phiếu giảm, Lãi suất thị trường tăng",
+      "Cung trái phiếu dịch trái, Cầu trái phiếu dịch phải ➔ Giá trái phiếu tăng, Lãi suất thị trường giảm",
+      "Cung và Cầu trái phiếu cùng dịch phải bằng nhau ➔ Giá trái phiếu không đổi, Lãi suất giữ nguyên",
+      "Cung và Cầu trái phiếu cùng dịch trái tương ứng ➔ Giá trái phiếu tăng mạnh, Lãi suất giảm sâu"
     ],
     "answer": 0,
     "explanation": "Lạm phát kỳ vọng tăng khiến chi phí vay thực giảm nên doanh nghiệp/Chính phủ tăng phát hành trái phiếu (Cung ↑), còn nhà đầu tư ngại mua vì lợi suất thực giảm (Cầu ↓) ➔ Giá trái phiếu giảm mạnh, kéo Lãi suất TĂNG (Hiệu ứng Fisher).",
@@ -705,10 +705,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "'Phần bù rủi ro' (Risk Premium) của một trái phiếu doanh nghiệp được xác định như thế nào?",
     "options": [
-      "Chênh lệch giữa lãi suất trái phiếu doanh nghiệp có rủi ro trừ đi lãi suất trái phiếu Chính phủ phi rủi ro CÙNG KỲ HẠN (luôn > 0)",
-      "Tỷ số giữa cổ tức và giá cổ phiếu",
-      "Tổng lãi suất của tất cả các loại trái phiếu trên thị trường",
-      "Chênh lệch giữa lãi suất dài hạn và tỷ lệ dự trữ bắt buộc"
+      "Chênh lệch giữa lãi suất trái phiếu doanh nghiệp và trái phiếu Chính phủ cùng kỳ hạn",
+      "Tỷ số giữa mức cổ tức chi trả hàng năm chia cho giá thị trường của cổ phiếu phổ thông",
+      "Tổng lãi suất danh nghĩa cộng dồn của toàn bộ các loại trái phiếu giao dịch trên sàn",
+      "Chênh lệch giữa lãi suất cho vay dài hạn và tỷ lệ dự trữ bắt buộc tại ngân hàng trung ương"
     ],
     "answer": 0,
     "explanation": "Phần bù rủi ro = i_rủi ro − i_phi rủi ro (cùng kỳ hạn). Khi rủi ro vỡ nợ trên thị trường tăng (khủng hoảng kinh tế), nhà đầu tư tháo chạy sang trái phiếu Chính phủ làm Phần bù rủi ro giãn rộng mạnh.",
@@ -722,10 +722,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Đường cong lãi suất đảo ngược (Inverted Yield Curve — dốc xuống từ trái sang phải) phản ánh hiện tượng gì và thường là tín hiệu cảnh báo điều gì?",
     "options": [
-      "Lãi suất ngắn hạn CAO HƠN lãi suất dài hạn; thường là tín hiệu dự báo nền kinh tế sắp rơi vào suy thoái",
-      "Lãi suất dài hạn cao hơn rất nhiều so với lãi suất ngắn hạn; dự báo kinh tế tăng trưởng nóng",
-      "Lãi suất tất cả các kỳ hạn đều bằng 0%",
-      "Thị trường chứng khoán chắc chắn tăng gấp đôi"
+      "Lãi suất ngắn hạn cao hơn lãi suất dài hạn; thường là tín hiệu dự báo nền kinh tế sắp suy thoái",
+      "Lãi suất dài hạn cao hơn rất nhiều lãi suất ngắn hạn; dự báo nền kinh tế sắp tăng trưởng nóng",
+      "Lãi suất mọi kỳ hạn đều bị kéo về mức 0%; phản ánh chính sách tiền tệ đã chạm bẫy thanh khoản",
+      "Lãi suất danh nghĩa thấp hơn lạm phát; bảo đảm thị trường chứng khoán sẽ tăng trưởng gấp đôi"
     ],
     "answer": 0,
     "explanation": "Đường cong lãi suất đảo ngược (i_ngắn hạn > i_dài hạn) cho thấy thị trường kỳ vọng lãi suất tương lai sẽ phải cắt giảm mạnh để cứu nền kinh tế khỏi suy thoái — là chỉ báo suy thoái nổi tiếng nhất trong kinh tế tài chính.",
@@ -741,8 +741,8 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "options": [
       "Lý thuyết Kỳ vọng thuần túy (Pure Expectations Theory)",
       "Lý thuyết Thị trường phân cách (Segmented Markets Theory)",
-      "Lý thuyết Phần bù thanh khoản / Môi trường ưa thích (Liquidity Premium / Preferred Habitat Theory)",
-      "Lý thuyết Ngang giá sức mua (PPP)"
+      "Lý thuyết Phần bù thanh khoản (Liquidity Premium Theory)",
+      "Lý thuyết Ngang giá sức mua (Purchasing Power Parity)"
     ],
     "answer": 2,
     "explanation": "Kỳ vọng thuần túy không giải thích được vì sao đường cong thường dốc lên; Thị trường phân cách không giải thích được vì sao các lãi suất biến động cùng chiều. Chỉ Lý thuyết Phần bù thanh khoản (i_dài = trung bình kỳ vọng i_ngắn + phần bù thanh khoản dương) giải thích trọn vẹn cả 3 thực nghiệm!",
@@ -790,10 +790,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Điểm khác biệt quan trọng giữa Trái phiếu (Bond) và Cổ phiếu phổ thông (Common Stock) xét về tư cách pháp lý và thứ tự ưu tiên thanh toán khi doanh nghiệp phá sản là gì?",
     "options": [
-      "Trái chủ là CHỦ NỢ nên được ưu tiên thanh toán TRƯỚC cổ đông phổ thông (CHỦ SỞ HỮU); cổ đông phổ thông nhận phần còn lại sau cùng nhưng có quyền biểu quyết",
-      "Cổ đông phổ thông là chủ nợ nên được trả trước trái chủ",
-      "Trái chủ có quyền bầu Hội đồng quản trị còn cổ đông thì không",
-      "Cả hai đều có thời hạn đáo hạn cố định 5 năm"
+      "Trái chủ là chủ nợ nên được ưu tiên thanh toán trước cổ đông phổ thông, còn cổ đông có quyền biểu quyết",
+      "Cổ đông phổ thông là chủ nợ ưu tiên nên được chi trả tài sản thanh lý trước toàn bộ trái chủ doanh nghiệp",
+      "Trái chủ có toàn quyền biểu quyết bầu Hội đồng quản trị, còn cổ đông phổ thông chỉ được hưởng lãi cố định",
+      "Cả trái phiếu và cổ phiếu phổ thông đều có tư cách chủ nợ và thời hạn đáo hạn hoàn gốc cố định sau 5 năm"
     ],
     "answer": 0,
     "explanation": "Trái phiếu là công cụ Nợ (trái chủ = chủ nợ, không có quyền biểu quyết, hưởng lãi cố định và ưu tiên thu hồi nợ trước). Cổ phiếu phổ thông là công cụ Vốn (chủ sở hữu, không đáo hạn, có quyền biểu quyết, rủi ro cao nhất).",
@@ -807,10 +807,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Điểm khác biệt cốt lõi giữa Hợp đồng Kỳ hạn ngoại hối (Forward) và Hợp đồng Tương lai ngoại hối (Future) là gì?",
     "options": [
-      "Forward giao dịch trên thị trường phi tập trung (OTC) theo thỏa thuận linh hoạt từng cặp đối tác; Future được chuẩn hóa chặt chẽ về quy mô/kỳ hạn và giao dịch trên Sở giao dịch tập trung có ký quỹ thanh toán hàng ngày",
-      "Forward luôn giao ngay T+2 còn Future giao sau 10 năm",
-      "Future chỉ dành cho cá nhân còn Forward chỉ dành cho Chính phủ",
-      "Forward có quyền hủy ngang miễn phí còn Future thì không"
+      "Forward thỏa thuận linh hoạt trên thị trường OTC; Future chuẩn hóa quy mô, kỳ hạn trên Sở giao dịch tập trung có ký quỹ",
+      "Forward bắt buộc giao nhận ngoại tệ giao ngay theo chu kỳ T+2; Future luôn có thời hạn thanh toán tối thiểu từ 10 năm trở lên",
+      "Future chỉ cho phép nhà đầu tư cá nhân tham gia phòng ngừa rủi ro; Forward chỉ dành riêng cho Chính phủ và Ngân hàng Trung ương",
+      "Forward cho phép hai bên tự do hủy ngang hợp đồng miễn phí trước đáo hạn; Future hoàn toàn không thể đóng vị thế trước hạn"
     ],
     "answer": 0,
     "explanation": "Forward linh hoạt theo nhu cầu doanh nghiệp trên OTC (nhưng có rủi ro đối tác); Future chuẩn hóa trên sàn giao dịch tập trung (như CME) với cơ chế ký quỹ bù trừ (margin/mark-to-market) gần như xóa rủi ro vỡ nợ đối tác.",
@@ -841,10 +841,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Giả sử tỷ lệ lạm phát năm nay ở Mỹ là 3% và ở khu vực Eurozone là 5%. Theo công thức Ngang giá Sức mua (PPP), đồng Euro (EUR) sẽ biến động xấp xỉ bao nhiêu phần trăm so với USD?",
     "options": [
-      "Đồng EUR tăng giá 1,9%",
+      "Đồng EUR tăng giá khoảng 1,9%",
       "Đồng EUR giảm giá khoảng 1,9%",
-      "Đồng EUR tăng giá 8,0%",
-      "Đồng EUR giảm giá 5,0%"
+      "Đồng EUR tăng giá khoảng 8,0%",
+      "Đồng EUR giảm giá khoảng 5,0%"
     ],
     "answer": 1,
     "explanation": "Áp dụng công thức PPP: e_f = (1 + I_h)/(1 + I_f) − 1 = (1 + 0,03)/(1 + 0,05) − 1 ≈ −0,0190 = −1,9%. Eurozone lạm phát cao hơn Mỹ nên EUR giảm giá khoảng 1,9% so với USD.",
@@ -858,10 +858,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo Hiệu ứng Fisher Quốc tế (IFE), nếu lãi suất 1 năm ở Mỹ là 5% và ở Thụy Sĩ là 2%, thị trường dự báo đồng Franc Thụy Sĩ (CHF) sẽ thay đổi như thế nào so với USD sau 1 năm?",
     "options": [
-      "CHF tăng giá khoảng 2,94% so với USD",
-      "CHF giảm giá khoảng 2,94% so với USD",
-      "CHF giảm giá 7%",
-      "Không thay đổi"
+      "Đồng CHF tăng giá khoảng 2,94% so với USD",
+      "Đồng CHF giảm giá khoảng 2,94% so với USD",
+      "Đồng CHF giảm giá khoảng 7,00% so với USD",
+      "Đồng CHF giữ nguyên tỷ giá so với đồng USD"
     ],
     "answer": 0,
     "explanation": "Theo IFE: e_f = (1 + i_US)/(1 + i_CHF) − 1 = 1,05 / 1,02 − 1 ≈ +2,94%. Nước có lãi suất thấp hơn (lạm phát kỳ vọng thấp hơn) thì đồng tiền dự báo TĂNG GIÁ để cân bằng lợi suất đầu tư quốc tế.",
@@ -876,9 +876,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Nội dung của 'Bộ ba bất khả thi' (Impossible Trinity / Mundell–Fleming Trilemma) khẳng định một quốc gia KHÔNG THỂ đồng thời đạt được cả 3 mục tiêu nào sau đây?",
     "options": [
       "(1) Tỷ giá hối đoái cố định; (2) Chính sách tiền tệ độc lập; (3) Tự do luân chuyển vốn quốc tế",
-      "(1) Tăng trưởng GDP; (2) Giảm thất nghiệp; (3) Tăng xuất khẩu",
-      "(1) Cân bằng ngân sách; (2) Giảm thuế; (3) Tăng chi tiêu công",
-      "(1) Phát hành tiền giấy; (2) Phát hành CBDC; (3) Sử dụng thẻ tín dụng"
+      "(1) Tăng trưởng GDP bền vững; (2) Giảm tỷ lệ thất nghiệp; (3) Thặng dư cán cân thương mại cao",
+      "(1) Cân bằng ngân sách nhà nước; (2) Cắt giảm thuế suất mạnh; (3) Mở rộng chi tiêu đầu tư công",
+      "(1) Phát hành tiền giấy pháp định; (2) Triển khai tiền CBDC; (3) Phổ cập thẻ tín dụng quốc tế"
     ],
     "answer": 0,
     "explanation": "Theo Bộ ba bất khả thi Mundell–Fleming, một quốc gia chỉ có thể chọn tối đa 2 trong 3 mục tiêu: Ổn định tỷ giá — Độc lập chính sách tiền tệ — Tự do dòng vốn (ví dụ: Mỹ thả nổi tỷ giá để giữ CSTT độc lập + vốn tự do; Hồng Kông giữ tỷ giá cố định + vốn tự do nên phải hy sinh CSTT độc lập theo Fed).",
@@ -892,10 +892,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong thực tế, Quy luật Một giá và Ngang giá Sức mua (PPP) tuyệt đối thường KHÔNG hoàn toàn đúng do những nguyên nhân nào?",
     "options": [
-      "Chi phí vận chuyển, hàng rào thuế quan/hạn ngạch, tồn tại hàng hóa phi thương mại (như cắt tóc, nhà đất) và sự khác biệt về chất lượng/thương hiệu",
-      "Vì mọi quốc gia đều dùng chung một đồng tiền duy nhất",
-      "Vì các ngân hàng không giao dịch ngoại hối",
-      "Vì tỷ giá luôn được cố định bằng vàng"
+      "Chi phí vận chuyển, hàng rào thuế quan, tồn tại hàng hóa phi thương mại và sự khác biệt về chất lượng",
+      "Hầu hết các quốc gia trên thế giới hiện nay đều sử dụng chung một đồng tiền duy nhất do IMF phát hành",
+      "Các ngân hàng thương mại bị cấm tham gia kinh doanh ngoại hối và thực hiện nghiệp vụ kinh doanh chênh lệch",
+      "Tỷ giá hối đoái giữa mọi cặp tiền tệ luôn được neo cố định tuyệt đối theo hàm lượng vàng tiêu chuẩn"
     ],
     "answer": 0,
     "explanation": "Chi phí vận chuyển, thuế quan/hạn ngạch và hàng hóa/dịch vụ không thể xuất nhập khẩu (non-tradables) là các rào cản khiến PPP chỉ có xu hướng đúng trong dài hạn.",
@@ -961,7 +961,7 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo Luật Các tổ chức tín dụng 2024 (siết chặt chống sở hữu chéo), tỷ lệ sở hữu cổ phần tối đa của một cổ đông là TỔ CHỨC tại một ngân hàng thương mại cổ phần đã giảm xuống còn bao nhiêu?",
     "options": [
       "Không quá 5% vốn điều lệ",
-      "Không quá 10% vốn điều lệ (giảm từ mức 15% của luật cũ)",
+      "Không quá 10% vốn điều lệ",
       "Không quá 15% vốn điều lệ",
       "Không quá 25% vốn điều lệ"
     ],
@@ -978,7 +978,7 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo Luật Các tổ chức tín dụng 2024, tổng mức sở hữu cổ phần tối đa của một CỔ ĐÔNG VÀ NGƯỜI CÓ LIÊN QUAN tại một tổ chức tín dụng cổ phần là bao nhiêu?",
     "options": [
       "Không quá 10% vốn điều lệ",
-      "Không quá 15% vốn điều lệ (giảm từ mức 20% của luật cũ)",
+      "Không quá 15% vốn điều lệ",
       "Không quá 20% vốn điều lệ",
       "Không quá 30% vốn điều lệ"
     ],
@@ -994,10 +994,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo Luật Các tổ chức tín dụng Việt Nam, Ngân hàng thương mại KHÔNG ĐƯỢC tổ chức dưới hình thức pháp lý nào sau đây?",
     "options": [
-      "Công ty cổ phần",
-      "Công ty trách nhiệm hữu hạn một thành viên (do Nhà nước hoặc 1 ngân hàng nước ngoài sở hữu 100%)",
-      "Doanh nghiệp tư nhân",
-      "Công ty trách nhiệm hữu hạn hai thành viên trở lên (ngân hàng liên doanh)"
+      "Công ty cổ phần có nhiều cổ đông góp vốn theo quy định pháp luật",
+      "Công ty TNHH một thành viên do Nhà nước hoặc ngân hàng nước ngoài sở hữu",
+      "Doanh nghiệp tư nhân do một cá nhân làm chủ và chịu trách nhiệm vô hạn",
+      "Công ty TNHH hai thành viên trở lên theo mô hình ngân hàng liên doanh"
     ],
     "answer": 2,
     "explanation": "Do tính chất huy động tiền gửi công chúng và yêu cầu vốn pháp định, quản trị minh bạch cực cao, TCTD tuyệt đối KHÔNG được tồn tại dưới hình thức Doanh nghiệp tư nhân hay Công ty hợp danh.",
@@ -1011,10 +1011,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Sự khác biệt bản chất nhất giữa Ngân hàng Thương mại với các tổ chức tài chính phi ngân hàng (công ty bảo hiểm, quỹ đầu tư, công ty tài chính tiêu dùng) là gì?",
     "options": [
-      "Ngân hàng thương mại được nhận tiền gửi thanh toán (không kỳ hạn) của cá nhân và có khả năng TẠO TIỀN GỬI (bút tệ) qua hệ thống thanh toán",
-      "Ngân hàng thương mại không chịu sự giám sát của Ngân hàng Nhà nước",
-      "Công ty bảo hiểm được phép phát hành tiền giấy",
-      "Ngân hàng thương mại chỉ hoạt động phi lợi nhuận"
+      "Ngân hàng thương mại được nhận tiền gửi thanh toán của cá nhân và tạo tiền gửi (bút tệ) cho nền kinh tế",
+      "Ngân hàng thương mại hoạt động hoàn toàn tự chủ, không chịu sự thanh tra và giám sát an toàn của NHNN",
+      "Các công ty bảo hiểm và quỹ đầu tư được quyền phát hành tiền giấy lưu thông song song với NHTW",
+      "Ngân hàng thương mại chỉ thực hiện nghiệp vụ phi lợi nhuận nhằm phục vụ các gói trợ cấp xã hội"
     ],
     "answer": 0,
     "explanation": "Chỉ NHTM mới thực hiện đầy đủ cả 3 trụ cột (nhận tiền gửi thanh toán + cấp tín dụng + cung ứng dịch vụ thanh toán qua tài khoản), tạo nên chức năng đặc thù: TẠO TIỀN GỬI cho nền kinh tế.",
@@ -1028,10 +1028,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Mục đích cốt lõi của tổ chức Bảo hiểm tiền gửi (Deposit Insurance — tại Việt Nam hạn mức chi trả tối đa hiện hành là 125 triệu đồng/người/tổ chức) là gì?",
     "options": [
-      "Bảo đảm lợi nhuận tối đa cho cổ đông ngân hàng",
-      "Bảo vệ quyền lợi người gửi tiền nhỏ lẻ, củng cố niềm tin công chúng để ngăn chặn hiện tượng rút tiền hàng loạt (Bank Run) và ổn định hệ thống ngân hàng",
-      "Cấp vốn miễn phí cho các doanh nghiệp khởi nghiệp",
-      "Thay thế Ngân hàng Trung ương điều hành lãi suất"
+      "Bảo đảm tỷ suất lợi nhuận tối đa và chi trả cổ tức ổn định hàng năm cho nhóm cổ đông lớn của ngân hàng",
+      "Bảo vệ người gửi tiền nhỏ lẻ, củng cố niềm tin công chúng nhằm ngăn chặn rút tiền hàng loạt (Bank Run)",
+      "Trực tiếp cấp vốn vay ưu đãi không cần tài sản bảo đảm cho các doanh nghiệp khởi nghiệp công nghệ mới",
+      "Thay thế Ngân hàng Trung ương điều hành lãi suất tái cấp vốn và ấn định tỷ giá hối đoái trung tâm"
     ],
     "answer": 1,
     "explanation": "Bảo hiểm tiền gửi bảo vệ người gửi tiền cá nhân bằng đồng VND (hạn mức 125 triệu đồng theo Quyết định 32/2021/QĐ-TTg), giúp chặn đứng tâm lý hoảng loạn rút tiền hàng loạt (Bank Run).",
@@ -1045,10 +1045,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Khi NHTW áp dụng biện pháp 'Kiểm soát đặc biệt' đối với một Ngân hàng thương mại yếu kém mất khả năng thanh khoản nghiêm trọng, mục tiêu hàng đầu là gì?",
     "options": [
-      "Tối đa hóa cổ tức cho cổ đông sáng lập",
-      "Bảo vệ quyền lợi người gửi tiền, tái cơ cấu ngân hàng và ngăn chặn hiệu ứng lây lan đổ vỡ dây chuyền ra toàn hệ thống tài chính",
-      "Cho phép ngân hàng đó tự do đầu tư bất động sản gỡ lỗ",
-      "Đóng cửa vĩnh viễn mọi cây ATM trên toàn quốc"
+      "Tối đa hóa mức chi trả cổ tức bằng tiền mặt và bảo toàn giá cổ phiếu cho các cổ đông sáng lập",
+      "Bảo vệ quyền lợi người gửi tiền, tái cơ cấu ngân hàng và ngăn rủi ro đổ vỡ dây chuyền toàn hệ thống",
+      "Cho phép ngân hàng đó tự do dùng vốn huy động đầu tư bất động sản ngắn hạn để nhanh chóng gỡ lỗ",
+      "Đóng cửa vĩnh viễn mọi chi nhánh, phòng giao dịch và ngừng hoạt động toàn bộ cây ATM trên toàn quốc"
     ],
     "answer": 1,
     "explanation": "Kiểm soát đặc biệt (theo Luật Các TCTD 2024) là biện pháp giám sát can thiệp trực tiếp của NHNN nhằm ngăn rủi ro hệ thống và bảo vệ người gửi tiền.",
@@ -1062,10 +1062,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Trên Bảng cân đối kế toán của Ngân hàng thương mại, khoản mục nào sau đây thuộc bên TÀI SẢN NỢ (Nguồn vốn)?",
     "options": [
-      "Dư nợ cho vay khách hàng",
+      "Dư nợ cho vay sản xuất kinh doanh và tiêu dùng khách hàng",
       "Tiền gửi tiết kiệm và tiền gửi thanh toán của khách hàng",
       "Trái phiếu Chính phủ mà ngân hàng đang nắm giữ đầu tư",
-      "Tiền mặt tại quỹ và tiền gửi dự trữ tại NHTW"
+      "Tiền mặt tại quỹ và tiền gửi dự trữ bắt buộc tại NHTW"
     ],
     "answer": 1,
     "explanation": "Bẫy đảo ngược tư duy kế toán NH: Tiền gửi của khách hàng là số tiền NH phải trả lại cho dân ➔ thuộc TÀI SẢN NỢ (Nguồn vốn). Còn Cho vay khách hàng, Chứng khoán đầu tư, Dự trữ là TÀI SẢN CÓ (Sử dụng vốn)!",
@@ -1079,10 +1079,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Trên Bảng cân đối kế toán của Ngân hàng thương mại, khoản mục nào sau đây chiếm tỷ trọng lớn nhất và mang lại nguồn thu lãi chủ yếu bên phần TÀI SẢN CÓ?",
     "options": [
-      "Tiền mặt tại két quỹ",
-      "Tài sản cố định (trụ sở, máy ATM)",
+      "Tiền mặt dự trữ trực tiếp tại két quỹ",
+      "Tài sản cố định (trụ sở, hệ thống ATM)",
       "Các khoản cho vay khách hàng (Tín dụng)",
-      "Vốn điều lệ góp ban đầu"
+      "Vốn điều lệ do cổ đông góp vốn ban đầu"
     ],
     "answer": 2,
     "explanation": "Cho vay khách hàng (Loans) luôn là khoản mục Tài sản Có lớn nhất và tạo ra nguồn thu nhập lãi chính, dù tính thanh khoản thấp hơn dự trữ và chứng khoán Chính phủ.",
@@ -1096,10 +1096,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Khi khách hàng nộp 100 triệu đồng tiền mặt vào tài khoản tiền gửi thanh toán tại NHTM, nghiệp vụ này tác động như thế nào đến Bảng cân đối kế toán và Báo cáo kết quả kinh doanh của ngân hàng?",
     "options": [
-      "Chỉ làm tăng đồng thời Tiền mặt (Tài sản Có +100tr) và Tiền gửi khách hàng (Tài sản Nợ +100tr) trên Bảng cân đối, KHÔNG làm phát sinh doanh thu hay chi phí",
-      "Làm tăng doanh thu dịch vụ 100 triệu ngay lập tức",
-      "Làm tăng vốn chủ sở hữu của ngân hàng thêm 100 triệu",
-      "Làm giảm tổng tài sản của ngân hàng đi 100 triệu"
+      "Tăng đồng thời Tiền mặt và Tiền gửi khách hàng thêm 100 triệu, chưa phát sinh doanh thu hay chi phí",
+      "Ghi nhận tăng ngay doanh thu dịch vụ thanh toán 100 triệu đồng trên Báo cáo kết quả kinh doanh trong kỳ",
+      "Làm tăng trực tiếp vốn chủ sở hữu và quỹ dự trữ bổ sung vốn điều lệ của ngân hàng thêm 100 triệu đồng",
+      "Làm giảm tổng tài sản Có và giảm nghĩa vụ nợ phải trả của ngân hàng trên Bảng cân đối đi 100 triệu đồng"
     ],
     "answer": 0,
     "explanation": "Nhận tiền gửi là sự trao đổi cân xứng giữa Tài sản Có (+Tiền mặt/Dự trữ) và Tài sản Nợ (+Tiền gửi khách hàng), chưa phát sinh thu nhập hay chi phí trên Báo cáo KQKD.",
@@ -1113,10 +1113,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Nghiệp vụ nào sau đây của Ngân hàng thương mại được hạch toán là NGHIỆP VỤ NGOẠI BẢNG (Off-balance-sheet) — mang lại thu nhập phí nhưng vẫn tiềm ẩn rủi ro tín dụng?",
     "options": [
-      "Nhận tiền gửi tiết kiệm có kỳ hạn 12 tháng",
-      "Phát hành Bảo lãnh ngân hàng, Thư tín dụng (L/C) và cam kết hạn mức tín dụng chưa giải ngân",
-      "Giải ngân khoản vay thế chấp mua nhà 2 tỷ đồng",
-      "Mua Tín phiếu Kho bạc trên thị trường tiền tệ"
+      "Huy động tiền gửi tiết kiệm có kỳ hạn 12 tháng bằng VND của cá nhân",
+      "Phát hành bảo lãnh ngân hàng, mở L/C và cam kết tín dụng chưa giải ngân",
+      "Giải ngân trực tiếp khoản vay thế chấp mua nhà ở trị giá 2 tỷ đồng",
+      "Mua đứt Tín phiếu Kho bạc Nhà nước trên thị trường tiền tệ thứ cấp"
     ],
     "answer": 1,
     "explanation": "Bảo lãnh ngân hàng, mở L/C và cam kết cho vay chưa giải ngân chưa làm xuất hiện ngay khoản nợ thực tế nên nằm ở NGOẠI BẢNG, thu phí dịch vụ nhưng tạo nghĩa vụ tiềm tàng nếu khách hàng vi phạm cam kết.",
@@ -1131,9 +1131,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Quản trị dự trữ thứ cấp (Secondary Reserves) của NHTM thường nắm giữ tài sản nào để vừa có thể bán lấy tiền mặt cực nhanh khi thiếu thanh khoản vừa vẫn sinh lời?",
     "options": [
       "Tín phiếu Kho bạc và Trái phiếu Chính phủ ngắn hạn",
-      "Bất động sản nghỉ dưỡng cao cấp",
+      "Các khu bất động sản nghỉ dưỡng cao cấp dài hạn",
       "Các khoản vay trung dài hạn 10 năm cho dự án hạ tầng",
-      "Trụ sở chi nhánh của ngân hàng"
+      "Trụ sở chi nhánh và hệ thống văn phòng giao dịch"
     ],
     "answer": 0,
     "explanation": "Dự trữ sơ cấp là tiền mặt và tiền gửi tại NHTW (không sinh lãi hoặc lãi rất thấp); Dự trữ thứ cấp là Tín phiếu Kho bạc/TPCP ngắn hạn thanh khoản cực cao, giúp ngân hàng xử lý sốc rút tiền mà không phải bán tháo khoản vay.",
@@ -1147,10 +1147,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo quy định pháp luật ngân hàng hiện hành, hoạt động nào sau đây Ngân hàng thương mại BỊ CẤM thực hiện trực tiếp?",
     "options": [
-      "Nhận tiền gửi không kỳ hạn và có kỳ hạn",
-      "Cấp tín dụng dưới hình thức cho vay, chiết khấu, bảo lãnh",
-      "Kinh doanh bất động sản trực tiếp (trừ một số trường hợp đặc thù như mua trụ sở làm việc hoặc nắm giữ xử lý nợ vay trong thời hạn luật định)",
-      "Cung ứng dịch vụ thanh toán qua tài khoản"
+      "Nhận tiền gửi không kỳ hạn, tiền gửi có kỳ hạn và tiền gửi tiết kiệm của khách hàng",
+      "Cấp tín dụng dưới các hình thức cho vay, chiết khấu, tái chiết khấu và bảo lãnh ngân hàng",
+      "Kinh doanh bất động sản trực tiếp (trừ mua trụ sở hoặc nắm giữ xử lý nợ theo luật định)",
+      "Mở tài khoản thanh toán và cung ứng dịch vụ thanh toán qua tài khoản cho khách hàng"
     ],
     "answer": 2,
     "explanation": "Để ngăn rủi ro thanh khoản và bong bóng tài sản, Luật Các TCTD cấm NHTM trực tiếp kinh doanh bất động sản (trừ trụ sở/cho thuê một phần trụ sở chưa dùng hết hoặc xử lý tài sản bảo đảm trong thời hạn 5 năm).",
@@ -1164,10 +1164,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Trong thanh toán quốc tế qua Ngân hàng thương mại, phương thức nào mang lại mức độ an toàn CAO NHẤT cho cả nhà xuất khẩu lẫn nhà nhập khẩu vì có cam kết trả tiền có điều kiện của ngân hàng phát hành?",
     "options": [
-      "Chuyển tiền trả sau (T/T)",
+      "Chuyển tiền bằng điện trả sau (T/T After Shipment)",
       "Thư tín dụng chứng từ (Letter of Credit — L/C)",
-      "Ghi sổ mở (Open Account)",
-      "Thanh toán bằng tiền mặt xách tay"
+      "Phương thức ghi sổ mở trực tiếp (Open Account)",
+      "Nhờ thu kèm chứng từ không bảo lãnh (Collection)"
     ],
     "answer": 1,
     "explanation": "L/C là cam kết thanh toán độc lập của ngân hàng phát hành miễn là nhà xuất khẩu xuất trình bộ chứng từ giao hàng phù hợp tuyệt đối với điều khoản L/C — bảo vệ tốt nhất cho cả hai bên.",
@@ -1181,10 +1181,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo Luật Các tổ chức tín dụng, đối tượng nào sau đây thuộc diện BỊ CẤM cấp tín dụng tại chính ngân hàng thương mại đó (trừ một số ngoại lệ nhỏ như phát hành thẻ tín dụng có bảo đảm)?",
     "options": [
-      "Thành viên Hội đồng quản trị, Thành viên Ban kiểm soát, Tổng giám đốc, Phó Tổng giám đốc và cha/mẹ/vợ/chồng/con của những người này",
-      "Doanh nghiệp xuất nhập khẩu nông sản có tài sản thế chấp",
-      "Hộ kinh doanh cá thể mở tài khoản thanh toán",
-      "Công chức nhà nước vay mua nhà ở xã hội"
+      "Thành viên HĐQT, Ban kiểm soát, Tổng giám đốc, Phó Tổng giám đốc và cha mẹ, vợ chồng, con của họ",
+      "Doanh nghiệp xuất nhập khẩu nông sản có phương án kinh doanh khả thi và tài sản thế chấp hợp lệ",
+      "Hộ kinh doanh cá thể đang mở tài khoản thanh toán và có dòng tiền bán hàng ổn định qua ngân hàng",
+      "Công chức, viên chức nhà nước có thu nhập từ lương đăng ký vay mua nhà ở xã hội theo quy định"
     ],
     "answer": 0,
     "explanation": "Luật Các TCTD cấm cấp tín dụng cho nội bộ lãnh đạo cấp cao (HĐQT, BKS, TGĐ, PTGĐ) và người thân ruột thịt nhằm chống rút ruột ngân hàng và xung đột lợi ích.",
@@ -1198,10 +1198,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo Luật Các tổ chức tín dụng, bản chất pháp lý của nghiệp vụ Chiết khấu giấy tờ có giá tại NHTM là gì?",
     "options": [
-      "Mua có kỳ hạn hoặc mua có bảo lưu quyền truy đòi các công cụ chuyển nhượng/giấy tờ có giá của khách hàng trước khi đến hạn thanh toán",
-      "Cho vay tiêu dùng tín chấp không cần chứng từ",
-      "Nhận giữ hộ giấy tờ có giá trong két sắt không thu phí",
-      "Mua cổ phần kiểm soát doanh nghiệp phát hành"
+      "Mua có kỳ hạn hoặc mua có bảo lưu quyền truy đòi các công cụ chuyển nhượng, giấy tờ có giá của khách hàng trước hạn thanh toán",
+      "Cho vay tiêu dùng tín chấp bằng hạn mức thấu chi không cần chứng từ chứng minh mục đích sử dụng vốn hay tài sản bảo đảm đi kèm",
+      "Nhận giữ hộ, bảo quản và quản lý tập trung các loại giấy tờ có giá trong kho két an toàn nhằm thu phí lưu ký định kỳ hằng năm",
+      "Mua đứt toàn bộ quyền sở hữu vĩnh viễn cổ phần phổ thông nhằm nắm quyền chi phối, biểu quyết tại doanh nghiệp phát hành chứng khoán"
     ],
     "answer": 0,
     "explanation": "Khoản 19 Điều 4 Luật Các TCTD định nghĩa Chiết khấu là việc mua có kỳ hạn hoặc mua có bảo lưu quyền truy đòi các công cụ chuyển nhượng, giấy tờ có giá khác của người thụ hưởng trước khi đến hạn thanh toán.",
@@ -1215,10 +1215,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong nghiệp vụ Bao thanh toán (Factoring), sự khác biệt cốt lõi giữa Bao thanh toán 'CÓ quyền truy đòi' và 'MIỄN truy đòi' là gì?",
     "options": [
-      "Có quyền truy đòi: nếu bên mua hàng không trả được nợ đến hạn, ngân hàng có quyền đòi lại tiền từ bên bán hàng; Miễn truy đòi: ngân hàng chịu rủi ro tín dụng thay bên bán",
-      "Miễn truy đòi có phí rẻ hơn và không cần hợp đồng mua bán",
-      "Có quyền truy đòi chỉ áp dụng cho cá nhân vay mua xe",
-      "Cả hai hình thức đều không liên quan đến khoản phải thu"
+      "Có quyền truy đòi: ngân hàng đòi lại tiền từ bên bán nếu bên mua không trả nợ đến hạn; Miễn truy đòi: ngân hàng gánh rủi ro tín dụng thay bên bán",
+      "Miễn truy đòi luôn có mức phí dịch vụ thấp hơn do ngân hàng không cần thẩm định hợp đồng mua bán hàng hóa hay uy tín tài chính của bên mua",
+      "Có quyền truy đòi chỉ áp dụng cho khoản vay tiêu dùng cá nhân mua tài sản trả góp, còn miễn truy đòi chỉ dành cho tổ chức tín dụng phát hành trái phiếu",
+      "Có quyền truy đòi đòi hỏi chuyển giao quyền sở hữu kho hàng hóa vật chất, còn miễn truy đòi chỉ áp dụng với các khoản gửi tiết kiệm không liên quan khoản phải thu"
     ],
     "answer": 0,
     "explanation": "Trong Bao thanh toán có truy đòi (Recourse), rủi ro người mua quỵt nợ vẫn quay về bên bán hàng; còn Miễn truy đòi (Non-recourse), đơn vị bao thanh toán gánh rủi ro mất khả năng thanh toán của người mua (nên phí cao hơn).",
@@ -1232,10 +1232,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Công nghệ xác thực Sinh trắc học (khuôn mặt đối chiếu CCCD gắn chip theo Quyết định 2345 của NHNN) trong Ngân hàng số nhằm mục tiêu trực tiếp nào?",
     "options": [
-      "Xác thực chính chủ giao dịch giá trị lớn (từ 10 triệu đồng/lần hoặc trên 20 triệu/ngày), ngăn chặn kẻ gian chiếm đoạt tài khoản và chuyển tiền trái phép",
-      "Tăng phí chuyển khoản liên ngân hàng",
-      "Thay thế hoàn toàn mã số thuế doanh nghiệp",
-      "Giảm tốc độ xử lý thanh toán"
+      "Xác thực chính chủ giao dịch giá trị lớn (từ 10 triệu đồng/lần hoặc trên 20 triệu/ngày), ngăn kẻ gian chiếm đoạt tài khoản chuyển tiền trái phép",
+      "Tăng mức thu phí chuyển khoản nhanh liên ngân hàng đối với mọi giao dịch trực tuyến nhằm bù đắp chi phí vận hành hạ tầng thanh toán bù trừ quốc gia",
+      "Thay thế hoàn toàn mã số thuế doanh nghiệp và hóa đơn điện tử khi các tổ chức kinh tế thực hiện nghĩa vụ kê khai, quyết toán ngân sách định kỳ",
+      "Kéo dài thời gian xử lý lệnh chuyển tiền trực tuyến tối thiểu 24 giờ để nhân viên giao dịch kiểm tra thủ công toàn bộ chứng từ giấy tại chi nhánh"
     ],
     "answer": 0,
     "explanation": "Sinh trắc học khuôn mặt kết hợp dữ liệu CCCD gắn chip giúp xác minh người giao dịch đúng là chủ tài khoản thực, chặn đứng các vụ lừa đảo chiếm quyền kiểm soát điện thoại/mã OTP.",
@@ -1250,9 +1250,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo Hiệp ước Basel II và Basel III, ba trụ cột (3 Pillars) quản trị an toàn ngân hàng bao gồm những nội dung nào?",
     "options": [
       "(1) Yêu cầu vốn tối thiểu (CAR); (2) Quy trình rà soát giám sát của cơ quan quản lý; (3) Kỷ luật thị trường (minh bạch thông tin)",
-      "(1) Tối đa hóa lợi nhuận; (2) Mở rộng chi nhánh; (3) Giảm lãi suất tiền gửi",
-      "(1) Phát hành tiền; (2) Thu thuế; (3) Kiểm soát tỷ giá",
-      "(1) Tiền mặt; (2) Vàng miếng; (3) Ngoại tệ"
+      "(1) Tối đa hóa biên lợi nhuận ròng (NIM); (2) Mở rộng mạng lưới chi nhánh vật lý; (3) Cắt giảm toàn bộ lãi suất tiền gửi có kỳ hạn",
+      "(1) Độc quyền phát hành tiền pháp định; (2) Tổ chức thu thuế thu nhập doanh nghiệp; (3) Ấn định tỷ giá cố định trên thị trường mở",
+      "(1) Duy trì dự trữ bắt buộc bằng vàng miếng; (2) Giới hạn tuyệt đối thanh toán không dùng tiền mặt; (3) Bảo lãnh nợ công chính phủ"
     ],
     "answer": 0,
     "explanation": "3 Trụ cột kinh điển của Basel II/III: Trụ cột 1 (Minimum Capital Requirements — CAR ≥ 8% tính cho rủi ro tín dụng, thị trường, hoạt động), Trụ cột 2 (Supervisory Review), Trụ cột 3 (Market Discipline).",
@@ -1267,9 +1267,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Công thức chuẩn tính Tỷ lệ An toàn Vốn tối thiểu (CAR — Capital Adequacy Ratio) theo Basel II và Thông tư 41/TT-NHNN là gì?",
     "options": [
       "CAR = (Vốn cấp 1 + Vốn cấp 2) / Tổng Tài sản Có đã điều chỉnh theo trọng số rủi ro (RWA)",
-      "CAR = Tổng Vốn chủ sở hữu / Tổng Tiền gửi khách hàng",
-      "CAR = Lợi nhuận sau thuế / Tổng Tài sản",
-      "CAR = Tổng Dự trữ bắt buộc / Tổng Dư nợ cho vay"
+      "CAR = Tổng Vốn chủ sở hữu kế toán / Tổng số dư Tiền gửi thanh toán và tiết kiệm khách hàng",
+      "CAR = Lợi nhuận sau thuế thu nhập doanh nghiệp / Tổng giá trị Tài sản bình quân trong kỳ",
+      "CAR = Tổng Dự trữ bắt buộc gửi tại NHTW / Tổng Dư nợ cho vay tín dụng chưa trích dự phòng"
     ],
     "answer": 0,
     "explanation": "CAR = Vốn tự có (Vốn cấp 1 + Vốn cấp 2) / Tổng Tài sản Có quy đổi rủi ro (RWA). Mức chuẩn tối thiểu theo Basel II và Thông tư 41/2016/TT-NHNN là ≥ 8%.",
@@ -1301,9 +1301,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Khi NHTM huy động chủ yếu bằng nguồn vốn ngắn hạn (3–6 tháng) nhưng lại cho vay chủ yếu các dự án dài hạn (5–10 năm) với lãi suất cố định, ngân hàng đối mặt trực tiếp với cặp rủi ro tài chính nào nặng nề nhất?",
     "options": [
       "Rủi ro thanh khoản (lệch pha kỳ hạn) và Rủi ro lãi suất (khi lãi suất huy động tăng vọt)",
-      "Chỉ gặp rủi ro tỷ giá hối đoái",
-      "Chỉ gặp rủi ro mô hình AI",
-      "Không gặp bất kỳ rủi ro nào vì lãi suất cho vay dài hạn luôn cao"
+      "Chỉ đối mặt với rủi ro tỷ giá hối đoái và rủi ro giá vàng biến động trên thị trường quốc tế",
+      "Chỉ phát sinh rủi ro mô hình trí tuệ nhân tạo và rủi ro gián đoạn đường truyền ngân hàng số",
+      "Không gặp rủi ro tài chính nào vì lãi suất cho vay dài hạn luôn cao hơn chi phí huy động vốn"
     ],
     "answer": 0,
     "explanation": "Lệch pha kỳ hạn 'huy động ngắn – cho vay dài' tạo ra cả Rủi ro thanh khoản (đáo hạn tiền gửi trước khi thu hồi nợ vay) lẫn Rủi ro lãi suất (chi phí huy động tăng theo thị trường trong khi lãi cho vay bị khóa cứng — như bài học ngân hàng SVB 2023!).",
@@ -1317,10 +1317,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Một NHTM có Vốn cấp 1 = 16.000 tỷ đồng, Vốn cấp 2 = 4.000 tỷ đồng, và Tổng Tài sản Có quy đổi theo rủi ro (RWA) = 200.000 tỷ đồng. Tính tỷ lệ an toàn vốn CAR và đánh giá theo chuẩn tối thiểu 8%.",
     "options": [
-      "CAR = 8,0% (vừa chạm ngưỡng)",
-      "CAR = 10,0% (đạt chuẩn an toàn ≥ 8%)",
-      "CAR = 12,5% (đạt chuẩn)",
-      "CAR = 6,5% (chưa đạt chuẩn)"
+      "CAR = 8,0% (chạm đúng ngưỡng tối thiểu 8%)",
+      "CAR = 10,0% (đạt chuẩn an toàn tối thiểu 8%)",
+      "CAR = 12,5% (vượt chuẩn an toàn tối thiểu 8%)",
+      "CAR = 6,5% (chưa đạt chuẩn an toàn tối thiểu 8%)"
     ],
     "answer": 1,
     "explanation": "Vốn tự có = 16.000 + 4.000 = 20.000 tỷ. CAR = 20.000 / 200.000 = 10,0% > 8% ➔ Đạt chuẩn an toàn vốn!",
@@ -1385,10 +1385,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo Luật Ngân hàng Nhà nước Việt Nam, vị trí pháp lý của Ngân hàng Nhà nước Việt Nam (NHNN) là gì?",
     "options": [
-      "Cơ quan độc lập tuyệt đối chỉ báo cáo Quốc hội",
-      "Cơ quan ngang bộ của Chính phủ, đồng thời là Ngân hàng Trung ương của nước CHXHCN Việt Nam",
-      "Tổng công ty nhà nước trực thuộc Bộ Tài chính",
-      "Tổ chức xã hội – nghề nghiệp của các ngân hàng thương mại"
+      "Cơ quan tài chính độc lập tuyệt đối với Chính phủ, chỉ chịu trách nhiệm báo cáo trực tiếp trước Quốc hội",
+      "Cơ quan ngang bộ của Chính phủ, đồng thời là Ngân hàng Trung ương của nước Cộng hòa XHCN Việt Nam",
+      "Tập đoàn tài chính – tổng công ty nhà nước kinh doanh tiền tệ trực thuộc sự quản lý của Bộ Tài chính",
+      "Tổ chức xã hội – nghề nghiệp tự quản đại diện cho quyền lợi chung của các ngân hàng thương mại cổ phần"
     ],
     "answer": 1,
     "explanation": "Điều 2 Luật NHNN 2010 quy định rõ: NHNN là cơ quan ngang bộ của Chính phủ (thuộc mô hình NHTW trực thuộc Chính phủ), thực hiện chức năng quản lý nhà nước về tiền tệ, hoạt động ngân hàng và ngoại hối.",
@@ -1403,9 +1403,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo Luật Ngân hàng Nhà nước Việt Nam, cơ quan nào có thẩm quyền QUYẾT ĐỊNH chỉ tiêu lạm phát hằng năm (mục tiêu chính sách tiền tệ quốc gia), còn cơ quan nào trực tiếp điều hành thực thi công cụ?",
     "options": [
       "Quốc hội quyết định chỉ tiêu lạm phát hằng năm; Chính phủ trình và Thống đốc NHNN trực tiếp tổ chức thực thi các công cụ CSTT",
-      "Các NHTM tự biểu quyết chỉ tiêu lạm phát",
-      "Bộ Công Thương quyết định lãi suất tái cấp vốn",
-      "Kho bạc Nhà nước quyết định tỷ lệ dự trữ bắt buộc"
+      "Hiệp hội các ngân hàng thương mại biểu quyết chỉ tiêu lạm phát hằng năm và từng ngân hàng tự ấn định tỷ lệ dự trữ bắt buộc",
+      "Bộ Công Thương quyết định chỉ tiêu lạm phát hằng năm; Bộ Tài chính trực tiếp ban hành lãi suất tái cấp vốn và điều hành OMO",
+      "Kho bạc Nhà nước quyết định chỉ tiêu lạm phát hằng năm; Cục Dự trữ Nhà nước trực tiếp điều hành tỷ lệ dự trữ bắt buộc"
     ],
     "answer": 0,
     "explanation": "Điều 3 Luật NHNN: Quốc hội quyết định chỉ tiêu lạm phát hằng năm thông qua quyết định chỉ số giá tiêu dùng (CPI); Thống đốc NHNN quyết định sử dụng các công cụ thực hiện CSTT quốc gia (tái cấp vốn, lãi suất, tỷ giá, dự trữ bắt buộc, OMO).",
@@ -1419,10 +1419,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Ba mô hình tổ chức cấu trúc Ngân hàng Trung ương phổ biến trên thế giới gồm những mô hình nào?",
     "options": [
-      "(1) NHTW độc lập với Chính phủ (Mỹ, Đức, Anh, Nhật); (2) NHTW trực thuộc Chính phủ (Việt Nam, Hàn Quốc, Indonesia); (3) NHTW trực thuộc Bộ Tài chính",
-      "(1) NHTM cổ phần; (2) Quỹ tín dụng; (3) Công ty bảo hiểm",
-      "(1) Thị trường sơ cấp; (2) Thị trường thứ cấp; (3) Thị trường OTC",
-      "(1) Chính sách tài khóa; (2) Chính sách thương mại; (3) Chính sách tỷ giá"
+      "(1) NHTW độc lập với Chính phủ (Mỹ, Đức, Anh, Nhật); (2) NHTW trực thuộc Chính phủ (Việt Nam, Hàn Quốc); (3) NHTW trực thuộc Bộ Tài chính",
+      "(1) Ngân hàng thương mại cổ phần tư nhân; (2) Hệ thống quỹ tín dụng nhân dân cơ sở; (3) Doanh nghiệp kinh doanh bảo hiểm nhân thọ và phi nhân thọ",
+      "(1) Thị trường tiền tệ liên ngân hàng sơ cấp; (2) Thị trường giao dịch chứng khoán thứ cấp tập trung; (3) Thị trường giao dịch phi tập trung OTC",
+      "(1) Chính sách tài khóa thu chi ngân sách; (2) Chính sách thương mại xuất nhập khẩu hàng hóa; (3) Chính sách kiểm soát tỷ giá hối đoái đa phương"
     ],
     "answer": 0,
     "explanation": "Ba mô hình cấu trúc kinh điển: Độc lập với Chính phủ (Fed, ECB, BoE, BoJ), Trực thuộc Chính phủ (NHNN VN, BoK, BI), và Trực thuộc Bộ Tài chính.",
@@ -1439,7 +1439,7 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
       "C tăng 15.000 tỷ, R giảm 15.000 tỷ ➔ MB KHÔNG ĐỔI",
       "C tăng 15.000 tỷ, R tăng 15.000 tỷ ➔ MB tăng 30.000 tỷ",
       "C giảm 15.000 tỷ, R giảm 15.000 tỷ ➔ MB giảm 30.000 tỷ",
-      "MB tăng đúng 15.000 tỷ"
+      "C tăng 15.000 tỷ, R giữ nguyên ➔ MB tăng đúng 15.000 tỷ"
     ],
     "answer": 0,
     "explanation": "Bẫy trắc nghiệm siêu kinh điển trong giáo trình Chương 4: Rút tiền mặt chỉ chuyển hóa từ Dự trữ R sang Tiền mặt lưu thông C trên bên Nợ của NHTW nên tổng MB = C + R hoàn toàn KHÔNG ĐỔI (dù số nhân tiền m1 bị giảm do tỷ lệ c tăng)!",
@@ -1453,10 +1453,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Hoạt động nào sau đây của Ngân hàng Trung ương trực tiếp làm TĂNG Cơ số tiền tệ (MB)?",
     "options": [
-      "Bán trái phiếu Chính phủ trên thị trường mở (OMO)",
-      "Mua ngoại tệ bổ sung dự trữ ngoại hối quốc gia (và không hút tiền về) hoặc mua giấy tờ có giá trên OMO",
-      "Tăng lãi suất tái chiết khấu",
-      "Các NHTM hoàn trả khoản vay tái cấp vốn cho NHTW"
+      "Bán trái phiếu Chính phủ hoặc tín phiếu NHTW trên thị trường mở (OMO) để hút thanh khoản từ các NHTM",
+      "Mua ngoại tệ bổ sung dự trữ ngoại hối quốc gia (không hút tiền về) hoặc mua giấy tờ có giá trên OMO",
+      "Tăng lãi suất tái chiết khấu và lãi suất tái cấp vốn nhằm hạn chế nhu cầu vay dự trữ của hệ thống NHTM",
+      "Thu hồi các khoản vay tái cấp vốn đến hạn khi các NHTM hoàn trả nợ gốc và lãi vay trở lại cho NHTW"
     ],
     "answer": 1,
     "explanation": "Khi NHTW MUA ngoại tệ hoặc MUA trái phiếu (OMO), NHTW bơm nội tệ ra thị trường làm tăng dự trữ R ➔ MB = C + R TĂNG. Ngược lại, bán trái phiếu hoặc thu hồi nợ vay tái cấp vốn làm MB giảm.",
@@ -1471,9 +1471,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo Luật NHNN Việt Nam, nghiệp vụ 'Tái cấp vốn' là hình thức cấp tín dụng của NHNN nhằm cung ứng vốn ngắn hạn và phương tiện thanh toán cho TCTD thông qua hình thức chủ yếu nào?",
     "options": [
       "Cho vay có bảo đảm bằng cầm cố giấy tờ có giá, chiết khấu giấy tờ có giá và các hình thức tái cấp vốn khác",
-      "Cấp vốn ngân sách không hoàn lại vĩnh viễn",
-      "Mua cổ phần phổ thông dài hạn của doanh nghiệp bất động sản",
-      "Cho vay tiêu dùng cá nhân qua app điện thoại"
+      "Cấp phát trực tiếp nguồn vốn ngân sách nhà nước không hoàn lại vĩnh viễn để bù lỗ hoạt động cho NHTM",
+      "Mua cổ phần phổ thông dài hạn và tham gia quản trị trực tiếp tại các doanh nghiệp kinh doanh bất động sản",
+      "Cho vay tiêu dùng tín chấp cá nhân trực tiếp qua ứng dụng điện thoại mà không qua hệ thống ngân hàng"
     ],
     "answer": 0,
     "explanation": "Điều 11 Luật NHNN quy định Tái cấp vốn được thực hiện qua: cho vay có bảo đảm bằng cầm cố giấy tờ có giá, chiết khấu giấy tờ có giá, và các hình thức tái cấp vốn khác do NHNN quy định.",
@@ -1488,9 +1488,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Khi NHTW bán ra 500 tỷ đồng Tín phiếu Kho bạc trên thị trường mở cho các NHTM, Bảng cân đối kế toán của NHTW biến động ngay lập tức như thế nào?",
     "options": [
       "Tài sản (Chứng khoán) giảm 500 tỷ; Nợ phải trả (Dự trữ R của NHTM) giảm 500 tỷ ➔ MB giảm 500 tỷ",
-      "Tài sản tăng 500 tỷ; Nợ phải trả tăng 500 tỷ ➔ MB tăng 500 tỷ",
-      "Tài sản giảm 500 tỷ; Nợ phải trả không đổi",
-      "Chỉ ảnh hưởng đến ngân sách Bộ Tài chính, MB không đổi"
+      "Tài sản (Chứng khoán) tăng 500 tỷ; Nợ phải trả (Dự trữ R của NHTM) tăng 500 tỷ ➔ MB tăng 500 tỷ",
+      "Tài sản (Chứng khoán) giảm 500 tỷ; Nợ phải trả giữ nguyên không đổi ➔ MB không hề biến động",
+      "Chỉ ghi giảm tài khoản tiền gửi của Bộ Tài chính tại Kho bạc Nhà nước, nên cơ số tiền tệ MB giữ nguyên"
     ],
     "answer": 0,
     "explanation": "Bán chứng khoán trên OMO làm khoản mục Chứng khoán bên Tài sản giảm 500 tỷ, đồng thời NHTM trả tiền từ tài khoản tại NHTW nên Dự trữ R bên Nợ giảm 500 tỷ ➔ MB giảm đúng 500 tỷ (tỷ lệ 1:1).",
@@ -1504,10 +1504,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo mô hình tạo tiền mở rộng m1 = (1 + c) / (rr + e + c), khi công chúng đột ngột thích giữ nhiều TIỀN MẶT hơn (tỷ lệ c = C/D tăng, các yếu tố khác không đổi), số nhân tiền m1 và cung tiền M1 biến động ra sao?",
     "options": [
-      "Số nhân tiền m1 GIẢM và cung tiền M1 GIẢM (vì tiền mặt rò rỉ khỏi hệ thống NHTM nên không được quay vòng tạo tiền gửi)",
-      "Số nhân tiền m1 TĂNG vì c xuất hiện ở cả tử số",
-      "Số nhân tiền m1 không đổi vì c triệt tiêu ở tử và mẫu",
-      "Cung tiền M1 tăng gấp đôi"
+      "Số nhân tiền m1 GIẢM và cung tiền M1 GIẢM vì tiền mặt rò rỉ khỏi hệ thống NHTM nên không quay vòng tạo tiền gửi",
+      "Số nhân tiền m1 TĂNG và cung tiền M1 TĂNG vì biến số c xuất hiện ở tử số làm giá trị phân số khuếch đại lên",
+      "Số nhân tiền m1 KHÔNG ĐỔI và cung tiền M1 giữ nguyên vì biến số c xuất hiện đồng thời ở cả tử số và mẫu số nên tự triệt tiêu",
+      "Số nhân tiền m1 giảm nhẹ nhưng cung tiền M1 vẫn tăng gấp đôi nhờ lượng tiền mặt lưu thông ngoài ngân hàng tăng mạnh"
     ],
     "answer": 0,
     "explanation": "Vì rr + e < 1 nên khi tăng cùng một lượng c ở cả tử và mẫu của phân số > 1, giá trị m1 chắc chắn GIẢM! Hiểu bản chất: tiền mặt nằm trong túi dân không qua NHTM nên không tạo ra vòng nhân tín dụng.",
@@ -1522,9 +1522,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong giai đoạn bất ổn kinh tế, các NHTM trở nên thận trọng và tăng mạnh tỷ lệ dự trữ vượt mức (e = ER/D tăng). Giả sử MB không đổi, số nhân tiền m1 và tổng cung tiền M1 sẽ thay đổi như thế nào?",
     "options": [
       "Số nhân tiền m1 giảm mạnh và cung tiền M1 giảm (thu hẹp tín dụng)",
-      "Số nhân tiền m1 tăng và cung tiền M1 tăng",
-      "Không ảnh hưởng đến M1",
-      "Tỷ lệ dự trữ bắt buộc tự động giảm về 0"
+      "Số nhân tiền m1 tăng mạnh và cung tiền M1 tăng nhanh (mở rộng tín dụng)",
+      "Số nhân tiền m1 không đổi nên tổng cung tiền M1 hầu như giữ nguyên",
+      "Tỷ lệ dự trữ bắt buộc rr tự động giảm về 0 nên M1 tăng trở lại"
     ],
     "answer": 0,
     "explanation": "e nằm ở mẫu số của m1 = (1 + c)/(rr + e + c). Khi NHTM ôm nhiều dự trữ dư thừa thay vì cho vay (e ↑), số nhân tiền m1 giảm mạnh ➔ M1 sụt giảm (bài học cuộc Đại Khủng hoảng 1929–1933!).",
@@ -1572,10 +1572,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Hiện tượng 'Bẫy thanh khoản' (Liquidity Trap) trong lý thuyết ưa thích thanh khoản của John Maynard Keynes xảy ra khi nào và dẫn tới hệ quả gì cho Chính sách Tiền tệ?",
     "options": [
-      "Khi lãi suất giảm xuống cực thấp (gần 0%), công chúng kỳ vọng lãi suất sẽ tăng lại (giá trái phiếu giảm) nên sẵn sàng ôm toàn bộ tiền mặt mới bơm thêm ➔ Chính sách tiền tệ truyền thống gần như MẤT TÁC DỤNG kích cầu",
-      "Khi lãi suất tăng lên 30% khiến dân đổ xô gửi tiết kiệm",
-      "Khi NHTW bán hết toàn bộ trái phiếu Chính phủ",
-      "Khi lạm phát vượt quá 100%/năm"
+      "Khi lãi suất xuống sát 0%, công chúng kỳ vọng lãi suất tăng lại (giá trái phiếu giảm) nên giữ toàn bộ tiền bơm thêm ➔ CSTT truyền thống gần như mất tác dụng",
+      "Khi lãi suất thị trường vọt lên trên 30%/năm, người dân đổ xô gửi tiết kiệm có kỳ hạn khiến các NHTM thừa dự trữ ➔ CSTT thắt chặt hoàn toàn mất hiệu lực",
+      "Khi NHTW bán hết toàn bộ trái phiếu Chính phủ trên thị trường mở làm cạn kiệt nguồn cung trái phiếu dài hạn ➔ NHTW buộc phải hạ tỷ lệ dự trữ bắt buộc xuống mức 0%",
+      "Khi siêu lạm phát vượt quá 100%/năm khiến người dân mất niềm tin và từ bỏ nội tệ sang tích trữ vàng, ngoại tệ ➔ CSTT mở rộng kích thích đầu tư mạnh mẽ hơn"
     ],
     "answer": 0,
     "explanation": "Trong bẫy thanh khoản, đường cầu tiền nằm ngang; dù NHTW bơm thêm cung tiền, lãi suất không thể giảm sâu hơn để kích thích đầu tư, buộc Chính phủ phải kết hợp Chính sách Tài khóa.",
@@ -1589,10 +1589,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Điểm khác biệt quan trọng giữa hàm cầu tiền của Milton Friedman và John Maynard Keynes là gì?",
     "options": [
-      "Friedman dùng Thu nhập thường xuyên (Yp), so sánh tiền với 3 tài sản thay thế (trái phiếu, cổ phiếu, hàng hóa) và cho rằng cầu tiền ÍT nhạy cảm với lãi suất; Keynes nhấn mạnh cầu tiền đầu cơ RẤT nhạy cảm với lãi suất và vòng quay V biến động",
-      "Keynes cho rằng lãi suất không hề ảnh hưởng đến cầu tiền",
-      "Friedman chỉ xét động cơ đầu cơ trái phiếu",
-      "Cả hai đều khẳng định vòng quay tiền V là hằng số tuyệt đối trong mọi thời kỳ"
+      "Friedman dùng thu nhập thường xuyên (Yp), so sánh tiền với 3 tài sản thay thế và coi cầu tiền ít nhạy lãi suất; Keynes nhấn mạnh cầu đầu cơ rất nhạy lãi suất, V biến động",
+      "Keynes khẳng định lãi suất hoàn toàn không tác động đến cầu tiền giao dịch hay đầu cơ, trong khi Friedman cho rằng cầu tiền phụ thuộc duy nhất vào lãi suất trái phiếu ngắn hạn",
+      "Friedman chỉ xét duy nhất động cơ đầu cơ trái phiếu chính phủ và bỏ qua yếu tố lạm phát kỳ vọng, còn Keynes coi tiền là tài sản sinh lời cao nhất so với cổ phiếu và hàng hóa",
+      "Cả Friedman và Keynes đều đồng thuận rằng vòng quay tiền tệ V là hằng số cố định tuyệt đối trong mọi chu kỳ kinh tế, tương tự giả định cổ điển của Irving Fisher"
     ],
     "answer": 0,
     "explanation": "Bảng so sánh cực hay ra thi: Fisher (V cố định, không có lãi suất) · Keynes (3 động cơ, cầu tiền rất nhạy lãi suất, V biến động) · Friedman (thu nhập thường xuyên Yp, 3 tài sản thay thế, cầu tiền ít nhạy lãi suất, V ổn định dễ dự báo).",
@@ -1624,9 +1624,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Lạm phát do CẦU KÉO (Demand-Pull Inflation) xảy ra do nguyên nhân cốt lõi nào và thường đi kèm với biến động sản lượng ra sao trong ngắn hạn?",
     "options": [
       "Tổng cầu (AD = C + I + G + NX) tăng mạnh vượt năng lực sản xuất của nền kinh tế; trong ngắn hạn thường đi kèm sản lượng tăng và thất nghiệp giảm",
-      "Giá xăng dầu và nguyên liệu đầu vào tăng vọt làm tổng cung giảm",
-      "Sản lượng giảm sâu và thất nghiệp tăng cao ngay lập tức",
-      "NHTW thắt chặt mạnh cung tiền"
+      "Giá xăng dầu, điện năng và nguyên liệu đầu vào tăng vọt đẩy tổng cung ngắn hạn dịch trái; trong ngắn hạn đi kèm sản lượng giảm và thất nghiệp tăng",
+      "Năng suất lao động xã hội đột ngột sụt giảm kéo dài do gián đoạn chuỗi cung ứng toàn cầu; trong ngắn hạn làm sản lượng giảm sâu ngay lập tức",
+      "Ngân hàng Trung ương thực hiện chính sách tiền tệ thắt chặt mạnh và cắt giảm cung tiền; trong ngắn hạn làm cả mức giá lẫn sản lượng cùng giảm"
     ],
     "answer": 0,
     "explanation": "Cầu kéo = đường AD dịch sang phải ('quá nhiều tiền đuổi theo quá ít hàng hóa') ➔ mức giá P tăng đi kèm sản lượng Y tăng tạm thời và thất nghiệp giảm.",
@@ -1640,10 +1640,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Hiện tượng 'Lạm phát đình đốn' (Stagflation — vừa lạm phát cao vừa suy thoái kinh tế và thất nghiệp tăng) là hệ quả điển hình của loại lạm phát nào?",
     "options": [
-      "Lạm phát do cầu kéo",
+      "Lạm phát do cầu kéo (Demand-Pull Inflation — tổng cầu tăng mạnh đẩy đường AD dịch phải)",
       "Lạm phát do chi phí đẩy (Cost-Push Inflation — cú sốc cung bất lợi đẩy đường AS dịch trái)",
-      "Giảm phát do công nghệ AI phát triển",
-      "Thặng dư cán cân thương mại kéo dài"
+      "Giảm phát do tiến bộ công nghệ AI và tự động hóa làm năng suất tăng đẩy đường AS dịch phải",
+      "Lạm phát kỳ vọng thấp kéo theo thặng dư cán cân thương mại duy trì liên tục qua nhiều năm"
     ],
     "answer": 1,
     "explanation": "Khi cú sốc cung bất lợi xảy ra (giá dầu, nguyên vật liệu, tiền lương vượt năng suất tăng vọt), đường tổng cung AS dịch sang trái ➔ giá cả P tăng mạnh trong khi sản lượng Y sụt giảm và thất nghiệp tăng (Stagflation)!",
@@ -1657,10 +1657,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Đường cong Phillips trong NGẮN HẠN và trong DÀI HẠN thể hiện mối quan hệ giữa lạm phát và thất nghiệp như thế nào?",
     "options": [
-      "Ngắn hạn: đánh đổi ngược chiều (lạm phát tăng ⇔ thất nghiệp giảm); Dài hạn: đường thẳng đứng tại tỷ lệ thất nghiệp tự nhiên (không còn sự đánh đổi)",
-      "Cả ngắn hạn và dài hạn đều đánh đổi ngược chiều vĩnh viễn",
-      "Ngắn hạn: thẳng đứng; Dài hạn: dốc xuống",
-      "Cả ngắn hạn và dài hạn đều là đường nằm ngang"
+      "Ngắn hạn: đánh đổi ngược chiều (lạm phát tăng ⇔ thất nghiệp giảm); Dài hạn: đường thẳng đứng tại tỷ lệ thất nghiệp tự nhiên (không còn đánh đổi)",
+      "Cả ngắn hạn và dài hạn đều thể hiện mối quan hệ đánh đổi ngược chiều bền vững, cho phép NHTW giảm thất nghiệp vĩnh viễn bằng cách chấp nhận lạm phát",
+      "Ngắn hạn: đường thẳng đứng tại tỷ lệ thất nghiệp tự nhiên do giá cả điều chỉnh tức thì; Dài hạn: đường dốc xuống phản ánh sự đánh đổi ổn định",
+      "Cả ngắn hạn và dài hạn đều là đường nằm ngang song song trục hoành, thể hiện mức lạm phát cố định bất kể tỷ lệ thất nghiệp biến động mạnh hay yếu"
     ],
     "answer": 0,
     "explanation": "Trong ngắn hạn có sự đánh đổi giữa lạm phát và thất nghiệp; nhưng trong dài hạn khi kỳ vọng lạm phát điều chỉnh đầy đủ, tỷ lệ thất nghiệp quay về mức tự nhiên (NAIRU) nên đường Phillips dài hạn thẳng đứng.",
@@ -1675,9 +1675,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Khi nền kinh tế đang tăng trưởng quá nóng và lạm phát tăng cao, NHTW thực hiện Chính sách Tiền tệ THẮT CHẶT bằng tổ hợp công cụ chuẩn nào?",
     "options": [
       "Bán giấy tờ có giá trên OMO, TĂNG tỷ lệ dự trữ bắt buộc và TĂNG lãi suất tái chiết khấu / điều hành",
-      "Mua giấy tờ có giá trên OMO, giảm tỷ lệ dự trữ bắt buộc và giảm lãi suất điều hành",
-      "In thêm tiền mặt tài trợ thâm hụt ngân sách",
-      "Mua mạnh ngoại tệ và hạ lãi suất cho vay về 0%"
+      "Mua giấy tờ có giá trên OMO, GIẢM tỷ lệ dự trữ bắt buộc và GIẢM lãi suất tái chiết khấu / điều hành",
+      "Phát hành bổ sung tiền mặt trực tiếp để tài trợ thâm hụt ngân sách nhà nước và nới rộng hạn mức tín dụng",
+      "Mua mạnh ngoại tệ dự trữ không trung hòa và ấn định trần lãi suất cho vay thương mại giảm sát mức 0%"
     ],
     "answer": 0,
     "explanation": "CSTT thắt chặt nhằm hút tiền về, giảm cung tiền MS và tăng lãi suất thị trường ➔ Bán OMO + Tăng rr + Tăng lãi suất tái cấp vốn/tái chiết khấu.",
@@ -1691,10 +1691,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong các công cụ điều hành chính sách tiền tệ sau đây, công cụ nào thuộc nhóm công cụ TRỰC TIẾP (can thiệp hành chính) thay vì công cụ GIÁN TIẾP (theo cơ chế thị trường)?",
     "options": [
-      "Nghiệp vụ thị trường mở (OMO)",
-      "Lãi suất tái chiết khấu / tái cấp vốn",
-      "Hạn mức tín dụng (room tăng trưởng tín dụng) và Ấn định trần lãi suất huy động/cho vay",
-      "Tỷ lệ dự trữ bắt buộc"
+      "Nghiệp vụ thị trường mở (OMO) thông qua mua bán tín phiếu và trái phiếu Chính phủ",
+      "Điều chỉnh lãi suất tái chiết khấu và lãi suất tái cấp vốn cho các tổ chức tín dụng",
+      "Hạn mức tín dụng (room tăng trưởng tín dụng) và ấn định trần lãi suất huy động/cho vay",
+      "Điều chỉnh tỷ lệ dự trữ bắt buộc đối với tiền gửi nội tệ và ngoại tệ tại các NHTM"
     ],
     "answer": 2,
     "explanation": "Ba công cụ GIÁN TIẾP kinh điển: OMO, Dự trữ bắt buộc, Tái cấp vốn/Tái chiết khấu. Công cụ TRỰC TIẾP (hành chính): Hạn mức tín dụng (credit ceiling), Ấn định khung/trần lãi suất trực tiếp.",
@@ -1709,9 +1709,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Tại sao Nghiệp vụ Thị trường mở (OMO) được xem là công cụ linh hoạt và được các NHTW hiện đại sử dụng thường xuyên nhất hằng ngày?",
     "options": [
       "NHTW hoàn toàn chủ động quyết định khối lượng (dù rất nhỏ hay rất lớn), tác động nhanh, chính xác và có thể đảo ngược dễ dàng nếu lỡ tay",
-      "Vì OMO không cần có thị trường trái phiếu Chính phủ",
-      "Vì OMO ép buộc các NHTM phải tăng vốn điều lệ ngay trong ngày",
-      "Vì OMO trực tiếp thu thuế thu nhập doanh nghiệp"
+      "Vì OMO không cần đến sự tồn tại của thị trường trái phiếu Chính phủ và có thể triển khai trực tiếp ở các nền kinh tế chưa có thị trường tài chính",
+      "Vì OMO cho phép NHTW ép buộc từng NHTM tăng ngay vốn điều lệ trong ngày và trực tiếp thay đổi tỷ lệ sở hữu cổ đông của ngân hàng thương mại",
+      "Vì OMO tác động trực tiếp vào khâu thu thuế thu nhập doanh nghiệp và chi đầu tư công, thay thế hoàn toàn chức năng của chính sách tài khóa"
     ],
     "answer": 0,
     "explanation": "4 ưu điểm vượt trội của OMO so với thay đổi tỷ lệ dự trữ bắt buộc (quá mạnh, gây sốc thanh khoản): Chủ động — Linh hoạt khối lượng — Nhanh chóng — Dễ đảo ngược.",
@@ -1726,9 +1726,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo kênh truyền dẫn TỶ GIÁ HỐI ĐOÁI trong nền kinh tế mở, khi NHTW thực hiện Chính sách Tiền tệ MỞ RỘNG (cung tiền tăng, lãi suất nội tệ giảm), chuỗi tác động tiếp theo diễn ra như thế nào?",
     "options": [
       "Dòng vốn dịch chuyển ra ngoài ➔ Nội tệ giảm giá ➔ Hàng xuất khẩu trở nên rẻ hơn ➔ Xuất khẩu ròng (NX) tăng ➔ Tổng sản lượng (GDP) tăng",
-      "Nội tệ tăng giá mạnh ➔ Xuất khẩu giảm ➔ GDP giảm",
-      "Lãi suất thực tăng vọt ➔ Đầu tư giảm",
-      "Tỷ giá cố định hoàn toàn không thay đổi"
+      "Dòng vốn ngoại ồ ạt chảy vào trong nước ➔ Nội tệ tăng giá mạnh ➔ Hàng xuất khẩu đắt hơn ➔ Xuất khẩu ròng (NX) giảm ➔ Tổng sản lượng giảm",
+      "Lãi suất thực nội tệ tăng vọt trên thị trường liên ngân hàng ➔ Đầu tư tư nhân giảm mạnh ➔ Nhập khẩu tăng ➔ Cán cân thương mại thâm hụt sâu",
+      "Tỷ giá hối đoái được cố định tuyệt đối theo sức mua ngang giá ➔ Giá hàng xuất nhập khẩu giữ nguyên ➔ Xuất khẩu ròng (NX) hoàn toàn không đổi"
     ],
     "answer": 0,
     "explanation": "CSTT mở rộng ➔ i_nội ↓ ➔ tài sản nội tệ kém hấp dẫn hơn ➔ Nội tệ giảm giá (E ↑) ➔ Hàng trong nước rẻ hơn đối với người nước ngoài ➔ Xuất khẩu ròng NX ↑ ➔ Tổng cầu & GDP ↑!",
@@ -1742,10 +1742,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong cơ chế truyền dẫn qua GIÁ TÀI SẢN, chỉ số q của Tobin (Tobin's q) giải thích chính sách tiền tệ mở rộng kích thích đầu tư bằng cách nào?",
     "options": [
-      "Lãi suất giảm làm giá cổ phiếu tăng ➔ Giá thị trường doanh nghiệp tăng so với chi phí thay thế vốn (Tobin's q tăng > 1) ➔ Doanh nghiệp phát hành cổ phiếu dễ dàng hơn để mở rộng đầu tư nhà máy, thiết bị",
-      "Giá cổ phiếu giảm làm người dân bán hết tài sản",
-      "Tobin's q đo lường tỷ lệ dự trữ bắt buộc tại NHTW",
-      "Chính phủ trực tiếp mua cổ phiếu doanh nghiệp phá sản"
+      "Lãi suất giảm làm giá cổ phiếu tăng ➔ Giá thị trường doanh nghiệp tăng so với chi phí thay thế vốn (q > 1) ➔ Doanh nghiệp dễ phát hành cổ phiếu mở rộng đầu tư",
+      "Lãi suất giảm khiến giá cổ phiếu lao dốc mạnh ➔ Giá trị vốn hóa doanh nghiệp giảm sâu dưới chi phí thay thế vốn (q < 1) ➔ Nhà đầu tư bán tháo toàn bộ tài sản",
+      "Chỉ số Tobin's q đo lường tỷ lệ dự trữ bắt buộc bằng tiền mặt tại NHTW ➔ Khi q giảm dưới 1, ngân hàng buộc phải cắt giảm hạn mức tín dụng đầu tư dài hạn",
+      "Lãi suất tăng khiến Chính phủ trực tiếp mua cổ phiếu doanh nghiệp phá sản ➔ Chỉ số Tobin's q cố định bằng 0 ➔ Nhu cầu đầu tư tài sản cố định tăng vọt"
     ],
     "answer": 0,
     "explanation": "Tobin's q = Giá trị thị trường của doanh nghiệp / Chi phí thay thế vốn vật chất. CSTT mở rộng ➔ cổ phiếu tăng giá ➔ q ↑ ➔ doanh nghiệp huy động vốn rẻ hơn so với giá mua máy móc mới ➔ Đầu tư I ↑ ➔ GDP ↑!",
@@ -1776,10 +1776,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Làn sóng khởi nghiệp Fintech toàn cầu (Fintech 3.0) bùng nổ mạnh mẽ nhất ngay sau cột mốc lịch sử nào?",
     "options": [
-      "Khủng hoảng tài chính toàn cầu năm 2008 (làm suy giảm niềm tin vào ngân hàng truyền thống, đồng thời smartphone & Internet phổ cập)",
-      "Chiến tranh thế giới thứ nhất năm 1914",
-      "Sự ra đời của thẻ ATM đầu tiên năm 1967",
-      "Hệ thống Bretton Woods năm 1944"
+      "Khủng hoảng tài chính toàn cầu năm 2008 làm suy giảm niềm tin vào ngân hàng truyền thống, đồng thời smartphone và Internet phổ cập",
+      "Chiến tranh thế giới thứ nhất năm 1914 khiến hệ thống bản vị vàng quốc tế sụp đổ và các ngân hàng châu Âu chuyển sang dùng điện báo",
+      "Sự ra đời của máy rút tiền tự động ATM đầu tiên năm 1967 và mạng lưới thanh toán liên ngân hàng SWIFT đánh dấu kỷ nguyên số hóa đầu tiên",
+      "Hội nghị thiết lập hệ thống tiền tệ quốc tế Bretton Woods năm 1944 nhằm neo tỷ giá các đồng tiền lớn vào đồng đô la Mỹ và bản vị vàng"
     ],
     "answer": 0,
     "explanation": "Sau khủng hoảng tài chính 2008, lòng tin vào ngân hàng truyền thống sụt giảm kết hợp với sự phổ biến của smartphone/3G-4G đã kích hoạt làn sóng Fintech 3.0 bùng nổ toàn cầu.",
@@ -1794,9 +1794,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Theo định nghĩa của Ngân hàng Thanh toán Quốc tế — BIS (2018), mục tiêu cốt lõi của việc vận dụng công nghệ trong Fintech là gì?",
     "options": [
       "Cải thiện hiệu quả hoạt động, giảm chi phí và tạo ra trải nghiệm tốt hơn cho người dùng tài chính",
-      "Thay thế hoàn toàn đồng tiền pháp định của mọi quốc gia",
-      "Xóa bỏ mọi quy định giám sát của Ngân hàng Trung ương",
-      "Chỉ phục vụ độc quyền cho các tập đoàn đa quốc gia"
+      "Thay thế hoàn toàn vai trò của đồng tiền pháp định và xóa bỏ độc quyền phát hành tiền của mọi quốc gia",
+      "Loại bỏ toàn bộ các quy định giám sát an toàn vốn, thanh khoản và quản trị rủi ro của Ngân hàng Trung ương",
+      "Chỉ thiết kế giải pháp thanh toán khép kín phục vụ độc quyền cho các tập đoàn tài chính đa quốc gia lớn"
     ],
     "answer": 0,
     "explanation": "BIS (2018) nhấn mạnh 3 đích đến của Fintech: Cải thiện hiệu quả hoạt động — Giảm chi phí — Nâng cao trải nghiệm người dùng.",
@@ -1810,10 +1810,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Theo Nghị định 94/2025/NĐ-CP về Cơ chế thử nghiệm có kiểm soát (Regulatory Sandbox) trong lĩnh vực ngân hàng tại Việt Nam, thời gian thử nghiệm tối đa cho một giải pháp Fintech được cấp phép là bao nhiêu?",
     "options": [
-      "Tối đa 6 tháng và không được gia hạn",
-      "Tối đa 2 năm (tùy từng giải pháp cụ thể, có thể xem xét gia hạn) trong phạm vi không gian/đối tượng được kiểm soát",
-      "Vĩnh viễn không cần đánh giá lại",
-      "Tối đa 10 năm trên toàn cầu"
+      "Tối đa 6 tháng tính từ ngày cấp Giấy chứng nhận tham gia thử nghiệm và không được phép xem xét gia hạn thêm",
+      "Tối đa 2 năm (tùy giải pháp cụ thể, có thể xem xét gia hạn) trong phạm vi không gian và đối tượng được kiểm soát",
+      "Không giới hạn thời hạn thử nghiệm (thử nghiệm vĩnh viễn) và không cần báo cáo đánh giá rủi ro định kỳ về NHNN",
+      "Tối đa 10 năm áp dụng đại trà trên phạm vi toàn cầu không giới hạn số lượng khách hàng hay hạn mức giao dịch"
     ],
     "answer": 1,
     "explanation": "Nghị định 94/2025/NĐ-CP thiết lập Cơ chế thử nghiệm có kiểm soát (Sandbox) với 3 giải pháp trọng tâm (Chấm điểm tín dụng, Chia sẻ dữ liệu qua Open API, và Cho vay ngang hàng P2P Lending), thời hạn thử nghiệm tối đa 2 năm để kiểm soát rủi ro trước khi luật hóa rộng rãi.",
@@ -1828,9 +1828,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Nghị định 94/2025/NĐ-CP của Chính phủ Việt Nam quy định Cơ chế thử nghiệm có kiểm soát (Sandbox) tập trung vào nhóm giải pháp Fintech nào?",
     "options": [
       "Chấm điểm tín dụng (Credit Scoring), Chia sẻ dữ liệu qua giao diện lập trình ứng dụng mở (Open API) và Cho vay ngang hàng (P2P Lending)",
-      "Khai thác tiền mã hóa Bitcoin và phát hành cổ phiếu không cần cấp phép",
-      "Kinh doanh bất động sản online và sàn cá cược",
-      "Độc quyền phát hành tiền giấy thay Ngân hàng Nhà nước"
+      "Khai thác tiền mã hóa Bitcoin, giao dịch đòn bẩy tài sản số phái sinh và phát hành cổ phiếu ra công chúng không cần giấy phép của cơ quan quản lý",
+      "Môi giới mua bán bất động sản trực tuyến, tổ chức sàn cá cược thể thao điện tử và huy động vốn ủy thác đầu tư tiền ảo ngoài hệ thống ngân hàng",
+      "Độc quyền in ấn phát hành tiền giấy pháp định, điều hành tỷ giá trung tâm hằng ngày và trực tiếp quản lý quỹ dự trữ ngoại hối thay Ngân hàng Nhà nước"
     ],
     "answer": 0,
     "explanation": "3 giải pháp Fintech trọng tâm được đưa vào Sandbox ngân hàng theo Nghị định 94/2025/NĐ-CP là: Chấm điểm tín dụng, Open API, và P2P Lending.",
@@ -1844,10 +1844,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Điểm khác biệt bản chất nhất giữa Công ty Cho vay ngang hàng (P2P Lending) hợp pháp và Ngân hàng Thương mại là gì?",
     "options": [
-      "Công ty P2P Lending chỉ là nền tảng công nghệ kết nối trực tiếp bên cho vay với bên đi vay (không nhận tiền gửi công chúng, không tự cho vay từ bảng cân đối và KHÔNG tạo tiền)",
-      "Công ty P2P Lending có quyền nhận tiền gửi tiết kiệm có bảo hiểm tiền gửi",
-      "Công ty P2P Lending là một bộ phận của Ngân hàng Trung ương",
-      "Ngân hàng Thương mại không được phép cho vay qua ứng dụng di động"
+      "Công ty P2P Lending chỉ là nền tảng kết nối trực tiếp bên cho vay với bên đi vay, không nhận tiền gửi công chúng, không tự cho vay và không tạo tiền",
+      "Công ty P2P Lending được phép nhận tiền gửi tiết kiệm không kỳ hạn có bảo hiểm tiền gửi, đồng thời trực tiếp tham gia thị trường mở với NHTW",
+      "Công ty P2P Lending là đơn vị trực thuộc Ngân hàng Trung ương thực hiện chức năng cấp tín dụng tái cấp vốn và cứu trợ thanh khoản cho các NHTM",
+      "Ngân hàng Thương mại chỉ được giải ngân trực tiếp bằng tiền mặt tại quầy và bị cấm triển khai cho vay trực tuyến thông qua ứng dụng di động"
     ],
     "answer": 0,
     "explanation": "Theo Khoản 3 Điều 3 NĐ 94/2025/NĐ-CP, P2P Lending là giải pháp CNTT kết nối thông tin và hỗ trợ giao kết hợp đồng trên nền tảng số giữa người vay và người cho vay — khác hoàn toàn chức năng trung gian nhận tiền gửi và tạo tiền của NHTM.",
@@ -1861,10 +1861,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Trong nhóm mô hình Fintech về Tài chính cá nhân (Personal Finance / WealthTech), công cụ 'Robo-advisor' thực hiện chức năng gì?",
     "options": [
-      "Sử dụng thuật toán và trí tuệ nhân tạo (AI) để tự động tư vấn đầu tư, phân bổ và tái cân bằng danh mục tài sản theo khẩu vị rủi ro của khách hàng với chi phí thấp",
-      "In tiền mặt tự động tại quầy ngân hàng",
-      "Trực tiếp kiểm toán báo cáo thuế cho Chính phủ",
-      "Thay thế hoàn toàn vai trò của Sở Giao dịch Chứng khoán"
+      "Dùng thuật toán và trí tuệ nhân tạo (AI) tự động tư vấn đầu tư, phân bổ và tái cân bằng danh mục tài sản theo khẩu vị rủi ro với chi phí thấp",
+      "Tự động kiểm đếm, phân loại và in ấn bổ sung tiền mặt pháp định ngay tại quầy giao dịch nhằm thay thế hoàn toàn máy ATM và kho quỹ trung tâm",
+      "Trực tiếp thanh tra, kiểm toán báo cáo quyết toán thuế thu nhập và ấn định nghĩa vụ nộp ngân sách nhà nước thay cho cơ quan thuế các cấp",
+      "Thay thế hoàn toàn chức năng niêm yết, khớp lệnh tập trung và giám sát công bố thông tin doanh nghiệp của Sở Giao dịch Chứng khoán quốc gia"
     ],
     "answer": 0,
     "explanation": "Robo-advisor tự động hóa tư vấn quản lý tài sản dựa trên dữ liệu lớn và thuật toán AI, giúp nhà đầu tư cá nhân nhỏ lẻ tiếp cận dịch vụ quản lý danh mục chi phí thấp.",
@@ -1878,10 +1878,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "So với bảo hiểm truyền thống, điểm đột phá cốt lõi của mô hình InsurTech (Bảo hiểm số) là gì?",
     "options": [
-      "Số hóa toàn trình từ mua hợp đồng đến giải quyết bồi thường trực tuyến, ứng dụng AI định giá rủi ro theo hành vi thực tế và Blockchain tăng minh bạch, mở rộng tới phân khúc khách hàng truyền thống khó tiếp cận",
-      "Loại bỏ hoàn toàn phí bảo hiểm cho mọi khách hàng",
-      "Không cần đánh giá rủi ro khi cấp đơn bảo hiểm",
-      "Chỉ bán bảo hiểm tại quầy giao dịch giấy"
+      "Số hóa toàn trình từ mua hợp đồng đến bồi thường trực tuyến, dùng AI định giá rủi ro theo hành vi thực tế và Blockchain tăng minh bạch, mở rộng khách hàng",
+      "Miễn trừ hoàn toàn nghĩa vụ đóng phí bảo hiểm cho mọi khách hàng cá nhân nhờ nguồn ngân sách nhà nước trợ cấp toàn bộ chi phí bồi thường tổn thất",
+      "Bỏ qua hoàn toàn khâu thẩm định rủi ro, phân loại đối tượng hay xác minh sự kiện bảo hiểm nhằm cấp đơn bảo hiểm đại trà với mức giá đồng nhất cho mọi người",
+      "Duy trì quy trình ký kết hợp đồng giấy và nộp hồ sơ yêu cầu bồi thường trực tiếp tại quầy nhằm tránh phụ thuộc vào hạ tầng công nghệ và dữ liệu số"
     ],
     "answer": 0,
     "explanation": "InsurTech kết hợp Insurance + Technology giúp cá nhân hóa sản phẩm bảo hiểm (ví dụ bảo hiểm vi mô, bảo hiểm theo hành vi lái xe), bồi thường tự động nhanh chóng và minh bạch hơn.",
@@ -1895,10 +1895,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Một ngân hàng triển khai hệ thống phần mềm AI tự động rà soát giao dịch đáng ngờ chống rửa tiền (AML), tự động xác minh eKYC và tự động xuất báo cáo tuân thủ định kỳ nộp Ngân hàng Nhà nước. Đây là ứng dụng của mô hình nào?",
     "options": [
-      "InsurTech",
+      "InsurTech (Công nghệ bảo hiểm số — Insurance Technology)",
       "RegTech (Công nghệ tuân thủ — Regulatory Technology)",
-      "Crowdfunding (Gọi vốn cộng đồng)",
-      "P2P Lending"
+      "Crowdfunding (Gọi vốn cộng đồng — Equity & Reward)",
+      "P2P Lending (Cho vay ngang hàng — Peer-to-Peer Lending)"
     ],
     "answer": 1,
     "explanation": "RegTech hỗ trợ các tổ chức tài chính tự động hóa KYC/AML, giám sát giao dịch và lập báo cáo tuân thủ pháp luật chính xác, giảm sai sót quy trình và chi phí tuân thủ.",
@@ -1964,9 +1964,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong Hệ sinh thái Fintech gồm 5 thành phần theo Lee và Shin (2018), nhóm đối tượng nào giữ vị trí TRUNG TÂM thúc đẩy đổi mới sản phẩm với lợi thế chi phí thấp và dịch vụ cá nhân hóa?",
     "options": [
       "Các công ty khởi nghiệp Fintech (Fintech Startups)",
-      "Các công ty bất động sản",
-      "Các sàn thương mại nông sản",
-      "Các cơ quan kiểm toán độc lập"
+      "Các cơ quan quản lý nhà nước và hoạch định chính sách",
+      "Các tổ chức tài chính truyền thống quy mô lớn lâu năm",
+      "Các doanh nghiệp kiểm toán độc lập và định giá tài sản"
     ],
     "answer": 0,
     "explanation": "5 bên trong hệ sinh thái Lee & Shin (2018): (1) Startup Fintech (trung tâm), (2) Tổ chức tài chính truyền thống, (3) Nhà phát triển công nghệ, (4) Cơ quan quản lý nhà nước, (5) Khách hàng (nguồn doanh thu chính).",
@@ -1980,10 +1980,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Xu hướng chủ đạo hiện nay giữa Ngân hàng truyền thống và Công ty Fintech là gì và mang lại lợi ích cốt lõi nào?",
     "options": [
-      "Kết hợp cả cạnh tranh và HỢP TÁC (Co-opetition): ngân hàng tận dụng tốc độ công nghệ & trải nghiệm khách hàng của Fintech, còn Fintech tận dụng nguồn vốn, giấy phép, uy tín và tệp khách hàng lớn của ngân hàng",
-      "Ngân hàng truyền thống bị xóa sổ hoàn toàn khỏi nền kinh tế",
-      "Fintech và ngân hàng bị pháp luật cấm mọi hình thức hợp tác",
-      "Hai bên hoạt động ở hai nền kinh tế tách biệt không giao nhau"
+      "Kết hợp cạnh tranh và hợp tác (Co-opetition): ngân hàng tận dụng công nghệ, trải nghiệm của Fintech; Fintech tận dụng vốn, giấy phép và tệp khách hàng ngân hàng",
+      "Ngân hàng truyền thống bị đào thải và xóa sổ hoàn toàn khỏi nền kinh tế do các công ty Fintech tự đảm nhiệm toàn bộ chức năng nhận tiền gửi và tạo tiền pháp định",
+      "Fintech và ngân hàng thương mại bị pháp luật cấm mọi hình thức liên kết chia sẻ hạ tầng thanh toán hay dữ liệu khách hàng nhằm ngăn ngừa rủi ro tập trung hệ thống",
+      "Hai bên hoạt động hoàn toàn tách biệt ở hai phân khúc kinh tế không giao nhau: ngân hàng chỉ phục vụ khu vực công còn Fintech chỉ cung cấp dịch vụ ngoài lãnh thổ"
     ],
     "answer": 0,
     "explanation": "Hợp tác trong hệ sinh thái Fintech giúp cộng hưởng nguồn lực (hạ tầng công nghệ + vốn/giấy phép/uy tín), tạo sản phẩm đột phá và mở rộng tài chính toàn diện.",
@@ -1998,9 +1998,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Sự khác biệt về mức độ quy định pháp lý và giám sát giữa một số nền tảng Fintech mới nổi với các ngân hàng truyền thống (chịu chuẩn Basel, dự trữ bắt buộc chặt chẽ) dễ phát sinh trực tiếp nhóm rủi ro nào trong 5 rủi ro Fintech?",
     "options": [
       "Rủi ro cạnh tranh không lành mạnh (Regulatory Arbitrage)",
-      "Rủi ro thiên tai khí hậu",
-      "Rủi ro thiếu hụt tiền xu kim loại",
-      "Rủi ro tỷ giá bản vị vàng"
+      "Rủi ro biến đổi khí hậu và thiên tai vật lý trên diện rộng",
+      "Rủi ro thiếu hụt nguồn cung tiền xu kim loại lẻ lưu thông",
+      "Rủi ro biến động tỷ giá hối đoái dưới chế độ bản vị vàng"
     ],
     "answer": 0,
     "explanation": "Khi Fintech khai thác kẽ hở pháp lý để cung cấp dịch vụ tương tự ngân hàng nhưng không phải chịu chi phí tuân thủ tương xứng, dễ gây ra rủi ro cạnh tranh không lành mạnh — đòi hỏi cơ chế Sandbox và hoàn thiện pháp lý đồng bộ.",
@@ -2014,10 +2014,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Tác động tích cực lớn nhất của Fintech đối với 'Tài chính toàn diện' (Financial Inclusion) trong nền kinh tế số là gì?",
     "options": [
-      "Mở rộng khả năng tiếp cận dịch vụ thanh toán, tín dụng vi mô và bảo hiểm cho nhóm người dân thu nhập thấp, vùng sâu vùng xa chưa có tài khoản ngân hàng truyền thống với chi phí thấp",
-      "Chỉ cung cấp dịch vụ cho khách hàng có tài sản trên 1 triệu USD",
-      "Tăng chi phí duy trì chi nhánh vật lý của ngân hàng",
-      "Giảm tốc độ lưu thông hàng hóa trong thương mại điện tử"
+      "Mở rộng tiếp cận dịch vụ thanh toán, tín dụng vi mô và bảo hiểm chi phí thấp cho nhóm thu nhập thấp, vùng sâu vùng xa chưa có tài khoản ngân hàng",
+      "Tập trung cung cấp đặc quyền quản lý gia sản và tín dụng hạn mức lớn dành riêng cho nhóm khách hàng siêu giàu có tài sản ròng trên 1 triệu USD",
+      "Gia tăng mạnh chi phí đầu tư xây dựng, vận hành mạng lưới chi nhánh vật lý và nhân sự giao dịch trực tiếp tại các đô thị trung tâm của ngân hàng",
+      "Thu hẹp phạm vi thanh toán không dùng tiền mặt và làm chậm tốc độ luân chuyển dòng tiền hàng hóa trong hoạt động thương mại điện tử xuyên biên giới"
     ],
     "answer": 0,
     "explanation": "Fintech xóa rào cản địa lý và chi phí phục vụ nhỏ lẻ, đưa dịch vụ tài chính đến nhóm dân cư chưa tiếp cận được ngân hàng (unbanked / underbanked).",
@@ -2049,9 +2049,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong đặc điểm Veracity (Độ tin cậy) của 7V Dữ liệu lớn, hai vấn đề kỹ thuật cốt lõi mà ngân hàng BẮT BUỘC phải xử lý trước khi đưa dữ liệu vào mô hình phân tích là gì?",
     "options": [
       "Làm sạch dữ liệu (Data Cleaning) và xử lý Thiên lệch mẫu (Sample Bias)",
-      "Nén ảnh màu và tăng kích thước phông chữ",
-      "In dữ liệu ra giấy và đóng dấu đỏ",
-      "Xóa bỏ toàn bộ dữ liệu giao dịch cũ hơn 1 ngày"
+      "Nén dung lượng tệp hình ảnh màu và chuẩn hóa kích thước phông chữ hiển thị",
+      "In toàn bộ tập dữ liệu thô ra văn bản giấy và thực hiện đóng dấu xác nhận",
+      "Tự động xóa sạch toàn bộ lịch sử giao dịch phát sinh trước đó quá 24 giờ"
     ],
     "answer": 0,
     "explanation": "Slide Chương 6 nhấn mạnh rõ: Để đảm bảo Veracity (độ tin cậy), phải xử lý 2 vấn đề cốt lõi là Làm sạch dữ liệu và Thiên lệch mẫu (nếu dữ liệu rác hoặc thiên lệch, mô hình AI chấm điểm tín dụng sẽ ra quyết định sai lệch!).",
@@ -2065,10 +2065,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Các tệp trao đổi dữ liệu web định dạng XML, JSON, HTML và siêu dữ liệu (Metadata của ảnh/video) thuộc nhóm cấu trúc dữ liệu nào?",
     "options": [
-      "Dữ liệu có cấu trúc (Structured Data)",
+      "Dữ liệu có cấu trúc dạng bảng (Structured Data)",
       "Dữ liệu bán cấu trúc (Semi-Structured Data)",
-      "Dữ liệu hoàn toàn không có cấu trúc (Unstructured Data)",
-      "Dữ liệu giấy truyền thống"
+      "Dữ liệu không có cấu trúc (Unstructured Data)",
+      "Dữ liệu lưu trữ chứng từ giấy truyền thống (Offline)"
     ],
     "answer": 1,
     "explanation": "Dữ liệu bán cấu trúc không theo bảng hàng–cột cứng nhắc như SQL/Excel, nhưng vẫn có thẻ đánh dấu (tags) và siêu dữ liệu tổ chức như XML, JSON, HTML — cực kỳ phổ biến trong trao đổi dữ liệu API ngân hàng.",
@@ -2082,10 +2082,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Nhóm dữ liệu nào sau đây là ví dụ điển hình của Dữ liệu KHÔNG CÓ CẤU TRÚC (Unstructured Data) trong lĩnh vực tài chính – ngân hàng?",
     "options": [
-      "Bảng sao kê giao dịch tài khoản ngân hàng trong cơ sở dữ liệu SQL và bảng tính Excel",
+      "Bảng sao kê giao dịch tài khoản thanh toán lưu theo hàng – cột cố định trong cơ sở dữ liệu SQL và bảng tính Excel",
       "Bản ghi âm cuộc gọi tổng đài chăm sóc khách hàng, email khiếu nại, hình ảnh CCCD/video eKYC và bài đăng mạng xã hội",
-      "Tệp JSON trả về từ cổng Open API",
-      "Bảng danh sách mã số thuế khách hàng theo cột cố định"
+      "Tệp dữ liệu trao đổi định dạng JSON và XML có gắn thẻ cấu trúc trả về từ cổng kết nối giao diện lập trình Open API",
+      "Bảng danh sách mã số thuế, số dư tiền gửi và lịch trả nợ khách hàng được định nghĩa theo trường chuẩn hóa cố định"
     ],
     "answer": 1,
     "explanation": "Văn bản tự do, email, hình ảnh, video, âm thanh, bài đăng mạng xã hội và dữ liệu cảm biến là Dữ liệu không cấu trúc, cần công cụ phân tích tiên tiến (NLP, Computer Vision) để khai thác.",
@@ -2150,10 +2150,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Theo định nghĩa kinh điển của Mitchell (1997), Học máy (Machine Learning) khác biệt với lập trình phần mềm truyền thống ở điểm cốt lõi nào?",
     "options": [
-      "Là nhánh con của AI cho phép máy tính tự học quy luật từ dữ liệu và tự cải thiện hiệu suất theo thời gian mà không cần con người viết sẵn luật cố định cho từng tình huống cụ thể",
-      "Chỉ có thể thực hiện phép cộng trừ số học cơ bản",
-      "Không cần bất kỳ dữ liệu đầu vào nào để hoạt động",
-      "Chỉ hoạt động trên nền tảng chuỗi khối Blockchain"
+      "Là nhánh con của AI cho phép máy tính tự học quy luật từ dữ liệu và cải thiện hiệu suất theo thời gian mà không cần viết sẵn luật cố định cho từng tình huống",
+      "Là phần mềm tính toán bảng biểu đơn giản chỉ thực hiện được các phép cộng trừ số học cố định dựa trên công thức tĩnh do nhân viên nhập thủ công từng bước",
+      "Là công cụ suy luận logic thuần túy có khả năng tự đưa ra quyết định cấp tín dụng chính xác tuyệt đối mà không cần sử dụng bất kỳ tập dữ liệu đầu vào nào",
+      "Là giao thức mã hóa chuỗi khối chuyên dụng chỉ có thể vận hành trên mạng lưới Blockchain phân tán và không tương thích với hệ thống cơ sở dữ liệu ngân hàng"
     ],
     "answer": 0,
     "explanation": "Machine Learning giúp hệ thống tự học mẫu hành vi từ dữ liệu lịch sử (như nhận diện gian lận thẻ, chấm điểm tín dụng) và ngày càng chính xác hơn khi có thêm dữ liệu mới.",
@@ -2168,9 +2168,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong lĩnh vực tài chính – ngân hàng, 'Giao dịch thuật toán' (Algorithmic Trading) ứng dụng AI/ML hoạt động theo cơ chế nào?",
     "options": [
       "Tự động phân tích dữ liệu thị trường theo thời gian thực, nhận diện cơ hội và tự động khớp lệnh mua/bán với sự can thiệp tối thiểu của con người",
-      "Nhân viên giao dịch phải gọi điện thoại xác nhận từng lệnh bằng giấy",
-      "Cấm hoàn toàn giao dịch chứng khoán trên sàn điện tử",
-      "Chỉ dùng để tính lãi suất tiết kiệm tại quầy"
+      "Bắt buộc nhân viên môi giới gọi điện thoại xác nhận trực tiếp từng lệnh đặt bằng phiếu giấy và chờ phê duyệt thủ công từ ban giám đốc chi nhánh",
+      "Ngăn chặn hoàn toàn hoạt động khớp lệnh chứng khoán điện tử nhằm chuyển toàn bộ giao dịch cổ phiếu về phương thức đấu giá hô giá trực tiếp trên sàn",
+      "Chỉ áp dụng cho nghiệp vụ tính toán thủ công tiền lãi tiết kiệm không kỳ hạn và đối chiếu sổ phụ định kỳ tại quầy giao dịch ngân hàng truyền thống"
     ],
     "answer": 0,
     "explanation": "Algorithmic Trading tận dụng tốc độ phân tích dữ liệu lớn của AI/ML để ra quyết định và thực thi lệnh giao dịch tối ưu chỉ trong mili-giây.",
@@ -2185,9 +2185,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Trong 7 ứng dụng của AI và Học máy (ML) trong TCNH, ứng dụng 'Quản lý rủi ro và Tối ưu hóa danh mục đầu tư' tập trung vào 3 loại rủi ro chính nào?",
     "options": [
       "(i) Quản lý rủi ro tín dụng; (ii) Quản lý rủi ro thị trường; (iii) Giám sát rủi ro thanh khoản",
-      "(i) Rủi ro thời tiết; (ii) Rủi ro giao thông; (iii) Rủi ro xây dựng",
-      "(i) Rủi ro in tiền; (ii) Rủi ro lưu trữ giấy; (iii) Rủi ro tuyển dụng",
-      "Chỉ giám sát rủi ro tỷ giá bản vị bạc"
+      "(i) Quản lý rủi ro thời tiết; (ii) Quản lý rủi ro giao thông; (iii) Giám sát rủi ro xây dựng",
+      "(i) Quản lý rủi ro in ấn tiền giấy; (ii) Rủi ro lưu trữ hồ sơ giấy; (iii) Rủi ro tuyển dụng nhân sự",
+      "(i) Rủi ro tỷ giá bản vị bạc; (ii) Rủi ro thiếu hụt vàng miếng; (iii) Rủi ro phát hành tiền xu lẻ"
     ],
     "answer": 0,
     "explanation": "AI/ML nâng cao hiệu quả quản trị cả 3 rủi ro cốt lõi trong bảng cân đối ngân hàng: Rủi ro tín dụng, Rủi ro thị trường và Rủi ro thanh khoản.",
@@ -2201,10 +2201,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Khi khách hàng bất ngờ quẹt thẻ tín dụng lúc 2 giờ sáng tại một quốc gia lạ với giá trị lớn gấp 20 lần thói quen chi tiêu, hệ thống AI của ngân hàng lập tức khóa tạm giao dịch và gửi cảnh báo xác minh. Đây là ứng dụng nào?",
     "options": [
-      "Phát hiện gian lận (Fraud Detection)",
-      "Token hóa bất động sản",
-      "Ngân hàng mở (Open Banking)",
-      "Chiết khấu thương phiếu"
+      "Phát hiện gian lận thẻ (Fraud Detection)",
+      "Token hóa bất động sản (Asset Tokenization)",
+      "Ngân hàng mở kết nối API (Open Banking)",
+      "Chiết khấu thương phiếu (Bill Discounting)"
     ],
     "answer": 0,
     "explanation": "AI/ML học thói quen giao dịch thường ngày của từng chủ thẻ để phát hiện tức thời mẫu hành vi bất thường (địa điểm, khung giờ, số tiền) nhằm chặn gian lận.",
@@ -2218,10 +2218,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Cơ chế kỹ thuật nào bảo đảm tính BẢO MẬT và BẤT BIẾN (Immutability) của công nghệ Blockchain khiến dữ liệu đã ghi không thể bị sửa lén?",
     "options": [
-      "Các khối dữ liệu được liên kết chặt chẽ theo trình tự thời gian bằng hàm băm mật mã (Hash Functions); nếu sửa dù chỉ 1 ký tự ở khối cũ, mã băm thay đổi làm mất hiệu lực toàn bộ các khối phía sau trên mạng lưới phân tán",
-      "Mọi dữ liệu được lưu duy nhất trong một ổ cứng tại văn phòng giám đốc",
-      "Người quản trị có thể xóa và sửa lịch sử giao dịch bất cứ lúc nào",
-      "Các khối không hề liên kết với nhau"
+      "Các khối liên kết theo trình tự thời gian bằng hàm băm mật mã (Hash); sửa chỉ 1 ký tự ở khối cũ làm đổi mã băm, vô hiệu hóa các khối sau trên mạng phân tán",
+      "Toàn bộ cơ sở dữ liệu giao dịch được lưu trữ tập trung trong duy nhất một máy chủ ổ cứng ngoại tuyến đặt tại trụ sở chính và chỉ cấp quyền truy cập cho giám đốc",
+      "Mạng lưới cấp quyền quản trị tối cao cho một bên trung gian duy nhất được phép tự do chỉnh sửa, ghi đè hoặc xóa lịch sử giao dịch cũ bất cứ khi nào cần thiết",
+      "Mỗi khối dữ liệu hoạt động độc lập hoàn toàn, không chứa mã băm liên kết với khối liền trước nhằm tách biệt sự cố và cho phép thay thế từng khối riêng lẻ dễ dàng"
     ],
     "answer": 0,
     "explanation": "Cấu trúc chuỗi hàm băm mật mã kết hợp sổ cái phân tán trên hàng nghìn nút mạng làm cho việc giả mạo lịch sử giao dịch gần như bất khả thi.",
@@ -2235,10 +2235,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Ứng dụng 'Token hóa tài sản' (Asset Tokenization) trên nền tảng Blockchain mang lại lợi ích đột phá nào cho thị trường tài chính?",
     "options": [
-      "Chuyển quyền sở hữu các tài sản truyền thống (bất động sản, tác phẩm nghệ thuật, chứng khoán) thành token kỹ thuật số, cho phép sở hữu phân đoạn (chia nhỏ vốn đầu tư) và tăng mạnh tính thanh khoản",
-      "Xóa bỏ hoàn toàn giá trị của tài sản gốc",
-      "Bắt buộc mỗi nhà đầu tư phải mua trọn vẹn cả một tòa nhà mới được đầu tư",
-      "Cấm chuyển nhượng tài sản giữa các nhà đầu tư"
+      "Chuyển quyền sở hữu tài sản truyền thống (bất động sản, nghệ thuật, chứng khoán) thành token số, cho phép sở hữu phân đoạn và tăng mạnh tính thanh khoản",
+      "Xóa bỏ hoàn toàn giá trị pháp lý cũng như giá trị kinh tế của tài sản vật chất gốc để biến thành đồng tiền mã hóa không có tài sản bảo đảm đi kèm",
+      "Bắt buộc mỗi nhà đầu tư cá nhân phải bỏ vốn mua trọn vẹn 100% giá trị toàn bộ một tòa nhà hoặc lô chứng khoán lớn mới đủ điều kiện tham gia giao dịch",
+      "Khóa cứng vĩnh viễn quyền sở hữu tài sản trên chuỗi khối và cấm mọi hoạt động chuyển nhượng, mua bán thứ cấp giữa các nhà đầu tư trên thị trường"
     ],
     "answer": 0,
     "explanation": "Token hóa phá bỏ rào cản vốn lớn nhờ sở hữu phân đoạn (fractional ownership), giao dịch 24/7 minh bạch và tăng thanh khoản cho các tài sản kém lỏng truyền thống.",
@@ -2253,9 +2253,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Tại sao công nghệ Blockchain (như mạng lưới Ripple) giúp cải thiện rõ rệt hoạt động Thanh toán và Chuyển tiền Quốc tế so với quy trình ngân hàng đại lý truyền thống?",
     "options": [
       "Cắt giảm các khâu ngân hàng trung gian phức tạp, rút ngắn thời gian thanh toán từ nhiều ngày xuống gần như tức thời và giảm mạnh phí giao dịch",
-      "Vì Blockchain bỏ qua hoàn toàn việc ghi nhận lịch sử giao dịch",
-      "Vì chỉ sử dụng tiền giấy gửi qua đường bưu điện",
-      "Vì không cần kết nối Internet"
+      "Vì Blockchain bỏ qua hoàn toàn cơ chế ghi nhận, đối soát lịch sử giao dịch và miễn trừ mọi quy trình kiểm tra tuân thủ phòng chống rửa tiền quốc tế",
+      "Vì hệ thống chuyển sang vận chuyển trực tiếp tiền giấy ngoại tệ qua đường bưu điện và giao nhận thủ công thay cho mạng lưới điện báo liên ngân hàng",
+      "Vì mạng lưới thanh toán phân tán vận hành hoàn toàn ngoại tuyến, không cần kết nối hạ tầng Internet hay sự tham gia xác thực của các nút mạng đối tác"
     ],
     "answer": 0,
     "explanation": "Thanh toán xuyên biên giới truyền thống qua nhiều lớp ngân hàng đại lý (SWIFT) tốn 2–5 ngày và phí cao; sổ cái phân tán giúp thanh toán bù trừ gần như tức thì với chi phí thấp và minh bạch.",
@@ -2269,10 +2269,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Giao diện lập trình ứng dụng (API — Application Programming Interface) trong hệ thống tài chính – ngân hàng đóng vai trò gì?",
     "options": [
-      "Là cầu nối chuẩn hóa cung cấp các phương thức và quy tắc cho phép các phần mềm, hệ thống ngân hàng và ứng dụng bên thứ ba tương tác, yêu cầu và trao đổi dữ liệu/dịch vụ liền mạch với nhau",
-      "Là thiết bị phần cứng dùng để đếm tiền giấy tại quầy",
-      "Là một loại tiền mã hóa phi tập trung mới",
-      "Là tên gọi khác của Tỷ lệ dự trữ bắt buộc"
+      "Là cầu nối chuẩn hóa cung cấp phương thức và quy tắc cho phép phần mềm, hệ thống ngân hàng và ứng dụng bên thứ ba tương tác, trao đổi dữ liệu liền mạch",
+      "Là thiết bị phần cứng tự động chuyên dụng lắp đặt tại quầy giao dịch dùng để kiểm đếm, soi phát hiện tiền giả và phân loại mệnh giá tiền mặt vật lý",
+      "Là một loại tiền mã hóa phi tập trung phát hành tự do trên chuỗi khối công khai nhằm thay thế hoàn toàn hệ thống thanh toán bù trừ liên ngân hàng quốc gia",
+      "Là tên gọi kỹ thuật quốc tế của công cụ tỷ lệ dự trữ bắt buộc do Ngân hàng Trung ương ban hành nhằm trực tiếp kiểm soát tốc độ tăng cung tiền lưu thông"
     ],
     "answer": 0,
     "explanation": "API đóng vai trò 'ổ cắm chuẩn' giúp các phần mềm khác nhau (ngân hàng, ví điện tử, sàn TMĐT, ứng dụng kế toán) giao tiếp an toàn và tự động.",
@@ -2286,10 +2286,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Trong 5 đặc điểm của API, đặc điểm 'Tính trừu tượng' (Abstraction) mang lại lợi ích gì cho hệ thống ngân hàng lõi (Core Banking)?",
     "options": [
-      "Tạo lớp trừu tượng che giấu các chi tiết cấu trúc phức tạp và nhạy cảm của hạ tầng lõi bên trong, chỉ cung cấp đúng các chức năng/dữ liệu cần thiết ra ngoài ➔ tăng bảo mật và hiệu quả",
-      "Công khai toàn bộ mã nguồn mật khẩu hệ thống lõi cho mọi người xem",
-      "Buộc ứng dụng đối tác phải viết lại toàn bộ hệ thống ngân hàng lõi",
-      "Giới hạn API chỉ chạy được trên một máy tính duy nhất"
+      "Tạo lớp trừu tượng che giấu cấu trúc phức tạp và nhạy cảm của hạ tầng lõi bên trong, chỉ cung cấp đúng chức năng/dữ liệu cần thiết ➔ tăng bảo mật",
+      "Công khai toàn bộ mã nguồn chương trình, cấu trúc bảng dữ liệu và thông tin mật khẩu quản trị của hệ thống lõi để mọi đối tác tự do truy cập trực tiếp",
+      "Yêu cầu mọi ứng dụng đối tác Fintech phải tự thiết kế và viết lại toàn bộ hệ thống ngân hàng lõi trước khi gửi yêu cầu kết nối trao đổi dữ liệu",
+      "Giới hạn phạm vi thực thi của giao diện lập trình chỉ hoạt động cục bộ trên duy nhất một máy chủ vật lý nhằm ngăn chặn mở rộng kết nối đa nền tảng"
     ],
     "answer": 0,
     "explanation": "5 đặc điểm của API trong tài liệu Chương 6: (1) Tính ẩn danh (nhưng cung ứng dịch vụ cần thỏa thuận hợp đồng), (2) Tính mở rộng (Scalability), (3) Tính tương tác (Interoperability), (4) Tính nhất quán (Consistency), (5) Tính trừu tượng (Abstraction).",
@@ -2303,10 +2303,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Trung bình",
     "question": "Đặc điểm 'Tính tương tác' (Interoperability) của API có ý nghĩa gì trong hệ sinh thái tài chính số?",
     "options": [
-      "Cho phép các hệ thống phần mềm dù được phát triển bởi nhiều nhà cung cấp khác nhau và dùng công nghệ khác nhau vẫn kết nối, trao đổi dữ liệu liền mạch",
-      "Chỉ cho phép các phần mềm của cùng một nhà sản xuất giao tiếp với nhau",
-      "Đảm bảo số lượng yêu cầu không bao giờ vượt quá 10 lượt/ngày",
-      "Xóa toàn bộ dữ liệu sau mỗi giao dịch"
+      "Cho phép các hệ thống phần mềm dù được phát triển bởi nhiều nhà cung cấp và dùng công nghệ khác nhau vẫn kết nối, trao đổi dữ liệu liền mạch",
+      "Chỉ cho phép các phần mềm do cùng một nhà sản xuất xây dựng trên chung một ngôn ngữ lập trình và hệ điều hành độc quyền giao tiếp với nhau",
+      "Đảm bảo giới hạn cứng số lượng yêu cầu truy vấn dữ liệu từ đối tác bên ngoài không bao giờ vượt quá 10 lượt kết nối giao dịch trong mỗi ngày",
+      "Tự động xóa sạch toàn bộ lịch sử dữ liệu đầu vào và ngắt hoàn toàn phiên kết nối kỹ thuật giữa các nền tảng ngay sau khi hoàn tất một giao dịch"
     ],
     "answer": 0,
     "explanation": "Interoperability xóa bỏ 'ốc đảo dữ liệu' giữa các nền tảng công nghệ khác nhau, là nền móng kỹ thuật của Ngân hàng mở (Open Banking).",
@@ -2321,9 +2321,9 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "question": "Cơ chế 'Xác thực và bảo mật' qua API (như chuẩn OAuth 2.0 trong Open Banking) bảo vệ khách hàng bằng cách nào khi liên kết tài khoản ngân hàng với ứng dụng quản lý chi tiêu bên thứ ba?",
     "options": [
       "Cho phép khách hàng cấp quyền truy cập có giới hạn (token) cho ứng dụng bên thứ ba mà KHÔNG CẦN chia sẻ mật khẩu đăng nhập tài khoản ngân hàng",
-      "Yêu cầu khách hàng gửi mật khẩu và mã PIN thẻ ATM dạng văn bản thường cho bên thứ ba lưu giữ",
-      "Tự động tắt mọi lớp xác thực OTP và sinh trắc học",
-      "Công khai toàn bộ số dư tài khoản lên mạng xã hội"
+      "Yêu cầu khách hàng gửi trực tiếp tên đăng nhập, mật khẩu ngân hàng và mã PIN thẻ ATM dạng văn bản thường để ứng dụng bên thứ ba tự động lưu trữ",
+      "Tự động vô hiệu hóa toàn bộ các lớp bảo vệ xác thực OTP, sinh trắc học khuôn mặt và giới hạn hạn mức chuyển khoản nhằm rút ngắn thao tác liên kết",
+      "Công khai toàn bộ lịch sử giao dịch, thông tin định danh cá nhân và số dư tài khoản thanh toán lên hệ thống mạng xã hội để cộng đồng cùng giám sát"
     ],
     "answer": 0,
     "explanation": "Đây là lợi ích bảo mật lớn nhất của Open API: ủy quyền truy cập theo phạm vi xác định mà không bao giờ lộ mật khẩu tài khoản ngân hàng!",
@@ -2337,10 +2337,10 @@ window.TTNH_QUESTIONS_WEB_BONUS = [
     "difficulty": "Cơ bản",
     "question": "Mô hình 'Ngân hàng mở' (Open Banking) được vận hành trên nền tảng công nghệ cốt lõi nào?",
     "options": [
-      "Ngân hàng sử dụng API mở (Open API) để chia sẻ dữ liệu và dịch vụ tài chính một cách an toàn với các công ty Fintech và bên thứ ba được khách hàng ủy quyền",
-      "Ngân hàng mở cửa chi nhánh vật lý 24/24 không có bảo vệ",
-      "Ngân hàng cho phép khách hàng tự in tiền tại nhà",
-      "Ngân hàng ngừng hoàn toàn việc kiểm soát rủi ro tín dụng"
+      "Ngân hàng sử dụng API mở (Open API) để chia sẻ dữ liệu và dịch vụ tài chính một cách an toàn với công ty Fintech và bên thứ ba được khách hàng ủy quyền",
+      "Ngân hàng mở cửa hoạt động mọi phòng giao dịch vật lý liên tục 24/24 giờ mỗi ngày mà không cần bố trí lực lượng bảo vệ hay kiểm soát an ninh",
+      "Ngân hàng cấp phần mềm chuyên dụng cho phép từng khách hàng cá nhân tự in ấn tiền mặt và tự hạch toán tăng hạn mức tín dụng ngay tại máy tính ở nhà",
+      "Ngân hàng bãi bỏ hoàn toàn quy trình thẩm định hồ sơ vay, phân loại nhóm nợ và trích lập dự phòng rủi ro tín dụng nhằm rút ngắn thời gian giải ngân"
     ],
     "answer": 0,
     "explanation": "Open Banking tận dụng Open API kết hợp sự đồng ý của khách hàng để tạo ra hệ sinh thái dịch vụ tài chính tích hợp, cá nhân hóa vượt trội.",

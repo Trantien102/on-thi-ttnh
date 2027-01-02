@@ -38,14 +38,17 @@
           customQuestions: Array.isArray(p.customQuestions) ? p.customQuestions : [],
           autoplayOnWrong: !!p.autoplayOnWrong,
           playbackSpeed: p.playbackSpeed || 1,
+          resetAt: Number(p.resetAt) || 0,
+          updatedAt: Number(p.updatedAt) || 0,
         };
       }
     } catch (_) {}
-    return { records: {}, bookmarks: {}, studioSolved: {}, customQuestions: [], autoplayOnWrong: false, playbackSpeed: 1 };
+    return { records: {}, bookmarks: {}, studioSolved: {}, customQuestions: [], autoplayOnWrong: false, playbackSpeed: 1, resetAt: 0, updatedAt: 0 };
   }
 
   const state = loadState();
   function saveState() {
+    state.updatedAt = Date.now();
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
   }
 
@@ -462,7 +465,7 @@
     const q = practice.list[practice.index];
     if (!q) return;
     const ok = optIdx === q.answer;
-    state.records[q.id] = { selected: optIdx, status: ok ? "correct" : "wrong" };
+    state.records[q.id] = { selected: optIdx, status: ok ? "correct" : "wrong", ts: Date.now() };
     saveState();
     renderPracticeQuestion();
     if (!ok) {
@@ -476,7 +479,7 @@
     if (!q) return;
     const ex = state.records[q.id];
     if (!ex || ex.status === "unsure") {
-      state.records[q.id] = { selected: null, status: "unsure" };
+      state.records[q.id] = { selected: null, status: "unsure", ts: Date.now() };
       saveState();
     }
     renderPracticeQuestion();
@@ -566,12 +569,13 @@
       if (!chStats[q.chapter]) chStats[q.chapter] = { total: 0, ok: 0 };
       chStats[q.chapter].total++;
       const picked = exam.answers[q.id];
+      const nowTs = Date.now();
       if (picked === q.answer) {
         okCount++; chStats[q.chapter].ok++;
-        state.records[q.id] = { selected: picked, status: "correct" };
+        state.records[q.id] = { selected: picked, status: "correct", ts: nowTs };
       } else {
         missed.push({ num: idx + 1, q, picked });
-        state.records[q.id] = { selected: picked !== undefined ? picked : null, status: "wrong" };
+        state.records[q.id] = { selected: picked !== undefined ? picked : null, status: "wrong", ts: nowTs };
       }
     });
     saveState(); updateGlobalBadges();
@@ -969,7 +973,7 @@
   document.getElementById("home-go-wrong").onclick = () => switchView("wrong");
   document.getElementById("btn-reset-progress").onclick = () => {
     if (confirm("Xóa toàn bộ tiến độ làm bài và câu sai?")) {
-      state.records = {}; state.bookmarks = {}; saveState(); renderHome(); showToast("Đã đặt lại tiến độ!");
+      state.records = {}; state.bookmarks = {}; state.resetAt = Date.now(); saveState(); renderHome(); showToast("Đã đặt lại tiến độ!");
     }
   };
 
@@ -1003,7 +1007,7 @@
     if (masterBtn) {
       const qid = masterBtn.dataset.markMastered;
       const q = getAllQuestions().find((x) => x.id === qid);
-      if (q) { state.records[qid] = { selected: q.answer, status: "correct" }; saveState(); renderWrongView(); updateGlobalBadges(); showToast("✓ Đã đánh dấu thuộc câu này!"); }
+      if (q) { state.records[qid] = { selected: q.answer, status: "correct", ts: Date.now() }; saveState(); renderWrongView(); updateGlobalBadges(); showToast("✓ Đã đánh dấu thuộc câu này!"); }
       return;
     }
     const hbDef = e.target.closest(".hb-def.masked");
@@ -1213,6 +1217,25 @@
       else if (e.key === "ArrowLeft") document.getElementById("fc-prev").click();
       else if (e.key === "ArrowRight") document.getElementById("fc-next").click();
     }
+  });
+
+  // Live Cross-Device Cloud Sync Refresh
+  window.addEventListener("onthi-state-synced", () => {
+    Object.assign(state, loadState());
+    const chkAutoEl = document.getElementById("chk-autoplay-wrong");
+    if (chkAutoEl) chkAutoEl.checked = !!state.autoplayOnWrong;
+    document.querySelectorAll(".speed-btn").forEach((x) => {
+      x.classList.toggle("active", Number(x.dataset.speed) === (state.playbackSpeed || 1));
+    });
+    updateGlobalBadges();
+    updateCustomCount();
+    updateStudioPill();
+    renderHome();
+    if (currentView === "practice") applyPracticeFilters(false);
+    else if (currentView === "wrong") renderWrongView();
+    else if (currentView === "videos") renderVideoLibrary();
+    else if (currentView === "studio") renderStudioAll();
+    else if (currentView === "flashcards") renderFlashcard();
   });
 
   // Boot

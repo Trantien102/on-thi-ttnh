@@ -7,10 +7,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Nội dung nào không nằm trong học thuyết Hình thái kinh tế - xã hội của chủ nghĩa Mác – Lênin?",
     "options": [
-      "Sản xuất vật chất là cơ sở, nền tảng của sự vận động, phát triển của xã hội.",
-      "Biện chứng giữa lực lượng sản xuất và quan hệ sản xuất.",
-      "Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng.",
-      "Biện chứng giữa tồn tại khách quan và chủ quan."
+      "Sản xuất vật chất là nền tảng của sự vận động, phát triển xã hội.",
+      "Biện chứng giữa lực lượng sản xuất và quan hệ sản xuất trong xã hội.",
+      "Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng của xã hội.",
+      "Mối quan hệ biện chứng giữa tồn tại khách quan với ý thức chủ quan."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Biện chứng giữa tồn tại khách quan và chủ quan.). Học thuyết Hình thái KT–XH là trọng tâm CNDVLS, cấu trúc gồm 3 yếu tố: LLSX – QHSX – KTTT, tiến hóa qua 5 HTKTXH nhờ mâu thuẫn LLSX–QHSX. Tiến trình lịch sử – tự nhiên thống nhất Lôgic & Lịch sử nên bao hàm cả phát triển tuần tự lẫn phát triển 'bỏ qua'.",
@@ -29,10 +29,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Sản xuất xã hội bao gồm những yếu tố nào?",
     "options": [
-      "Sản xuất vật chất; Sản xuất tinh thần; sản xuất ra chính bản thân con người.",
-      "Sản xuất vật chất; hoạt động chính trị xã hội; hoạt động thực nghiệm khoa học.",
-      "Sản xuất vật chất; Sản xuất tinh thần; hoạt động chính trị - xã hội.",
-      "Sản xuất con người; Sản xuất vật chất."
+      "Sản xuất vật chất; sản xuất tinh thần; sản xuất ra chính bản thân con người.",
+      "Sản xuất vật chất; hoạt động chính trị - xã hội; hoạt động thực nghiệm khoa học.",
+      "Sản xuất vật chất; sản xuất tinh thần; hoạt động chính trị - xã hội của con người.",
+      "Sản xuất vật chất; sản xuất bản thân con người; hoạt động thực nghiệm khoa học."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Sản xuất vật chất; Sản xuất tinh thần; sản xuất ra chính bản thân con người.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -73,10 +73,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Yếu tố nào quy định hành vi ứng xử đầu tiên và cũng là động lực thúc đẩy con người hoạt động trong suốt lịch sử của mình?",
     "options": [
-      "Mục tiêu, lý tưởng.",
-      "Khát vọng quyền lực về kinh tế, chính trị.",
-      "Nhu cầu và lợi ích.",
-      "Lý tưởng sống."
+      "Mục tiêu phấn đấu và lý tưởng của cá nhân.",
+      "Khát vọng quyền lực về kinh tế và chính trị.",
+      "Nhu cầu và lợi ích hiện thực của con người.",
+      "Lý tưởng sống và niềm tin đạo đức xã hội."
     ],
     "answer": 2,
     "explanation": "Đáp án đúng là C (Nhu cầu và lợi ích.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -95,10 +95,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Phương thức sản xuất là gì?",
     "options": [
-      "Là cách thức mà con người tiến hành sản xuất trong từng giai đoạn lịch sử nhất định.",
-      "Là năng lực chinh phục tự nhiên của con người.",
-      "Là điều kiện vật chất cần thiết để tổ chức sản xuất.",
-      "Là sự kết hợp giữa người lao động và tư liệu sản xuất."
+      "Là cách thức con người tiến hành sản xuất trong từng giai đoạn lịch sử nhất định.",
+      "Là năng lực thực tiễn nhằm cải biến và chinh phục giới tự nhiên của con người.",
+      "Là tổng thể điều kiện vật chất và công cụ cần thiết để tổ chức sản xuất xã hội.",
+      "Là sự kết hợp giữa người lao động với tư liệu sản xuất tạo ra sức sản xuất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Là cách thức mà con người tiến hành sản xuất trong từng giai đoạn lịch sử nhất định.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -205,10 +205,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Quy luật nào giữ vai trò quyết định đối với sự vận động, phát triển của xã hội?",
     "options": [
-      "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.",
-      "Quy luật cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
-      "Quy luật tồn tại xã hội quyết định ý thức xã hội.",
-      "Quy luật đấu tranh giai cấp."
+      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
+      "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng.",
+      "Quy luật về vai trò quyết định của tồn tại xã hội đối với toàn bộ ý thức xã hội.",
+      "Quy luật đấu tranh giai cấp và thay thế các chế độ chính trị trong lịch sử xã hội."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.). TTXH gồm 3 yếu tố: PTSX (quan trọng, quyết định nhất), Điều kiện tự nhiên và Dân số. YTXH thống nhất biện chứng với ý thức cá nhân; Ý thức chính trị tác động trực tiếp nhất tới kinh tế. YTXH có 5 biểu hiện độc lập tương đối (nổi bật: có thể VƯỢT TRƯỚC TTXH; tác động tích cực khi phù hợp với TTXH).",
@@ -250,9 +250,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Chọn đáp án đúng nhất về sở hữu tư nhân tư liệu sản xuất.",
     "options": [
       "Tư liệu sản xuất nằm trong tay thiểu số người trong xã hội.",
-      "Tư liệu sản xuất nằm trong tay giai cấp địa chủ",
-      "Tư liệu sản xuất nằm trong tay giai cấp tư sản",
-      "Tư liệu sản xuất nằm trong tay giai cấp chủ nô"
+      "Tư liệu sản xuất chỉ thuộc về giai cấp địa chủ phong kiến.",
+      "Tư liệu sản xuất chỉ thuộc về giai cấp tư sản công nghiệp.",
+      "Tư liệu sản xuất chỉ thuộc về giai cấp chủ nô thời cổ đại."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Tư liệu sản xuất nằm trong tay thiểu số người trong xã hội.). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -337,7 +337,7 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Quan hệ nào nói lên cách thức và quy mô của cải vật chất mà các tập đoàn người được hưởng?",
     "options": [
-      "Quan hệ sản xuất",
+      "Quan hệ sản xuất vật chất nói chung",
       "Quan hệ sở hữu tư liệu sản xuất",
       "Quan hệ phân phối sản phẩm xã hội",
       "Quan hệ tổ chức, quản lý sản xuất"
@@ -381,10 +381,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Kiến trúc thượng tầng của xã hội bao gồm yếu tố nào?",
     "options": [
-      "Toàn bộ những quan điểm, tư tưởng và những thiết chế xã hội tương ứng được hình thành trên cơ sở hạ tầng nhất định.",
-      "Toàn bộ các tư tưởng xã hội và các tổ chức tương ứng.",
-      "Toàn bộ ý thức xã hội.",
-      "Toàn bộ các quan hệ xã hội được hình thành trong quá trình lao động và hoạt động thực tiễn của con người."
+      "Toàn bộ những quan điểm, tư tưởng xã hội cùng các thiết chế tương ứng hình thành trên cơ sở hạ tầng nhất định.",
+      "Toàn bộ các tư tưởng xã hội và các tổ chức tự phát hình thành độc lập hoàn toàn với cơ sở kinh tế hiện có.",
+      "Toàn bộ các hình thái ý thức xã hội và tâm lý xã hội tồn tại tách rời khỏi các thiết chế tổ chức tương ứng.",
+      "Toàn bộ các quan hệ xã hội được hình thành trực tiếp trong quá trình lao động và hoạt động thực tiễn xã hội."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Toàn bộ những quan điểm, tư tưởng và những thiết chế xã hội tương ứng được hình thành trên cơ sở hạ tầng nhất định.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -447,10 +447,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Tiến trình phát triển các hình thái kinh tế - xã hội nói chung của xã hội loài người đã và đang lần lượt trải qua các hình thái kinh tế - xã hội nào?",
     "options": [
-      "Nguyên thủy, nô lệ, phong kiến, tư sản",
-      "Nô lệ, phong kiến, tư sản và xã hội chủ nghĩa,",
-      "Công xã nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa",
-      "Nguyên thủy, Á châu, cổ đại, phong kiến và tư sản hiện đại."
+      "Công xã nguyên thủy, chiếm hữu nô lệ, phong kiến và tư bản chủ nghĩa hiện đại.",
+      "Chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, hậu công nghiệp, xã hội chủ nghĩa.",
+      "Công xã nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa.",
+      "Công xã nguyên thủy, phương thức sản xuất Á châu, cổ đại, phong kiến và tư sản hiện đại."
     ],
     "answer": 2,
     "explanation": "Đáp án đúng là C (Công xã nguyên thủy, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa). Học thuyết Hình thái KT–XH là trọng tâm CNDVLS, cấu trúc gồm 3 yếu tố: LLSX – QHSX – KTTT, tiến hóa qua 5 HTKTXH nhờ mâu thuẫn LLSX–QHSX. Tiến trình lịch sử – tự nhiên thống nhất Lôgic & Lịch sử nên bao hàm cả phát triển tuần tự lẫn phát triển 'bỏ qua'.",
@@ -469,10 +469,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Chọn câu trả lời đúng nhất theo quan điểm duy vật lịch sử.",
     "options": [
-      "Có thể tự do lựa chọn những quan hệ sản xuất nhất định trong phạm vi tính tất yếu của trình độ phát triển của lực lượng sản xuất.",
-      "Không thể tự do lựa chọn những quan hệ sản xuất cho mình được.",
-      "Có thể tự do lựa chọn nhưng không tùy ý lựa chọn cho mình những quan hệ sản xuất nhất định.",
-      "Có thể tự do tùy ý lựa chọn cho mình những quan hệ sản xuất nhất định."
+      "Con người được tự do lựa chọn quan hệ sản xuất trong phạm vi tính tất yếu do trình độ lực lượng sản xuất quy định.",
+      "Con người hoàn toàn bị động, không thể tự do lựa chọn hay cải biến những quan hệ sản xuất vốn có trong lịch sử.",
+      "Con người có thể tự do lựa chọn nhưng không tùy ý mà phải tuân theo khuôn mẫu pháp luật do nhà nước ban hành.",
+      "Con người có thể tự do tùy ý lựa chọn bất kỳ quan hệ sản xuất tiên tiến nào mà không cần phụ thuộc lực lượng sản xuất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Có thể tự do lựa chọn những quan hệ sản xuất nhất định trong phạm vi tính tất yếu của trình độ phát triển của lực lượng sản xuất.). Quy luật QHSX phù hợp với trình độ phát triển của LLSX là quy luật cơ bản, quyết định nhất của lịch sử xã hội. Muốn phát triển kinh tế phải bắt đầu từ phát triển LLSX; con người chỉ tự do chọn QHSX trong phạm vi tất yếu của LLSX. Việt Nam xây dựng kinh tế nhiều thành phần vì LLSX còn ở nhiều trình độ khác nhau.",
@@ -491,10 +491,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Cơ sở hạ tầng của một xã hội gồm những yếu tố nào?",
     "options": [
-      "Quan hệ sản xuất thống trị; Quan hệ sản xuất tàn dư; Quan hệ sản xuất mầm mống của xã hội tương lai.",
-      "Quan hệ sản xuất; Quan hệ tôn giáo; Quan hệ chính trị.",
-      "Quan hệ kinh tế; Quan hệ tôn giáo; Quan hệ chính trị; Quan hệ văn hóa.",
-      "Toàn bộ những quan hệ sản xuất thống trị."
+      "Quan hệ sản xuất thống trị; quan hệ sản xuất tàn dư; quan hệ sản xuất mầm mống của xã hội tương lai.",
+      "Quan hệ sản xuất vật chất; quan hệ tôn giáo tín ngưỡng; quan hệ chính trị - pháp quyền xã hội.",
+      "Quan hệ kinh tế hiện hành; quan hệ tôn giáo; quan hệ chính trị và các quan hệ văn hóa - tư tưởng.",
+      "Chỉ bao gồm toàn bộ những quan hệ sản xuất thống trị đang giữ vai trò chi phối nền kinh tế."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Quan hệ sản xuất thống trị; Quan hệ sản xuất tàn dư; Quan hệ sản xuất mầm mống của xã hội tương lai.). CSHT gồm QHSX thống trị, tàn dư và mầm mống. KTTT gồm tư tưởng và thiết chế (Nhà nước mạnh nhất, Pháp luật/Chính trị quan hệ trực tiếp nhất với CSHT). CSHT quyết định KTTT; tuyệt đối kinh tế → Duy vật tầm thường; tuyệt đối chính trị → Duy tâm duy ý chí; Đổi mới kết hợp kinh tế và chính trị.",
@@ -513,10 +513,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Cấu trúc của kiến trúc thượng tầng?",
     "options": [
-      "Toàn bộ những quan điểm, tư tưởng và những thiết chế xã hội tương ứng được hình thành trên cơ sở hạ tầng nhất định.",
-      "Toàn bộ các tư tưởng xã hội và các tổ chức tương ứng.",
-      "Toàn bộ các quan hệ xã hội được hình thành trong quá trình lao động và hoạt động thực tiễn của con người.",
-      "Toàn bộ ý thức xã hội."
+      "Toàn bộ quan điểm, tư tưởng xã hội và thiết chế xã hội tương ứng hình thành trên cơ sở hạ tầng nhất định.",
+      "Toàn bộ các tư tưởng xã hội và các tổ chức chính trị tồn tại độc lập, không bị chi phối bởi cơ sở hạ tầng.",
+      "Toàn bộ các quan hệ xã hội được hình thành trong quá trình lao động sản xuất và hoạt động thực tiễn xã hội.",
+      "Toàn bộ các hình thái ý thức xã hội, tâm lý xã hội nhưng không bao gồm các thiết chế chính trị - pháp lý."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Toàn bộ những quan điểm, tư tưởng và những thiết chế xã hội tương ứng được hình thành trên cơ sở hạ tầng nhất định.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -557,10 +557,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Bài học kinh nghiệm mà Đảng ta đã rút ra trong công cuộc đổi mới là gì?",
     "options": [
-      "Kết hợp đổi mới kinh tế và đổi mới chính trị.",
-      "Đổi mới kinh tế trước, đổi mới chính trị sau..",
+      "Kết hợp đổi mới kinh tế với đổi mới chính trị.",
+      "Đổi mới kinh tế trước, đổi mới chính trị sau.",
       "Đổi mới chính trị trước, đổi mới kinh tế sau.",
-      "Chỉ cần đổi mới chính trị."
+      "Chỉ tập trung đổi mới hệ thống chính trị."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Kết hợp đổi mới kinh tế và đổi mới chính trị.). CSHT gồm QHSX thống trị, tàn dư và mầm mống. KTTT gồm tư tưởng và thiết chế (Nhà nước mạnh nhất, Pháp luật/Chính trị quan hệ trực tiếp nhất với CSHT). CSHT quyết định KTTT; tuyệt đối kinh tế → Duy vật tầm thường; tuyệt đối chính trị → Duy tâm duy ý chí; Đổi mới kết hợp kinh tế và chính trị.",
@@ -579,10 +579,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Cấu trúc của một hình thái kinh tế - xã hội bao gồm các yếu tố cơ bản nào?",
     "options": [
-      "Lực lượng sản xuất; Quan hệ sản xuất; Kiến trúc thượng tầng.",
-      "Tồn tại xã hội; Ý thức xã hội; Các giai cấp trong xã hội.",
-      "Cơ sở hạ tầng; Kiến trúc thượng tầng.",
-      "Lực lượng sản xuất; Quan hệ sản xuất."
+      "Lực lượng sản xuất; quan hệ sản xuất; kiến trúc thượng tầng.",
+      "Tồn tại xã hội; ý thức xã hội; các giai cấp cơ bản trong xã hội.",
+      "Chỉ gồm hai yếu tố là cơ sở hạ tầng và kiến trúc thượng tầng.",
+      "Chỉ gồm hai yếu tố là lực lượng sản xuất và quan hệ sản xuất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Lực lượng sản xuất; Quan hệ sản xuất; Kiến trúc thượng tầng.). TTXH gồm 3 yếu tố: PTSX (quan trọng, quyết định nhất), Điều kiện tự nhiên và Dân số. YTXH thống nhất biện chứng với ý thức cá nhân; Ý thức chính trị tác động trực tiếp nhất tới kinh tế. YTXH có 5 biểu hiện độc lập tương đối (nổi bật: có thể VƯỢT TRƯỚC TTXH; tác động tích cực khi phù hợp với TTXH).",
@@ -602,9 +602,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Nguồn gốc kinh tế của sự vận động và phát triển các hình thái kinh tế - xã hội là gì?",
     "options": [
       "Mâu thuẫn giữa lực lượng sản xuất với quan hệ sản xuất.",
-      "Mâu thuẫn giai cấp trong xã hội có giai cấp.",
-      "Ý muốn của các vĩ nhân, lãnh tụ.",
-      "Sự tăng lên không ngừng của năng suất lao động."
+      "Mâu thuẫn đối kháng giữa các giai cấp trong xã hội có giai cấp.",
+      "Ý muốn chủ quan và tài năng của các vĩ nhân, lãnh tụ lịch sử.",
+      "Sự tăng lên không ngừng của năng suất lao động trong sản xuất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Mâu thuẫn giữa lực lượng sản xuất với quan hệ sản xuất.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -623,9 +623,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Các thiết chế như Nhà nước, Đảng, Giáo hội... là yếu tố thuộc phạm trù nào?",
     "options": [
-      "Tồn tại xã hội",
-      "Ý thức xã hội",
-      "Cơ sở hạ tầng",
+      "Tồn tại xã hội khách quan",
+      "Hình thái ý thức xã hội",
+      "Cơ sở hạ tầng kinh tế",
       "Kiến trúc thượng tầng"
     ],
     "answer": 3,
@@ -689,10 +689,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Tuyệt đối hóa chính trị, hạ thấp hoặc phủ nhận vai trò của kinh tế sẽ dẫn đến sai lầm gì?",
     "options": [
-      "Duy tâm, duy ý chí, chủ quan",
-      "Duy cảm, cảm tính, nóng vội",
-      "Nóng vội, đốt cháy giai đoạn, cảm tính",
-      "Xa rời thực tế"
+      "Chủ nghĩa duy tâm, chủ quan, duy ý chí",
+      "Chủ nghĩa duy cảm, cảm tính, nóng vội",
+      "Chủ nghĩa duy vật tầm thường, thụ động",
+      "Chủ nghĩa kinh tế, sùng bái tự phát"
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Duy tâm, duy ý chí, chủ quan). CSHT gồm QHSX thống trị, tàn dư và mầm mống. KTTT gồm tư tưởng và thiết chế (Nhà nước mạnh nhất, Pháp luật/Chính trị quan hệ trực tiếp nhất với CSHT). CSHT quyết định KTTT; tuyệt đối kinh tế → Duy vật tầm thường; tuyệt đối chính trị → Duy tâm duy ý chí; Đổi mới kết hợp kinh tế và chính trị.",
@@ -711,10 +711,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Chọn phương án đúng về sự thống nhất giữa logic và lịch sử trong tiến trình lịch sử - tự nhiên của loài người.",
     "options": [
-      "Bao hàm cả sự phát triển tuần tự và sự phát triển “bỏ qua”",
-      "Phát triển tuần tự",
-      "Phát triển bỏ qua",
-      "Sự phát triển đa dạng, phong phú"
+      "Bao hàm cả sự phát triển tuần tự lẫn sự phát triển “bỏ qua” trong lịch sử.",
+      "Chỉ tuân theo con đường phát triển tuần tự qua mọi hình thái kinh tế.",
+      "Chỉ diễn ra theo con đường phát triển “bỏ qua” các giai đoạn lịch sử.",
+      "Diễn ra hoàn toàn ngẫu nhiên, đa dạng theo ý muốn từng dân tộc."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Bao hàm cả sự phát triển tuần tự và sự phát triển “bỏ qua”). Học thuyết Hình thái KT–XH là trọng tâm CNDVLS, cấu trúc gồm 3 yếu tố: LLSX – QHSX – KTTT, tiến hóa qua 5 HTKTXH nhờ mâu thuẫn LLSX–QHSX. Tiến trình lịch sử – tự nhiên thống nhất Lôgic & Lịch sử nên bao hàm cả phát triển tuần tự lẫn phát triển 'bỏ qua'.",
@@ -734,9 +734,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Chọn đáp án sai về lý luận giai cấp của C.Mác.",
     "options": [
       "Sự tồn tại của các giai cấp chỉ gắn với những giai đoạn phát triển lịch sử nhất định của sản xuất.",
-      "Đấu tranh giai cấp tất yếu dẫn đến chuyên chính vô sản.",
-      "Bản thân nền chuyên chính vô sản chỉ là bước quá độ tiến tới thủ tiêu mọi giai cấp và tiến tới xã hội không có giai cấp.",
-      "Phạm trù giai cấp là phạm trù vĩnh viễn."
+      "Cuộc đấu tranh giai cấp trong xã hội tư bản tất yếu dẫn đến việc thiết lập nền chuyên chính vô sản.",
+      "Nền chuyên chính vô sản chỉ là bước quá độ tiến tới thủ tiêu mọi giai cấp, xây dựng xã hội không giai cấp.",
+      "Giai cấp là phạm trù xã hội mang tính vĩnh viễn, luôn tồn tại gắn liền với toàn bộ lịch sử loài người."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Phạm trù giai cấp là phạm trù vĩnh viễn.). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -799,10 +799,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Giai cấp chỉ mất đi khi nào?",
     "options": [
-      "Chế độ tư hữu về tư liệu sản xuất hoàn toàn bị xóa bỏ",
-      "Sự khác biệt về kinh tế không còn",
-      "Sự khác biệt về hưởng thụ của cải mất đi",
-      "Sự khác biệt trong vai trò của họ đối với sản xuất không còn"
+      "Chế độ tư hữu về tư liệu sản xuất hoàn toàn bị xóa bỏ.",
+      "Sự khác biệt về thu nhập kinh tế giữa các cá nhân giảm đi.",
+      "Sự chênh lệch về mức hưởng thụ của cải vật chất được thu hẹp.",
+      "Sự khác biệt về phân công kỹ thuật trong sản xuất không còn."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Chế độ tư hữu về tư liệu sản xuất hoàn toàn bị xóa bỏ). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -821,10 +821,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Khi nào giai cấp thống trị trở thành lực lượng kìm hãm sự phát triển của xã hội và dân tộc?",
     "options": [
-      "Giai cấp thống trị đã trở thành lỗi thời, phản động. (1)",
-      "Lợi ích của giai cấp thống trị mâu thuẫn gay gắt với lợi ích dân tộc (2)",
-      "Khi giai cấp thống trị từ bỏ lợi ích dân tộc để bảo vệ lợi ích giai cấp (3)",
-      "Tất cả (1), (2), (3)"
+      "Khi giai cấp thống trị đã trở thành lực lượng lỗi thời, phản động (1).",
+      "Khi lợi ích giai cấp thống trị mâu thuẫn gay gắt với lợi ích dân tộc (2).",
+      "Khi giai cấp thống trị từ bỏ lợi ích dân tộc để bảo vệ lợi ích giai cấp (3).",
+      "Tất cả các trường hợp (1), (2) và (3) nêu trên đều dẫn đến hậu quả đó."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Tất cả (1), (2), (3)). 4 hình thức cộng đồng người theo trình tự lịch sử: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc. Dân tộc có 5 đặc trưng (Lãnh thổ, Ngôn ngữ, Kinh tế, Văn hóa–tâm lý, Nhà nước–pháp luật — KHÔNG đòi hỏi chung tín ngưỡng). Việt Nam hình thành dân tộc sớm gắn dựng nước & giữ nước. Giai cấp có trước và quyết định dân tộc.",
@@ -843,10 +843,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chọn đáp án sai về đấu tranh giai cấp.",
     "options": [
-      "Đấu tranh giai cấp là hiện tượng vĩnh viễn trong lịch sử.",
-      "Đấu tranh giai cấp không phải là hiện tượng vĩnh viễn trong lịch sử.",
-      "Đấu tranh giai cấp là cuộc đấu tranh của quần chúng lao động bị áp bức, chống lại giai cấp áp bức.",
-      "Đấu tranh giai cấp mà một động lực để phát triển xã hội có đối kháng giai cấp."
+      "Đấu tranh giai cấp là hiện tượng xã hội mang tính vĩnh viễn trong toàn bộ lịch sử.",
+      "Đấu tranh giai cấp chỉ là hiện tượng lịch sử, không tồn tại vĩnh viễn trong xã hội.",
+      "Đấu tranh giai cấp là cuộc đấu tranh của quần chúng bị áp bức chống giai cấp áp bức.",
+      "Đấu tranh giai cấp là một động lực trực tiếp phát triển xã hội có đối kháng giai cấp."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Đấu tranh giai cấp là hiện tượng vĩnh viễn trong lịch sử.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -887,10 +887,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Tính đặc thù của sự hình thành dân tộc Việt Nam là gì?",
     "options": [
-      "Hình thành sớm, gắn liền với nhu cầu dựng nước và giữ nước",
-      "Xuất hiện cùng với chế chế độ tư hữu tư nhân về tư liệu sản xuất",
-      "Xuất hiện do nhu cầu liên kết chống xâm lược",
-      "Xuất hiện do nhu cầu lao động sản xuất"
+      "Hình thành rất sớm, gắn liền với nhu cầu dựng nước và giữ nước lâu dài.",
+      "Xuất hiện đồng thời với chế độ tư hữu tư nhân về tư liệu sản xuất.",
+      "Chỉ xuất hiện muộn về sau do nhu cầu liên kết chống giặc xâm lược.",
+      "Chỉ xuất hiện đơn thuần do nhu cầu hợp tác trong lao động sản xuất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Hình thành sớm, gắn liền với nhu cầu dựng nước và giữ nước). 4 hình thức cộng đồng người theo trình tự lịch sử: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc. Dân tộc có 5 đặc trưng (Lãnh thổ, Ngôn ngữ, Kinh tế, Văn hóa–tâm lý, Nhà nước–pháp luật — KHÔNG đòi hỏi chung tín ngưỡng). Việt Nam hình thành dân tộc sớm gắn dựng nước & giữ nước. Giai cấp có trước và quyết định dân tộc.",
@@ -909,10 +909,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Nội dung nào không phải bản chất của nhà nước?",
     "options": [
-      "Nhà nước là một tổ chức chính trị của giai cấp thống trị về kinh tế",
-      "Nhà nước bảo vệ trật tự xã hội",
-      "Nhà nước là công cụ đàn áp sự phản kháng của giai cấp khác",
-      "Kiến tạo xã hội"
+      "Nhà nước là tổ chức chính trị của giai cấp thống trị về kinh tế.",
+      "Nhà nước bảo vệ trật tự hiện hành phù hợp với giai cấp cầm quyền.",
+      "Nhà nước là công cụ đàn áp sự phản kháng của các giai cấp khác.",
+      "Nhà nước là cơ quan phi giai cấp có chức năng kiến tạo xã hội."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Kiến tạo xã hội). Nhà nước có nguồn gốc sâu xa từ LLSX → tư hữu, bản chất giai cấp thống trị về kinh tế, gồm 3 đặc trưng (quản lý lãnh thổ, bộ máy cưỡng chế chuyên nghiệp, thuế khóa), 2 chức năng (thống trị chính trị & xã hội) và 4 kiểu lịch sử. Cách mạng xã hội có bản chất thay đổi căn bản về chất một HTKTXH.",
@@ -1042,9 +1042,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Trong xã hội có giai cấp, bên cạnh các giai cấp cơ bản còn tồn tại một tầng lớp xã hội có vai trò quan trọng trong tất cả mọi lĩnh vực của đời sống xã hội, đó là tầng lớp nào?",
     "options": [
       "Tầng lớp dân nghèo thành thị",
-      "Tầng lớp trí thức",
-      "Tầng lớp doanh nhân",
-      "Tầng lớp tu sĩ"
+      "Tầng lớp trí thức trong xã hội",
+      "Tầng lớp doanh nhân thành thị",
+      "Tầng lớp tu sĩ các tôn giáo"
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Tầng lớp trí thức). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -1063,10 +1063,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Nội dung trọng tâm của chủ nghĩa duy vật lịch sử là gì?",
     "options": [
-      "Học thuyết hình thái kinh tế - xã hội",
-      "Lý luận về biện chứng giữa lực lượng sản xuất và quan hệ sản xuất",
-      "Lý luận về đấu tranh giai cấp",
-      "Lý luận về cách mạng xã hội"
+      "Học thuyết hình thái kinh tế - xã hội của C.Mác.",
+      "Lý luận về lực lượng sản xuất và quan hệ sản xuất.",
+      "Lý luận về nguồn gốc và vai trò đấu tranh giai cấp.",
+      "Lý luận về bản chất và động lực cách mạng xã hội."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Học thuyết hình thái kinh tế - xã hội). Nhà nước có nguồn gốc sâu xa từ LLSX → tư hữu, bản chất giai cấp thống trị về kinh tế, gồm 3 đặc trưng (quản lý lãnh thổ, bộ máy cưỡng chế chuyên nghiệp, thuế khóa), 2 chức năng (thống trị chính trị & xã hội) và 4 kiểu lịch sử. Cách mạng xã hội có bản chất thay đổi căn bản về chất một HTKTXH.",
@@ -1109,8 +1109,8 @@ window.TRIET_QUESTIONS_CH3 = [
     "options": [
       "Vĩ nhân",
       "Lãnh tụ",
-      "Quần chúng nhân dân",
-      "Cá nhân kiệt xuất"
+      "Nhân dân",
+      "Danh nhân"
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Lãnh tụ). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1129,10 +1129,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Ph.Ăngghen đã có dự báo gì về sự phát triển của lực lượng sản xuất trong tương lai?",
     "options": [
-      "Trí tuệ nhân tạo sẽ thay thế con người.",
+      "Trí tuệ nhân tạo sẽ thay thế hoàn toàn vai trò của con người.",
       "Khoa học kỹ thuật sẽ trở thành lực lượng sản xuất trực tiếp.",
-      "Máy móc sẽ thay thế lao động thủ công của con người.",
-      "Khoa học sẽ thay thế các khí quan của con người bằng những máy móc, thiết bị siêu việt."
+      "Máy móc tự động sẽ xóa bỏ hoàn toàn vai trò lao động con người.",
+      "Khoa học sẽ thay thế toàn bộ khí quan con người bằng máy móc."
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Khoa học kỹ thuật sẽ trở thành lực lượng sản xuất trực tiếp.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1151,10 +1151,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Yếu tố nào là điều kiện tiên quyết, cần thiết và chủ yếu quyết định sự hình thành và phát triển của con người cả về phương diện sinh học lẫn phương diện xã hội?",
     "options": [
-      "Lao động",
-      "Ngôn ngữ",
-      "Thế giới khách quan",
-      "Bộ óc"
+      "Hoạt động lao động sản xuất",
+      "Hệ thống ngôn ngữ giao tiếp",
+      "Môi trường thế giới khách quan",
+      "Sự phát triển tự thân của bộ óc"
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Lao động). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1193,9 +1193,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Muốn nhận thức bản chất con người nói chung, cần phải thông qua yếu tố nào?",
     "options": [
-      "Cách ứng xử của con người trong xã hội",
-      "Phẩm chất và năng lực của con người",
-      "Ngôn ngữ và hành động",
+      "Cách ứng xử của con người trong xã hội.",
+      "Phẩm chất đạo đức và năng lực cá nhân.",
+      "Hệ thống ngôn ngữ và hành động cá nhân.",
       "Các quan hệ hiện thực của con người."
     ],
     "answer": 3,
@@ -1215,10 +1215,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Con người khác biệt với con vật ngay từ khi con người bắt đầu sản xuất ra cái gì?",
     "options": [
-      "Những của cải vật chất.",
+      "Những của cải trao đổi hàng hóa.",
       "Những tư liệu sinh hoạt của mình.",
-      "Những máy móc hiện đại.",
-      "Những công nghệ mới."
+      "Những máy móc công nghiệp hiện đại.",
+      "Những quy trình công nghệ sản xuất."
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Những tư liệu sinh hoạt của mình.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1237,10 +1237,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Khái niệm con người theo quan điểm của triết học Mác – Lênin?",
     "options": [
-      "Là sản phẩm của sự phát triển lâu dài của giới tự nhiên.",
-      "Là sản phẩm lịch sử xã hội loài người và của chính bản thân con người.",
-      "Vừa là sản phẩm của sự phát triển lâu dài của giới tự nhiên vừa là sản phẩm của lịch sử xã hội loài người.",
-      "Là kết quả của sự tiến hóa."
+      "Chỉ là sản phẩm thuần túy của quá trình tiến hóa sinh học lâu dài trong giới tự nhiên.",
+      "Chỉ là sản phẩm của lịch sử xã hội loài người, tách rời khỏi mọi quy luật giới tự nhiên.",
+      "Vừa là sản phẩm phát triển lâu dài của giới tự nhiên vừa là sản phẩm của lịch sử xã hội.",
+      "Là kết quả tiến hóa tự phát của tự nhiên và chịu sự sắp đặt bởi một lực lượng siêu nhiên."
     ],
     "answer": 2,
     "explanation": "Đáp án đúng là C (Vừa là sản phẩm của sự phát triển lâu dài của giới tự nhiên vừa là sản phẩm của lịch sử xã hội loài người.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1260,9 +1260,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Hoạt động lịch sử đầu tiên khiến con người tách khỏi động vật khác là gì?",
     "options": [
       "Hoạt động chế tạo công cụ lao động",
-      "Hoạt động tôn giáo",
-      "Hoạt động tín ngưỡng",
-      "Hoạt động văn hóa"
+      "Hoạt động tín ngưỡng tôn giáo",
+      "Hoạt động thờ cúng tâm linh sơ khai",
+      "Hoạt động sáng tạo văn hóa nghệ thuật"
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Hoạt động chế tạo công cụ lao động). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1281,10 +1281,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chọn đáp án sai về mối quan hệ giữa cá nhân và xã hội.",
     "options": [
-      "Cá nhân và xã hội không tách rời nhau",
-      "Con người là một thực thể xã hội mang tính cá nhân",
-      "Mỗi con người đều sinh ra, lớn lên trong một cộng đồng quốc gia, dân tộc xác định.",
-      "Cá nhân không mang tính nhân loại."
+      "Cá nhân và xã hội luôn gắn bó chặt chẽ, không thể tách rời nhau.",
+      "Con người là thực thể xã hội mang tính cá nhân cụ thể, lịch sử.",
+      "Mỗi cá nhân đều sinh ra, lớn lên trong cộng đồng dân tộc xác định.",
+      "Cá nhân chỉ mang bản sắc riêng biệt, hoàn toàn không mang tính nhân loại."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Cá nhân không mang tính nhân loại.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1303,10 +1303,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Chọn đáp án đúng về mối quan hệ giữa lãnh tụ và quần chúng nhân dân.",
     "options": [
-      "Đó là mối quan hệ thống nhất, biện chứng.",
-      "Đó là mối quan hệ một chiều, chủ yếu là lãnh tụ tác động đến quần chúng nhân dân.",
-      "Đó là mối quan hệ gắn bó chặt chẽ.",
-      "Đó là mối quan hệ thống nhất, trong đó lãnh tụ đóng vai trò quyết định."
+      "Đó là mối quan hệ thống nhất biện chứng, tác động qua lại lẫn nhau.",
+      "Đó là mối quan hệ một chiều, chủ yếu lãnh tụ chi phối quần chúng.",
+      "Đó là mối quan hệ ngẫu nhiên, lãnh tụ đứng tách biệt khỏi quần chúng.",
+      "Đó là mối quan hệ thống nhất, trong đó lãnh tụ giữ vai trò quyết định."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Đó là mối quan hệ thống nhất, biện chứng.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1325,10 +1325,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Cá nhân là một hiện tượng có tính chất lịch sử, được hiểu theo nghĩa nào?",
     "options": [
-      "Cá nhân là sản phẩm của toàn bộ tiến trình lịch sử",
-      "Cá nhân là chủ thể sáng tạo lịch sử",
-      "Các thời đại lịch sử khác nhau thì có các kiểu cá nhân khác nhau",
-      "Cá nhân sáng tạo ra xã hội"
+      "Cá nhân là sản phẩm bất biến của toàn bộ tiến trình lịch sử.",
+      "Mỗi cá nhân riêng lẻ đều là chủ thể tối cao sáng tạo lịch sử.",
+      "Các thời đại lịch sử khác nhau thì có kiểu cá nhân khác nhau.",
+      "Ý chí và hành động của từng cá nhân đơn lẻ sáng tạo ra xã hội."
     ],
     "answer": 2,
     "explanation": "Đáp án đúng là C (Các thời đại lịch sử khác nhau thì có các kiểu cá nhân khác nhau). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1412,10 +1412,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Bản chất chế độ sở hữu xã hội chủ nghĩa?",
     "options": [
-      "Đa hình thức sở hữu",
+      "Chế độ đa hình thức sở hữu tự do",
       "Chế độ công hữu về tư liệu sản xuất",
-      "Sở hữu hỗn hợp",
-      "Chế độ sở hữu tư nhân"
+      "Chế độ sở hữu hỗn hợp nhiều thành phần",
+      "Chế độ tư hữu về tư liệu sản xuất"
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Chế độ công hữu về tư liệu sản xuất). Điểm xuất phát CNDVLS là con người hiện thực với động lực Nhu cầu & Lợi ích. Sản xuất xã hội gồm: SX vật chất (cơ sở tồn tại xã hội), SX tinh thần, SX con người. PTSX = LLSX (Người lao động quyết định & sáng tạo; TLSX gồm Đối tượng LĐ & Tư liệu LĐ với Công cụ LĐ là trung gian năng động; Khoa học thành LLSX trực tiếp) + QHSX (Sở hữu quyết định – Quản lý – Phân phối).",
@@ -1435,9 +1435,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Điều kiện và tiền đề để giải phóng triệt để con người?",
     "options": [
       "Xóa bỏ chế độ tư hữu tư nhân về tư liệu sản xuất.",
-      "Xóa bỏ phân biệt giàu nghèo.",
-      "Lật đổ giai cấp thống trị.",
-      "Xóa bỏ phân biệt sắc tộc, tôn giáo."
+      "Xóa bỏ sự chênh lệch thu nhập giàu nghèo trong xã hội.",
+      "Lật đổ bộ máy cai trị của một giai cấp thống trị cũ.",
+      "Xóa bỏ mọi sự phân biệt về sắc tộc, chủng tộc, tôn giáo."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Xóa bỏ chế độ tư hữu tư nhân về tư liệu sản xuất.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1457,9 +1457,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Chọn đáp án đúng điền vào dấu [...]: “Sự phát triển tự do của mỗi người là điều kiện cho phát triển tự do của [...]”.",
     "options": [
       "Tất cả mọi người",
-      "Nhân loại",
-      "Giai cấp",
-      "Cộng đồng"
+      "Toàn thể nhân loại",
+      "Giai cấp vô sản",
+      "Cộng đồng dân tộc"
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Tất cả mọi người). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1478,10 +1478,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Khái niệm quần chúng nhân dân được xác định bởi nội dung nào?",
     "options": [
-      "Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần",
-      "Toàn bộ dân cư trong một vùng lãnh thổ",
-      "Là giai cấp tiến bộ của xã hội",
-      "Là một tập đoàn người có cùng lợi ích căn bản"
+      "Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần.",
+      "Toàn bộ dân cư sinh sống ổn định trong phạm vi một vùng lãnh thổ quốc gia.",
+      "Chỉ riêng một giai cấp tiến bộ nhất đại diện cho phương thức sản xuất mới.",
+      "Mọi tập đoàn người có chung lợi ích cục bộ trong một thời kỳ nhất định."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1500,10 +1500,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "C.Mác viết: “Tôi coi sự phát triển của những hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên”, theo nghĩa nào?",
     "options": [
-      "Sự phát triển của các hình thái kinh tế - xã hội ngoài tuân theo các quy luật chung còn bị chi phối bởi điều kiện lịch sử cụ thể của mỗi quốc gia dân tộc.",
-      "Sự phát triển của các hình thái kinh tế - xã hội cũng giống như sự phát triển của tự nhiên không phụ thuộc vào nhân tố chủ quan của con người.",
-      "Sự phát triển của các hình thái kinh tế - xã hội tuân theo quy luật xã hội.",
-      "Sự phát triển của các hình thái kinh tế - xã hội tuân theo các quy luật chung."
+      "Sự phát triển các hình thái kinh tế - xã hội vừa tuân theo quy luật chung vừa chịu sự chi phối của điều kiện lịch sử cụ thể mỗi dân tộc.",
+      "Sự phát triển các hình thái kinh tế - xã hội diễn ra thuần túy như giới tự nhiên, hoàn toàn không phụ thuộc nhân tố chủ quan của con người.",
+      "Sự phát triển các hình thái kinh tế - xã hội chỉ tuân theo các quy luật xã hội đặc thù, tách rời hoàn toàn tính tất yếu khách quan chung.",
+      "Sự phát triển các hình thái kinh tế - xã hội chỉ tuân theo quy luật chung một cách đồng loạt, bỏ qua điều kiện cụ thể của từng quốc gia."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Sự phát triển của các hình thái kinh tế - xã hội ngoài tuân theo các quy luật chung còn bị chi phối bởi điều kiện lịch sử cụ thể của mỗi quốc gia dân tộc.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1522,10 +1522,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Quy luật xã hội nào giữ vai trò quyết định đối với sự vận động, phát triển của xã hội?",
     "options": [
-      "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.",
-      "Quy luật cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
-      "Quy luật tồn tại xã hội quyết định ý thức xã hội.",
-      "Quy luật đấu tranh giai cấp."
+      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
+      "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng xã hội.",
+      "Quy luật về vai trò quyết định của tồn tại xã hội đối với các hình thái ý thức xã hội.",
+      "Quy luật đấu tranh giai cấp trong các xã hội có phân chia giai cấp đối kháng."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.). TTXH gồm 3 yếu tố: PTSX (quan trọng, quyết định nhất), Điều kiện tự nhiên và Dân số. YTXH thống nhất biện chứng với ý thức cá nhân; Ý thức chính trị tác động trực tiếp nhất tới kinh tế. YTXH có 5 biểu hiện độc lập tương đối (nổi bật: có thể VƯỢT TRƯỚC TTXH; tác động tích cực khi phù hợp với TTXH).",
@@ -1544,10 +1544,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Theo quan điểm của Đảng Cộng sản Việt Nam, việc xây dựng con người Việt Nam đáp ứng yêu cầu phát triển hiện nay cần đảm bảo những đức tính nào?",
     "options": [
-      "Có tinh thần yêu nước, tự cường dân tộc, phấn đấu vì độc lập dân tộc và chủ nghĩa xã hội... (1)",
-      "Có ý thức tập thể, đoàn kết phấn đấu vì lợi ích chung. (2)",
-      "Thường xuyên học tập, nâng cao hiểu biết, trình độ chuyên môn, trình độ thẩm mỹ và thể lực. (3)",
-      "Tất cả (1), (2) và (3)"
+      "Có tinh thần yêu nước, tự cường, phấn đấu vì độc lập dân tộc và chủ nghĩa xã hội (1).",
+      "Có ý thức tập thể, đoàn kết, có lối sống lành mạnh và phấn đấu vì lợi ích chung (2).",
+      "Thường xuyên học tập, nâng cao hiểu biết, trình độ chuyên môn, thẩm mỹ và thể lực (3).",
+      "Bao gồm đầy đủ cả ba nhóm đức tính (1), (2) và (3) để phát triển con người toàn diện."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Tất cả (1), (2) và (3)). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1566,10 +1566,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Nguyên nhân trực tiếp của sự ra đời giai cấp trong xã hội?",
     "options": [
-      "Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất.",
-      "Do sự chênh lệch về khả năng giữa các tập đoàn người.",
-      "Do sự phân hóa giữa giàu và nghèo trong xã hội.",
-      "Do sự phát triển lực lượng sản xuất làm xuất hiện “của dư” tương đối."
+      "Do sự xuất hiện của chế độ tư hữu về tư liệu sản xuất.",
+      "Do sự chênh lệch năng lực tự nhiên giữa các tập đoàn người.",
+      "Do sự phân hóa giàu nghèo về tài sản tiêu dùng trong xã hội.",
+      "Do lực lượng sản xuất phát triển làm xuất hiện “của dư”."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất.). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -1589,9 +1589,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Nguyên nhân sâu xa của đấu tranh giai cấp trong xã hội?",
     "options": [
       "Do mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.",
-      "Do mâu thuẫn về lợi ích giữa các giai cấp trong xã hội.",
-      "Do nhân dân lao động bị áp bức bóc lột nặng nề.",
-      "Do sự khác biệt về địa vị của các giai cấp trong xã hội nên dẫn đến mâu thuẫn."
+      "Do mâu thuẫn trực tiếp về lợi ích giữa các giai cấp đối kháng.",
+      "Do nhân dân lao động bị áp bức và bóc lột nặng nề.",
+      "Do sự khác biệt địa vị xã hội dẫn tới xung đột giữa các giai cấp."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Do mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -1610,10 +1610,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Tại sao cuộc đấu tranh giai cấp của giai cấp vô sản là cuộc đấu tranh cuối cùng trong lịch sử xã hội có giai cấp?",
     "options": [
-      "Nó xóa bỏ tận gốc chế độ người bóc lột người, làm thay đổi căn bản sở hữu tư nhân bằng sở hữu xã hội.",
-      "Nhằm mục đích cuối cùng là thiết lập quyền thống trị của giai cấp vô sản.",
-      "Đó là đấu tranh gay go, quyết liệt nhất trong lịch sử.",
-      "Nó thực hiện chuyên chính vô sản."
+      "Vì xóa bỏ tận gốc chế độ người bóc lột người, thay thế sở hữu tư nhân bằng sở hữu xã hội.",
+      "Vì mục đích cuối cùng chỉ là thiết lập quyền thống trị vĩnh viễn cho giai cấp vô sản.",
+      "Vì đó là cuộc đấu tranh gay go, quyết liệt nhất trong toàn bộ lịch sử nhân loại.",
+      "Vì nó thiết lập chuyên chính vô sản nhằm duy trì mãi mãi sự đối kháng giai cấp."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Nó xóa bỏ tận gốc chế độ người bóc lột người, làm thay đổi căn bản sở hữu tư nhân bằng sở hữu xã hội.). Giai cấp là tập đoàn người to lớn khác nhau về địa vị KT–XH (định nghĩa Lênin), nguyên nhân trực tiếp ra đời do chế độ tư hữu TLSX. Giai cấp và đấu tranh giai cấp là phạm trù lịch sử (KHÔNG vĩnh viễn), mất đi khi xóa bỏ tư hữu. Đấu tranh giai cấp vô sản là cuộc đấu tranh cuối cùng nhằm xóa tận gốc bóc lột.",
@@ -1632,10 +1632,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chọn đáp án sai về đặc trưng chủ yếu của dân tộc.",
     "options": [
-      "Là cộng đồng người có thói quen và tín ngưỡng chung.",
-      "Là một cộng đồng người ổn định trên một vùng lãnh thổ nhất định.",
-      "Là một cộng đồng thống nhất về ngôn ngữ.",
-      "Là một cộng đồng thống nhất về kinh tế."
+      "Là một cộng đồng người có chung thói quen và tín ngưỡng.",
+      "Là một cộng đồng người ổn định trên một lãnh thổ nhất định.",
+      "Là một cộng đồng người thống nhất về ngôn ngữ giao tiếp chung.",
+      "Là một cộng đồng người có đời sống kinh tế gắn bó, thống nhất."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Là cộng đồng người có thói quen và tín ngưỡng chung.). 4 hình thức cộng đồng người theo trình tự lịch sử: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc. Dân tộc có 5 đặc trưng (Lãnh thổ, Ngôn ngữ, Kinh tế, Văn hóa–tâm lý, Nhà nước–pháp luật — KHÔNG đòi hỏi chung tín ngưỡng). Việt Nam hình thành dân tộc sớm gắn dựng nước & giữ nước. Giai cấp có trước và quyết định dân tộc.",
@@ -1654,10 +1654,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chọn đáp án sai về mối quan hệ giữa giai cấp-dân tộc-nhân loại.",
     "options": [
-      "Dân tộc có trước giai cấp.",
-      "Giai cấp có trước dân tộc.",
-      "Giai cấp quyết định dân tộc.",
-      "Giữa giai cấp - dân tộc - nhân loại có mối quan hệ biện chứng với nhau."
+      "Dân tộc xuất hiện trước giai cấp trong lịch sử xã hội.",
+      "Giai cấp xuất hiện trước dân tộc trong lịch sử xã hội.",
+      "Tính chất giai cấp quy định tính chất của dân tộc.",
+      "Giai cấp, dân tộc và nhân loại có quan hệ biện chứng."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Dân tộc có trước giai cấp.). 4 hình thức cộng đồng người theo trình tự lịch sử: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc. Dân tộc có 5 đặc trưng (Lãnh thổ, Ngôn ngữ, Kinh tế, Văn hóa–tâm lý, Nhà nước–pháp luật — KHÔNG đòi hỏi chung tín ngưỡng). Việt Nam hình thành dân tộc sớm gắn dựng nước & giữ nước. Giai cấp có trước và quyết định dân tộc.",
@@ -1698,10 +1698,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chọn đáp án sai. Đặc trưng cơ bản của Nhà nước là gì?",
     "options": [
-      "Có một bộ máy cai trị và bóc lột.",
-      "Quản lý dân cư trên một vùng lãnh thổ nhất định.",
-      "Có một hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế.",
-      "Có hệ thống thuế khóa để nuôi bộ máy chính quyền."
+      "Có một bộ máy chuyên cai trị và tiến hành bóc lột nhân dân.",
+      "Thực hiện quản lý dân cư trên một vùng lãnh thổ nhất định.",
+      "Có hệ thống cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế.",
+      "Có hệ thống thuế khóa bắt buộc để nuôi sống bộ máy chính quyền."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Có một bộ máy cai trị và bóc lột.). Nhà nước có nguồn gốc sâu xa từ LLSX → tư hữu, bản chất giai cấp thống trị về kinh tế, gồm 3 đặc trưng (quản lý lãnh thổ, bộ máy cưỡng chế chuyên nghiệp, thuế khóa), 2 chức năng (thống trị chính trị & xã hội) và 4 kiểu lịch sử. Cách mạng xã hội có bản chất thay đổi căn bản về chất một HTKTXH.",
@@ -1719,9 +1719,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Nhà nước có chức năng nào?",
     "options": [
       "Chức năng thống trị chính trị của giai cấp và chức năng xã hội.",
-      "Chức năng đàn áp và chức năng cải tạo xã hội.",
-      "Chức năng quản lý dân cư và chức năng đối ngoại.",
-      "Chức năng cải tạo xã hội cũ và xây dựng xã hội mới."
+      "Chức năng đàn áp bạo lực và chức năng cải tạo xã hội.",
+      "Chức năng quản lý dân cư và chức năng quan hệ đối ngoại.",
+      "Chức năng cải tạo xã hội cũ và chức năng xây dựng xã hội mới."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Chức năng thống trị chính trị của giai cấp và chức năng xã hội.). Nhà nước có nguồn gốc sâu xa từ LLSX → tư hữu, bản chất giai cấp thống trị về kinh tế, gồm 3 đặc trưng (quản lý lãnh thổ, bộ máy cưỡng chế chuyên nghiệp, thuế khóa), 2 chức năng (thống trị chính trị & xã hội) và 4 kiểu lịch sử. Cách mạng xã hội có bản chất thay đổi căn bản về chất một HTKTXH.",
@@ -1764,7 +1764,7 @@ window.TRIET_QUESTIONS_CH3 = [
     "options": [
       "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất.",
       "Mâu thuẫn giữa hai giai cấp đối kháng nhau về lợi ích.",
-      "Mâu thuẫn giữa giàu và nghèo.",
+      "Mâu thuẫn về mức sống giữa tầng lớp giàu và người nghèo.",
       "Mâu thuẫn giữa những người vô sản và những người hữu sản."
     ],
     "answer": 0,
@@ -1784,10 +1784,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Bản chất của cách mạng xã hội?",
     "options": [
-      "Sự thay đổi có tính chất căn bản về chất của một hình thái kinh tế-xã hội.",
-      "Là cuộc đấu tranh lật đổ giai cấp thống trị cũ, lỗi thời.",
-      "Là cuộc đấu tranh để thiết lập một chính quyền mới tiến bộ hơn.",
-      "Là cuộc đấu tranh để đưa nhân dân lao động lên nắm quyền."
+      "Sự thay đổi có tính căn bản về chất của một hình thái kinh tế - xã hội.",
+      "Cuộc đấu tranh chính trị nhằm lật đổ giai cấp thống trị cũ đã lỗi thời.",
+      "Cuộc đấu tranh vũ trang nhằm thiết lập một chính quyền mới tiến bộ hơn.",
+      "Cuộc đấu tranh của các tầng lớp nhằm đưa nhân dân lao động lên cầm quyền."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Sự thay đổi có tính chất căn bản về chất của một hình thái kinh tế-xã hội.). Nhà nước có nguồn gốc sâu xa từ LLSX → tư hữu, bản chất giai cấp thống trị về kinh tế, gồm 3 đặc trưng (quản lý lãnh thổ, bộ máy cưỡng chế chuyên nghiệp, thuế khóa), 2 chức năng (thống trị chính trị & xã hội) và 4 kiểu lịch sử. Cách mạng xã hội có bản chất thay đổi căn bản về chất một HTKTXH.",
@@ -1850,10 +1850,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Chọn đáp án đúng về tính độc lập tương đối của ý thức xã hội.",
     "options": [
-      "Ý thức xã hội có thể vượt trước tồn tại xã hội.",
-      "Ý thức xã hội là cái phản ánh tồn tại xã hội nên ý thức xã hội luôn lạc hậu hơn so với tồn tại xã hội.",
-      "Các hình thái ý thức xã hội có sự độc lập với nhau, không phụ thuộc lẫn nhau.",
-      "Ý thức xã hội có tính phủ định trong quá trình phát triển."
+      "Ý thức xã hội, nhất là tư tưởng khoa học, có thể vượt trước tồn tại xã hội.",
+      "Ý thức xã hội luôn luôn lạc hậu hơn tồn tại xã hội trong mọi hoàn cảnh lịch sử.",
+      "Các hình thái ý thức xã hội vận động hoàn toàn độc lập, không tác động lẫn nhau.",
+      "Ý thức xã hội phát triển bằng cách phủ định sạch trơn mọi tư tưởng cũ."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Ý thức xã hội có thể vượt trước tồn tại xã hội.). TTXH gồm 3 yếu tố: PTSX (quan trọng, quyết định nhất), Điều kiện tự nhiên và Dân số. YTXH thống nhất biện chứng với ý thức cá nhân; Ý thức chính trị tác động trực tiếp nhất tới kinh tế. YTXH có 5 biểu hiện độc lập tương đối (nổi bật: có thể VƯỢT TRƯỚC TTXH; tác động tích cực khi phù hợp với TTXH).",
@@ -1872,10 +1872,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Bản tính tự nhiên của con người được phân tích từ góc độ nào?",
     "options": [
-      "Con người là một bộ phận của giới tự nhiên và đồng thời giới tự nhiên cũng “là thân thể vô cơ của con người”.",
-      "Con người về cơ bản có cấu tạo về mặt sinh học giống các loài động vật khác.",
-      "Con người là sản phẩm của tự nhiên.",
-      "Bản thân con người cũng có những bản năng tự nhiên giống các loài động vật khác."
+      "Con người là một bộ phận của giới tự nhiên, đồng thời tự nhiên là “thân thể vô cơ của con người”.",
+      "Con người chỉ đơn thuần có cấu tạo cơ thể sinh học tương đồng hoàn toàn với các loài động vật khác.",
+      "Con người chỉ là sản phẩm thụ động của tự nhiên và hoàn toàn bị chi phối bởi quy luật bản năng.",
+      "Bản chất con người được quy giản hoàn toàn về những bản năng sinh tồn giống các loài động vật khác."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Con người là một bộ phận của giới tự nhiên và đồng thời giới tự nhiên cũng “là thân thể vô cơ của con người”.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1915,10 +1915,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Bản chất của con người được quyết định bởi yếu tố nào?",
     "options": [
-      "Các mối quan hệ xã hội.",
-      "Nỗ lực của mỗi cá nhân.",
-      "Giáo dục của gia đình và nhà trường.",
-      "Hoàn cảnh xã hội."
+      "Tổng hòa các mối quan hệ xã hội.",
+      "Sự nỗ lực rèn luyện của từng cá nhân.",
+      "Giáo dục từ gia đình và nhà trường.",
+      "Hoàn cảnh sống tự phát của xã hội."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Các mối quan hệ xã hội.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1937,10 +1937,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Lực lượng sáng tạo ra lịch sử, quyết định lịch sử?",
     "options": [
-      "Quần chúng nhân dân lao động.",
-      "Các vĩ nhân, những cá nhân kiệt xuất.",
-      "Giai cấp thống trị.",
-      "Giai cấp thống trị và những cá nhân kiệt xuất."
+      "Đông đảo quần chúng nhân dân lao động.",
+      "Các vĩ nhân và những cá nhân kiệt xuất.",
+      "Giai cấp thống trị về kinh tế, chính trị.",
+      "Giai cấp thống trị cùng các bậc vĩ nhân."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Quần chúng nhân dân lao động.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1960,9 +1960,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "question": "Khái niệm quần chúng nhân dân được xác định bởi nội dung nào sau đây?",
     "options": [
       "Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần.",
-      "Toàn bộ dân cư trong một vùng lãnh thổ nhất định.",
-      "Là giai cấp tiến bộ của xã hội.",
-      "Là một tập đoàn người có cùng lợi ích căn bản."
+      "Toàn bộ dân cư sinh sống ổn định trong phạm vi một vùng lãnh thổ nhất định.",
+      "Chỉ bao gồm duy nhất giai cấp nắm quyền lãnh đạo tiến bộ nhất trong xã hội.",
+      "Mọi tập đoàn người bất kể địa vị xã hội có chung mục tiêu lợi ích trước mắt."
     ],
     "answer": 0,
     "explanation": "Đáp án đúng là A (Những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần.). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -1981,10 +1981,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Chọn phương án đúng về mối quan hệ giữa ý thức xã hội và ý thức cá nhân.",
     "options": [
-      "Đồng nhất",
+      "Đồng nhất tuyệt đối",
       "Thống nhất biện chứng",
-      "Đối lập",
-      "Phụ thuộc"
+      "Tách rời, đối lập nhau",
+      "Phụ thuộc một chiều"
     ],
     "answer": 1,
     "explanation": "Đáp án đúng là B (Thống nhất biện chứng). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -2003,8 +2003,8 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Cơ bản",
     "question": "Điều kiện cơ bản để ý thức xã hội tác động trở lại tồn tại xã hội một cách tích cực.",
     "options": [
-      "Hoạt động thực tiễn của con người",
-      "Điều kiện vật chất bảo đảm",
+      "Chỉ cần thông qua hoạt động thực tiễn của con người",
+      "Chỉ cần có điều kiện vật chất kỹ thuật bảo đảm",
       "Ý thức xã hội phải “vượt trước” tồn tại xã hội",
       "Ý thức xã hội phải phù hợp với tồn tại xã hội"
     ],
@@ -2069,10 +2069,10 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Trung bình",
     "question": "Ý nghĩa phương pháp luận rút ra từ mối quan hệ giữa lãnh tụ và quần chúng nhân dân.",
     "options": [
-      "Lãnh tụ có vai trò quan trọng nhưng không được tuyệt đối hóa vai trò của họ dẫn đến tệ sùng bái cá nhân. (1)",
-      "Tránh tuyệt đối hóa vai trò của quần chúng nhân dân, xem nhẹ vai trò của cá nhân, lãnh tụ sẽ dẫn đến xem thường các sáng kiến cá nhân. (2)",
-      "Kết hợp hài hòa, hợp lý vai trò của quần chúng nhân dân và lãnh tụ trong từng điều kiện cụ thể. (3)",
-      "Tất cả (1), (2) và (3)"
+      "Tôn trọng vai trò lãnh tụ nhưng chống tuyệt đối hóa, sùng bái cá nhân. (1)",
+      "Tránh tuyệt đối hóa quần chúng mà xem nhẹ vai trò và sáng kiến cá nhân. (2)",
+      "Kết hợp hài hòa vai trò quần chúng nhân dân với lãnh tụ theo hoàn cảnh. (3)",
+      "Tất cả các yêu cầu phương pháp luận nêu ở mục (1), (2) và (3) đều đúng."
     ],
     "answer": 3,
     "explanation": "Đáp án đúng là D (Tất cả (1), (2) và (3)). Con người là thực thể thống nhất Sinh học – Xã hội, tách khỏi loài vật từ chế tạo công cụ lao động để sản xuất tư liệu sinh hoạt; Ngôn ngữ & Tư duy nổi trội tính xã hội; Bản chất là tổng hòa các quan hệ xã hội. Tha hóa con người thực chất là tha hóa lao động do chế độ tư hữu (đỉnh điểm dưới CNTB). Quần chúng nhân dân lao động sáng tạo lịch sử, thống nhất biện chứng với Lãnh tụ (chống sùng bái cá nhân & xem nhẹ cá nhân).",
@@ -2091,9 +2091,9 @@ window.TRIET_QUESTIONS_CH3 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Tại sao trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta, tất yếu phải xây dựng một nền kinh tế nhiều thành phần dựa trên cơ sở nhiều loại hình sở hữu khác nhau?",
     "options": [
-      "Vì các thành phần đều cần cho sự phát triển kinh tế.",
-      "Vì không thể ngay lập tức xoá bỏ được các thành phần kinh tế ngoài công hữu.",
-      "Vì kinh nghiệm các nước trên thế giới cho thấy sự tồn tại của nền kinh tế nhiều thành phần là tất yếu.",
+      "Vì mọi thành phần kinh tế đều có vị trí ngang nhau trong quá trình tăng trưởng sản xuất.",
+      "Vì Nhà nước không thể lập tức dùng mệnh lệnh hành chính xóa bỏ kinh tế ngoài công hữu.",
+      "Vì kinh nghiệm thế giới cho thấy nền kinh tế nhiều thành phần luôn là xu hướng tất yếu.",
       "Vì thực tế phát triển lực lượng sản xuất ở nước ta còn đang ở nhiều trình độ khác nhau."
     ],
     "answer": 3,

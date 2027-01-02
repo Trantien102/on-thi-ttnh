@@ -29,9 +29,9 @@ window.TTNH_QUESTIONS_123 = [
     "question": "Theo Frederic Mishkin, phát biểu nào sau đây định nghĩa chính xác nhất về Tiền (Money)?",
     "options": [
       "Bất kỳ tài sản nào được chấp nhận rộng rãi trong thanh toán hàng hóa, dịch vụ hoặc để trả nợ",
-      "Chỉ riêng tiền giấy và tiền xu do Ngân hàng Trung ương in ấn và phát hành",
-      "Tổng giá trị nhà đất, cổ phiếu và trái phiếu mà một hộ gia đình đang sở hữu",
-      "Dòng tiền lương, thưởng và lợi tức nhận được đều đặn theo từng tháng"
+      "Chỉ riêng các loại tiền giấy và tiền kim loại do Ngân hàng Trung ương trực tiếp in ấn, phát hành",
+      "Tổng giá trị nhà đất, cổ phiếu và trái phiếu mà một hộ gia đình đang sở hữu tại một thời điểm",
+      "Dòng tiền lương, tiền thưởng và các khoản lợi tức tài chính nhận được đều đặn theo từng tháng"
     ],
     "answer": 0,
     "explanation": "Frederic Mishkin định nghĩa tiền là bất kỳ tài sản nào được chấp nhận rộng rãi để thanh toán hàng hóa, dịch vụ hoặc trả nợ. Định nghĩa này bao quát cả tiền mặt lẫn tiền gửi thanh toán không kỳ hạn, không bó hẹp trong tiền giấy hay đánh đồng với của cải, thu nhập.",
@@ -49,10 +49,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Khi phân biệt 3 khái niệm Tiền (Money), Thu nhập (Income) và Của cải (Wealth), nhận định nào sau đây là ĐÚNG?",
     "options": [
-      "Thu nhập là lượng tồn kho tại một thời điểm, còn Của cải là dòng chảy theo thời gian",
-      "Tiền và Thu nhập là hai khái niệm đồng nhất vì đều được đo bằng đơn vị tiền tệ",
-      "Thu nhập là dòng chảy theo thời gian, Của cải là lượng tồn tại một thời điểm, còn Tiền là phần của cải dùng ngay để thanh toán",
-      "Của cải chỉ bao gồm tiền mặt và số dư tài khoản thanh toán, không bao gồm nhà đất hay cổ phiếu"
+      "Thu nhập là lượng tồn kho tại một thời điểm, Của cải là dòng chảy theo thời gian, còn Tiền chỉ gồm tiền giấy và tiền xu",
+      "Tiền và Thu nhập là hai khái niệm hoàn toàn đồng nhất vì đều phản ánh dòng chảy thu về đo bằng đơn vị tiền tệ",
+      "Thu nhập là dòng chảy theo thời gian, Của cải là lượng tại một thời điểm, còn Tiền là phần của cải dùng ngay để thanh toán",
+      "Của cải chỉ gồm tiền mặt và số dư tài khoản thanh toán, không bao gồm nhà đất, trái phiếu hay các cổ phiếu doanh nghiệp"
     ],
     "answer": 2,
     "explanation": "Cần phân biệt rõ: Thu nhập (Income) là biến dòng chảy đo trong một khoảng thời gian (VD: lương 15 triệu/tháng); Của cải (Wealth) là biến tồn kho tại một thời điểm (nhà, xe, cổ phiếu... sau khi trừ nợ); còn Tiền (Money) chỉ là một bộ phận của của cải có thể dùng ngay lập tức để thanh toán (tiền mặt, tiền gửi thanh toán).",
@@ -135,9 +135,9 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Chức năng nào của tiền tệ bị suy yếu rõ rệt nhất khi nền kinh tế rơi vào tình trạng lạm phát tăng cao?",
     "options": [
-      "Chức năng phương tiện trao đổi",
-      "Chức năng đơn vị đo lường giá trị",
-      "Chức năng lưu giữ giá trị",
+      "Chức năng phương tiện trao đổi hàng hóa",
+      "Chức năng đơn vị đo lường giá trị chuẩn",
+      "Chức năng phương tiện lưu giữ giá trị",
       "Chức năng phương tiện thanh toán quốc tế"
     ],
     "answer": 2,
@@ -156,10 +156,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Tính thanh khoản (Liquidity) của một tài sản phản ánh điều gì, và thứ tự sắp xếp tài sản theo tính thanh khoản GIẢM DẦN nào sau đây là đúng?",
     "options": [
-      "Khả năng sinh lời tối đa của tài sản; Cổ phiếu → Tiền mặt → Bất động sản",
-      "Thời gian tồn tại vật lý của tài sản; Tiền gửi có kỳ hạn → Tiền mặt → Đất đai",
-      "Mức độ an toàn khỏi rủi ro lạm phát; Bất động sản → Vàng → Tiền mặt",
-      "Mức độ dễ dàng và nhanh chóng chuyển đổi thành phương tiện thanh toán với chi phí thấp nhất; Tiền mặt → Sổ tiết kiệm kỳ hạn → Bất động sản"
+      "Khả năng sinh lời tối đa và ổn định của tài sản trong dài hạn; Cổ phiếu niêm yết → Tiền mặt tại quỹ → Bất động sản",
+      "Thời gian tồn tại vật lý và độ bền sử dụng của tài sản nắm giữ; Tiền gửi có kỳ hạn → Tiền mặt lưu thông → Đất đai",
+      "Mức độ bảo toàn giá trị tuyệt đối trước rủi ro lạm phát kéo dài; Bất động sản → Vàng miếng dự trữ → Tiền mặt giấy",
+      "Mức độ dễ dàng chuyển đổi thành phương tiện thanh toán với chi phí thấp; Tiền mặt → Sổ tiết kiệm kỳ hạn → Bất động sản"
     ],
     "answer": 3,
     "explanation": "Tính thanh khoản đo lường mức độ dễ dàng, nhanh chóng chuyển đổi một tài sản thành phương tiện thanh toán (tiền mặt) mà ít tốn chi phí và ít mất giá nhất. Tiền mặt có tính thanh khoản cao nhất, kế đến là tiền gửi/tiết kiệm/chứng khoán, còn bất động sản mất nhiều thời gian và chi phí giao dịch nên thanh khoản thấp hơn nhiều.",
@@ -178,10 +178,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Chức năng nào của tiền tệ giúp nền kinh tế khắc phục hoàn toàn hạn chế 'trùng khớp nhu cầu kép' trong trao đổi hàng đổi hàng và làm giảm mạnh chi phí giao dịch?",
     "options": [
-      "Chức năng phương tiện lưu giữ giá trị",
+      "Chức năng phương tiện lưu giữ giá trị (Store of Value)",
       "Chức năng phương tiện trao đổi (Medium of Exchange)",
-      "Chức năng đơn vị đo lường giá trị",
-      "Chức năng tiền tệ thế giới"
+      "Chức năng đơn vị đo lường giá trị (Unit of Account)",
+      "Chức năng tiền tệ thế giới và thanh toán quốc tế"
     ],
     "answer": 1,
     "explanation": "Phương tiện trao đổi là chức năng quan trọng nhất giúp phân biệt tiền với các tài sản khác. Khi có tiền làm trung gian trao đổi, người bán không cần tìm đúng người vừa có thứ mình cần vừa cần thứ mình có (xóa bỏ trùng khớp nhu cầu kép), từ đó giảm mạnh thời gian và chi phí giao dịch.",
@@ -199,10 +199,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Đặc điểm bản chất của Hóa tệ (Commodity Money) và nhược điểm lớn nhất của hóa tệ phi kim loại (như muối, trà nén, gia súc, vỏ sò, hạt cacao) là gì?",
     "options": [
-      "Không có giá trị nội tại; nhược điểm là dễ bị làm giả bằng máy in",
-      "Có giá trị nội tại thấp hơn mệnh giá; nhược điểm là bị kiểm soát bởi Chính phủ",
-      "Có giá trị nội tại thật; nhược điểm là dễ hỏng, khó bảo quản, khó chia nhỏ và không đồng nhất",
-      "Chỉ tồn tại dưới dạng dữ liệu số; nhược điểm là phụ thuộc vào mạng Internet"
+      "Không có giá trị nội tại thực tế; nhược điểm là dễ bị làm giả hàng loạt bằng kỹ thuật in ấn hiện đại",
+      "Có giá trị nội tại thấp hơn mệnh giá; nhược điểm là nguồn cung bị kiểm soát chặt bởi Chính phủ trung ương",
+      "Có giá trị nội tại thật; nhược điểm là dễ hư hỏng, khó bảo quản, khó chia nhỏ và chất lượng không đồng nhất",
+      "Chỉ tồn tại dưới dạng dữ liệu số hóa; nhược điểm là phụ thuộc hoàn toàn vào hạ tầng mạng Internet toàn cầu"
     ],
     "answer": 2,
     "explanation": "Hóa tệ mang giá trị nội tại vì bản thân món hàng hóa đó đã có giá trị sử dụng thực tế (muối ở La Mã, trà nén ở Trung Quốc, gia súc ở Ấn Độ, vỏ sò ở Châu Phi, hạt cacao của người Aztec). Nhược điểm lớn của hóa tệ phi kim loại là dễ hư hỏng, khó bảo quản, khó chia nhỏ và chất lượng không đồng nhất.",
@@ -220,10 +220,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Những đồng xu kim loại đúc đầu tiên trong lịch sử nhân loại xuất hiện ở đâu, và tại sao vàng, bạc lại thắng thế nhưng cuối cùng vẫn bộc lộ hạn chế?",
     "options": [
-      "Xuất hiện ở vương quốc Lydia (~TK VII TCN); vàng bạc bền, đồng nhất, dễ chia nhỏ, lượng nhỏ giá trị lớn, nhưng khan hiếm và rất nặng khi giao dịch lớn",
-      "Xuất hiện ở Đế chế La Mã (~TK I SCN); vàng bạc rẻ, dễ khai thác vô hạn nhưng dễ bị gỉ sét",
-      "Xuất hiện ở Trung Quốc (~TK X SCN); vàng bạc nhẹ hơn tiền giấy nhưng khó chia nhỏ",
-      "Xuất hiện ở Ai Cập cổ đại (~TK XV TCN); vàng bạc không có giá trị nội tại nên khó tạo niềm tin"
+      "Ở vương quốc Lydia (~TK VII TCN); vàng bạc bền, đồng nhất, dễ chia nhỏ, nhưng khan hiếm và rất nặng khi giao dịch lớn",
+      "Ở Đế chế La Mã (~TK I SCN); vàng bạc có giá rẻ, dễ khai thác với trữ lượng vô hạn, nhưng dễ bị oxy hóa và gỉ sét nhanh",
+      "Ở Trung Quốc (~TK X SCN); vàng bạc nhẹ hơn tiền giấy, thuận tiện vận chuyển xa, nhưng rất khó chia nhỏ mệnh giá lẻ",
+      "Ở Ai Cập cổ đại (~TK XV TCN); vàng bạc dễ đúc bằng khuôn chuẩn, nhưng hoàn toàn không có giá trị nội tại để tạo niềm tin"
     ],
     "answer": 0,
     "explanation": "Những đồng xu đầu tiên được đúc bằng hợp kim vàng-bạc tại vương quốc Lydia khoảng thế kỷ VII trước Công nguyên. Vàng và bạc vượt trội nhờ bền, đồng nhất, dễ chia nhỏ và lượng nhỏ đại diện giá trị lớn; tuy nhiên chúng khan hiếm và cực kỳ nặng nề, bất tiện khi vận chuyển cho các giao dịch quy mô lớn.",
@@ -241,10 +241,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Trong lịch sử các chế độ bản vị tiền tệ, Chế độ Bản vị vàng cổ điển và các chế độ Bản vị vàng thoi / Bản vị hối đoái vàng lần lượt sụp đổ vào các giai đoạn nào?",
     "options": [
-      "Bản vị vàng cổ điển sụp đổ năm 1971; Bản vị hối đoái vàng sụp đổ năm 2008",
-      "Cả hai chế độ đều tồn tại liên tục cho đến khi đồng Euro ra đời năm 1999",
-      "Bản vị vàng cổ điển sụp đổ năm 1929; Bản vị vàng thoi chấm dứt năm 1944",
-      "Bản vị vàng cổ điển sụp đổ trong Chiến tranh Thế giới thứ nhất (1914–1918); Bản vị vàng thoi và Bản vị hối đoái vàng chấm dứt sau cuộc Đại khủng hoảng 1929–1933"
+      "Bản vị vàng cổ điển sụp đổ năm 1971 khi Mỹ ngừng đổi USD ra vàng; Bản vị vàng thoi và hối đoái vàng kết thúc vào năm 2008",
+      "Cả hai chế độ bản vị vàng đều được các nước công nghiệp duy trì liên tục cho đến khi đồng tiền chung Euro ra đời năm 1999",
+      "Bản vị vàng cổ điển sụp đổ ngay sau cuộc Đại khủng hoảng 1929; còn Bản vị vàng thoi và hối đoái vàng chấm dứt vào năm 1944",
+      "Bản vị vàng cổ điển sụp đổ trong Thế chiến I (1914–1918); Bản vị vàng thoi và hối đoái vàng chấm dứt sau Đại khủng hoảng 1929–1933"
     ],
     "answer": 3,
     "explanation": "Tiến trình lịch sử các chế độ bản vị: Song bản vị (vàng và bạc) → Đơn bản vị vàng cổ điển (cho phép đổi trực tiếp tiền giấy lấy vàng, sụp đổ trong Thế chiến I giai đoạn 1914–1918) → Bản vị vàng thoi và Bản vị hối đoái vàng (chấm dứt sau cuộc Đại khủng hoảng kinh tế 1929–1933).",
@@ -262,10 +262,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Hệ thống tiền tệ quốc tế Bretton Woods tồn tại trong giai đoạn nào, và chế độ Song bản vị khác gì với Đơn bản vị vàng?",
     "options": [
-      "Bretton Woods tồn tại 1914–1944; Song bản vị dùng tiền giấy kết hợp tiền điện tử",
-      "Bretton Woods tồn tại 1944–1971; Song bản vị sử dụng đồng thời cả vàng và bạc làm chuẩn giá trị, còn Đơn bản vị vàng chỉ dùng vàng",
-      "Bretton Woods tồn tại 1944–1991; Song bản vị dùng đồng USD và đồng Bảng Anh làm chuẩn",
-      "Bretton Woods tồn tại 1929–1971; Song bản vị không cho phép sử dụng kim loại quý"
+      "Bretton Woods tồn tại 1914–1944; Song bản vị kết hợp tiền giấy với tiền điện tử, còn Đơn bản vị vàng chỉ dùng tiền xu",
+      "Bretton Woods tồn tại 1944–1971; Song bản vị dùng đồng thời cả vàng và bạc làm chuẩn, còn Đơn bản vị vàng chỉ dùng vàng",
+      "Bretton Woods tồn tại 1944–1991; Song bản vị lấy đồng USD cùng đồng Bảng Anh làm chuẩn, còn Đơn bản vị dùng vàng và bạc",
+      "Bretton Woods tồn tại 1929–1971; Song bản vị không cho phép sử dụng kim loại quý, còn Đơn bản vị vàng dùng giấy tờ nợ"
     ],
     "answer": 1,
     "explanation": "Hệ thống Bretton Woods vận hành từ năm 1944 đến năm 1971 (sau khi chấm dứt, thế giới bước hẳn sang kỷ nguyên tiền pháp định không gắn với vàng). Về phân loại bản vị kim loại: Song bản vị dùng song song hai kim loại là vàng và bạc, trong khi Đơn bản vị vàng chỉ lấy vàng làm chuẩn.",
@@ -283,10 +283,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Bản chất cốt lõi của Tiền pháp định (Fiat Money) là gì và cơ sở nào giúp xã hội chấp nhận lưu thông rộng rãi loại tiền này?",
     "options": [
-      "Giá trị vật chất bằng đúng mệnh giá; lưu thông nhờ có thể mang đổi lấy vàng bất kỳ lúc nào",
-      "Chỉ dùng để giao dịch trên sàn chứng khoán; lưu thông nhờ thuật toán mã hóa phi tập trung",
-      "Giá trị nội tại cao hơn mệnh giá; lưu thông nhờ sự bảo lãnh của các ngân hàng thương mại tư nhân",
-      "Giá trị nội tại nhỏ hơn rất nhiều so với giá trị danh nghĩa; lưu thông nhờ quy định bắt buộc của pháp luật và lòng tin vào sự ổn định của Chính phủ"
+      "Giá trị vật chất bằng đúng mệnh giá ghi trên tiền; lưu thông rộng rãi nhờ người dân có thể mang đổi lấy vàng bất cứ lúc nào",
+      "Chỉ dùng làm công cụ giao dịch trên sàn chứng khoán; lưu thông rộng rãi nhờ thuật toán mã hóa phi tập trung bảo vệ mạng lưới",
+      "Giá trị nội tại cao hơn hẳn mệnh giá danh nghĩa; lưu thông rộng rãi nhờ cam kết bảo lãnh trả nợ của các ngân hàng tư nhân",
+      "Giá trị nội tại rất nhỏ so với mệnh giá; lưu thông nhờ quy định bắt buộc của pháp luật và lòng tin vào Chính phủ phát hành"
     ],
     "answer": 3,
     "explanation": "Tiền pháp định (tiền giấy, tiền polymer) không có giá trị nội tại tương xứng (giá trị vật chất nhỏ hơn rất nhiều so với mệnh giá in trên tờ tiền). Cả xã hội vẫn tin dùng vì nó được pháp luật quy định bắt buộc chấp nhận trong thanh toán và được bảo chứng bằng niềm tin vào Chính phủ phát hành.",
@@ -325,10 +325,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Theo quy định pháp luật về tiền tệ tại Việt Nam, phát biểu nào sau đây là ĐÚNG?",
     "options": [
-      "Đơn vị tiền tệ là Đồng (VND); các ngân hàng thương mại quốc doanh được phép cùng in tiền giấy dưới sự ủy quyền",
-      "Đơn vị tiền tệ là Đồng (VND); Ngân hàng Nhà nước là cơ quan duy nhất có quyền phát hành tiền giấy, tiền kim loại và nghiêm cấm từ chối nhận tiền đủ tiêu chuẩn lưu thông",
-      "Đơn vị tiền tệ là Đồng (VND); người bán hàng có quyền từ chối nhận tiền mặt mệnh giá nhỏ nếu thích thanh toán chuyển khoản",
-      "Bộ Tài chính là cơ quan duy nhất có quyền phát hành tiền giấy và tiền polymer lưu thông"
+      "Đơn vị tiền tệ là Đồng (VND); các ngân hàng thương mại quốc doanh được phép cùng in tiền giấy và tiền xu dưới sự ủy quyền",
+      "Đơn vị tiền tệ là Đồng (VND); NHNN là cơ quan duy nhất phát hành tiền giấy, tiền kim loại và cấm từ chối tiền đủ tiêu chuẩn",
+      "Đơn vị tiền tệ là Đồng (VND); người bán hàng có quyền từ chối nhận tiền mặt mệnh giá nhỏ nếu yêu cầu thanh toán chuyển khoản",
+      "Bộ Tài chính là cơ quan duy nhất có quyền phát hành tiền giấy, tiền polymer và ấn định hạn mức lưu thông tiền mặt hằng năm"
     ],
     "answer": 1,
     "explanation": "Tại Việt Nam, đơn vị tiền tệ là Đồng (ký hiệu đ, VND); Ngân hàng Nhà nước Việt Nam là cơ quan DUY NHẤT có quyền phát hành tiền giấy và tiền kim loại; pháp luật nghiêm cấm mọi hành vi từ chối nhận, lưu hành đồng tiền do Ngân hàng Nhà nước phát hành đủ tiêu chuẩn lưu thông.",
@@ -346,10 +346,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Bài học siêu lạm phát kinh điển tại Zimbabwe năm 2008 minh họa rõ nhất mặt trái nào của tiền pháp định?",
     "options": [
-      "Chi phí in tiền giấy quá đắt khiến Chính phủ không đủ ngân sách sản xuất tiền",
-      "Hệ thống thanh toán điện tử bị tấn công mạng làm đóng băng toàn bộ tiền mặt",
-      "Nguồn cung vàng thế giới cạn kiệt làm Zimbabwe không thể đúc thêm tiền xu",
-      "Khi in tiền mất kiểm soát, lòng tin sụp đổ và sức mua bốc hơi nhanh chóng (tờ 1 nghìn tỷ đô la Zimbabwe chỉ đổi khoảng 40 xu Mỹ)"
+      "Chi phí nguyên liệu và in ấn tiền giấy tăng quá cao khiến Chính phủ không đủ ngân sách sản xuất đủ lượng tiền cần thiết",
+      "Hệ thống thanh toán điện tử quốc gia bị tấn công mạng diện rộng làm đóng băng toàn bộ tiền mặt lưu thông trên thị trường",
+      "Nguồn cung dự trữ vàng thế giới cạn kiệt nghiêm trọng khiến ngân hàng trung ương Zimbabwe không thể đúc thêm tiền kim loại",
+      "Khi in tiền mất kiểm soát, lòng tin sụp đổ khiến sức mua bốc hơi nhanh (1 nghìn tỷ đô la Zimbabwe chỉ đổi khoảng 40 xu Mỹ)"
     ],
     "answer": 3,
     "explanation": "Mặt trái lớn nhất của tiền pháp định là rủi ro lạm phát và siêu lạm phát nếu nhà nước lạm dụng việc in tiền mất kiểm soát, khiến niềm tin công chúng sụp đổ. Năm 2008 tại Zimbabwe, tờ tiền mệnh giá 1 nghìn tỷ đô la Zimbabwe chỉ mua được tương đương khoảng 40 xu Mỹ.",
@@ -368,10 +368,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Tiền giấy và tiền kim loại lưu hành hiện nay thuộc hình thái tiền pháp định (Fiat Money) có đặc điểm cốt lõi nào sau đây?",
     "options": [
-      "Có giá trị nội tại bằng đúng mệnh giá in trên tờ tiền và luôn đổi được ra vàng",
-      "Không có hoặc có giá trị nội tại rất nhỏ hơn giá trị danh nghĩa, lưu hành nhờ quy định pháp luật và niềm tin của công chúng",
-      "Chỉ được phép dùng để trả nợ thuế cho Nhà nước, không bắt buộc chấp nhận trong dân cư",
-      "Do các ngân hàng thương mại lớn tự do in ấn dựa trên quy mô vốn chủ sở hữu"
+      "Có giá trị nội tại bằng đúng mệnh giá in trên tờ tiền và luôn được đảm bảo quy đổi trực tiếp ra vàng vật chất",
+      "Có giá trị nội tại rất nhỏ so với mệnh giá, lưu hành rộng rãi nhờ quy định pháp luật và niềm tin của công chúng",
+      "Chỉ được pháp luật công nhận dùng để nộp thuế cho Nhà nước, không bắt buộc chấp nhận trong giao dịch dân cư",
+      "Do các ngân hàng thương mại lớn tự do in ấn và phát hành dựa trên quy mô vốn chủ sở hữu thực tế của ngân hàng"
     ],
     "answer": 1,
     "explanation": "Tiền pháp định (Fiat Money) có giá trị vật chất (nội tại) thấp hơn rất nhiều so với mệnh giá ghi trên tiền, không còn khả năng chuyển đổi sang vàng. Nó được lưu thông rộng rãi nhờ sắc lệnh pháp luật (tiền tệ hợp pháp) và niềm tin của xã hội vào sức mua đồng tiền.",
@@ -390,10 +390,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Phát biểu nào sau đây mô tả ĐÚNG bản chất kinh tế của Séc trong hệ thống thanh toán?",
     "options": [
-      "Tờ séc là một loại tiền pháp định mới thay thế hoàn toàn tiền giấy",
-      "Séc là mệnh lệnh vô điều kiện yêu cầu ngân hàng trích tiền trả cho người thụ hưởng; bản thân tờ séc KHÔNG phải là tiền mà số dư tài khoản mới là tiền",
-      "Séc được xử lý tức thì không tốn phí và bảo mật tuyệt đối danh tính người phát hành",
-      "Séc chỉ có thể rút bằng vàng tại Ngân hàng Trung ương"
+      "Tờ séc là một hình thái tiền pháp định mới do ngân hàng thương mại in ấn nhằm thay thế hoàn toàn tiền giấy trong lưu thông",
+      "Séc là lệnh vô điều kiện yêu cầu ngân hàng trích trả tiền; bản thân tờ séc không phải tiền mà số dư tài khoản mới là tiền",
+      "Séc luôn được ngân hàng xử lý thanh toán tức thì không tốn phí, không gặp rủi ro thiếu số dư và bảo mật danh tính hai bên",
+      "Séc là chứng chỉ nhận nợ đặc biệt chỉ có thể mang đến Ngân hàng Trung ương để rút trực tiếp bằng vàng miếng theo tỷ giá cố định"
     ],
     "answer": 1,
     "explanation": "Séc là văn kiện mệnh lệnh vô điều kiện của chủ tài khoản yêu cầu ngân hàng trích tiền trả cho người thụ hưởng. Bẫy thi cực hay gặp: bản thân tờ séc KHÔNG phải là tiền — số dư trong tài khoản ngân hàng mới là tiền! Ngoài ra, séc có hạn chế là xử lý chậm, tốn phí, rủi ro không đủ số dư và dễ lộ thông tin hai bên.",
@@ -411,10 +411,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Trong các hình thức tiền điện tử (E-Money), điểm khác biệt cơ bản giữa Thẻ ghi nợ (Debit Card) và Thẻ tín dụng (Credit Card) là gì?",
     "options": [
-      "Thẻ ghi nợ xuất hiện sớm nhất và trừ thẳng vào số dư tài khoản thanh toán; thẻ tín dụng là hình thức mua trước trả sau bằng hạn mức vay ngắn hạn",
-      "Thẻ tín dụng xuất hiện sớm hơn và trừ thẳng vào số dư tiền gửi tiết kiệm có kỳ hạn",
-      "Thẻ ghi nợ cho phép vay không cần trả gốc, còn thẻ tín dụng chỉ dùng rút tiền tại ATM",
-      "Cả hai loại thẻ đều được tính trực tiếp là tiền mặt lưu thông ngoài hệ thống ngân hàng"
+      "Thẻ ghi nợ xuất hiện sớm nhất và trừ thẳng vào số dư tài khoản; thẻ tín dụng là mua trước trả sau bằng hạn mức vay ngắn hạn",
+      "Thẻ tín dụng xuất hiện sớm nhất và trừ thẳng vào số dư tiết kiệm có kỳ hạn; thẻ ghi nợ cho vay tiêu dùng không cần thế chấp",
+      "Thẻ ghi nợ cho phép vay tiền tiêu dùng không cần hoàn trả gốc; còn thẻ tín dụng chỉ dùng để rút tiền mặt trực tiếp tại ATM",
+      "Cả hai loại thẻ đều không gắn với tài khoản ngân hàng và đều được tính trực tiếp là tiền mặt lưu thông ngoài ngân hàng"
     ],
     "answer": 0,
     "explanation": "Thẻ ghi nợ (Debit Card) là dạng tiền điện tử xuất hiện sớm nhất, giao dịch được trừ trực tiếp vào số dư tài khoản thanh toán hiện có của chủ thẻ. Ngược lại, thẻ tín dụng (Credit Card) là công cụ mua trước – trả sau dựa trên hạn mức vay ngắn hạn mà ngân hàng cấp cho khách hàng.",
@@ -432,10 +432,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Nhóm yếu tố nào sau đây liệt kê ĐÚNG các thách thức chủ yếu của Tiền điện tử (E-Money)?",
     "options": [
-      "Khó chia nhỏ mệnh giá, dễ bị mối mọt hư hỏng và chi phí vận chuyển nặng nề",
-      "Không thể lưu lịch sử chi tiêu và tốc độ xử lý luôn chậm hơn thanh toán bằng séc giấy",
+      "Khó chia nhỏ mệnh giá thanh toán, dễ bị hư hỏng vật lý trong bảo quản, chất lượng không đồng nhất và chi phí vận chuyển nặng nề",
+      "Không thể tự động lưu lịch sử chi tiêu, chi phí in ấn tiền mặt cao và tốc độ xử lý thanh toán luôn chậm hơn so với dùng séc giấy",
       "Rủi ro an ninh mạng và quyền riêng tư, chi phí đầu tư hạ tầng lớn, lỗi hệ thống, độ phủ điểm chấp nhận và khoảng cách công nghệ",
-      "Không có xác thực hai lớp và chỉ được sử dụng cho giao dịch xuất nhập khẩu"
+      "Không hỗ trợ công nghệ xác thực hai lớp (2FA), không thể dùng mua sắm lẻ và chỉ được sử dụng cho giao dịch xuất nhập khẩu lớn"
     ],
     "answer": 2,
     "explanation": "Bên cạnh 5 ưu điểm lớn (tiện lợi, tức thì, tiết kiệm chi phí in ấn bảo quản, bảo mật cao với 2FA, tự động lưu lịch sử giao dịch), tiền điện tử đối mặt 5 thách thức: (1) an ninh mạng & quyền riêng tư; (2) chi phí đầu tư hạ tầng lớn; (3) lỗi hệ thống; (4) độ phủ điểm chấp nhận; (5) khoảng cách công nghệ giữa các nhóm dân cư.",
@@ -453,10 +453,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Khi so sánh Tiền điện tử (E-Money) với Tiền mã hóa (như Bitcoin ra đời năm 2009), nhận định nào sau đây là CHÍNH XÁC?",
     "options": [
-      "E-Money và Bitcoin là cùng một loại vì cả hai đều lưu trữ trên máy tính và điện thoại",
-      "Bitcoin làm rất tốt chức năng đơn vị đo lường giá trị vì nguồn cung cố định không đổi",
-      "E-Money gắn liền với tiền pháp định (VND, USD), còn Bitcoin biến động giá quá dữ dội nên không làm tốt vai trò đơn vị đo lường hay lưu giữ giá trị ổn định",
-      "Bitcoin do Ngân hàng Trung ương toàn cầu phát hành nên có giá trị ổn định hơn E-Money"
+      "E-Money và Bitcoin có cùng bản chất pháp lý là tiền pháp định số hóa vì cả hai đều lưu trữ và giao dịch trên thiết bị điện tử",
+      "Bitcoin thực hiện rất tốt chức năng đơn vị đo lường giá trị và lưu giữ giá trị ổn định nhờ cơ chế nguồn cung tối đa cố định",
+      "E-Money gắn với tiền pháp định (VND, USD), còn Bitcoin biến động giá dữ dội nên không đo lường hay lưu giữ giá trị ổn định",
+      "Bitcoin do Ngân hàng Trung ương toàn cầu trực tiếp phát hành và bảo chứng nên có sức mua ổn định hơn nhiều so với E-Money"
     ],
     "answer": 2,
     "explanation": "Cần phân biệt rạch ròi: E-Money (ví điện tử, thẻ ghi nợ, Mobile Banking) là dạng số hóa của tiền pháp định (VND, USD) được pháp luật bảo chứng. Trong khi đó, Bitcoin (ra đời năm 2009) là tiền mã hóa phi tập trung có biên độ biến động giá quá dữ dội nên không thể đảm nhận tốt chức năng đơn vị đo lường giá trị hay lưu giữ giá trị ổn định.",
@@ -475,10 +475,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Sự khác biệt căn bản giữa thẻ ghi nợ (Debit Card) và thẻ tín dụng (Credit Card) khi khách hàng thực hiện giao dịch thanh toán là gì?",
     "options": [
-      "Thẻ ghi nợ trừ tiền trực tiếp vào số dư tài khoản thanh toán của chủ thẻ, còn thẻ tín dụng là khoản vay ngắn hạn ngân hàng ứng trước trong hạn mức",
-      "Thẻ ghi nợ chỉ dùng mua hàng online, còn thẻ tín dụng chỉ dùng rút tiền mặt tại cây ATM",
-      "Thẻ tín dụng được tính trực tiếp vào khối cung tiền M1, còn số dư tài khoản gắn thẻ ghi nợ không nằm trong M1",
-      "Thẻ ghi nợ luôn bị tính lãi suất vay cao hơn ngay tại thời điểm quẹt thẻ"
+      "Thẻ ghi nợ trừ trực tiếp vào số dư tài khoản thanh toán của chủ thẻ, còn thẻ tín dụng là khoản vay ngắn hạn trong hạn mức",
+      "Thẻ ghi nợ chỉ được dùng để mua hàng trực tuyến qua ứng dụng, còn thẻ tín dụng chỉ được phép dùng rút tiền mặt tại cây ATM",
+      "Thẻ tín dụng được tính trực tiếp vào khối cung tiền hẹp M1, còn số dư tài khoản gắn thẻ ghi nợ lại không được tính vào M1",
+      "Thẻ ghi nợ luôn bị ngân hàng tính lãi suất vay cao ngay khi quẹt thẻ, còn thẻ tín dụng được miễn hoàn trả toàn bộ nợ gốc"
     ],
     "answer": 0,
     "explanation": "Thẻ ghi nợ (Debit Card) cho phép chi tiêu trong phạm vi số tiền hiện có trên tài khoản thanh toán (trừ tiền ngay lập tức). Ngược lại, thẻ tín dụng (Credit Card) thực chất là một công cụ vay ngắn hạn (chi tiêu trước, trả tiền sau trong hạn mức tín dụng ngân hàng cấp) nên bản thân thẻ tín dụng KHÔNG phải là tiền trong M1.",
@@ -519,10 +519,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Sự khác biệt giữa CBDC Bán lẻ (Retail CBDC) và CBDC Bán buôn (Wholesale CBDC) nằm ở đối tượng và mục tiêu sử dụng nào?",
     "options": [
-      "CBDC bán lẻ dùng cho giao dịch liên ngân hàng giá trị lớn; CBDC bán buôn dành cho cá nhân mua sắm hàng ngày",
-      "CBDC bán lẻ do ngân hàng thương mại tự in; CBDC bán buôn do Quỹ Tiền tệ Quốc tế phát hành",
-      "CBDC bán lẻ chỉ dùng mua hàng hóa vật lý; CBDC bán buôn chỉ dùng mua cổ phiếu cá nhân",
-      "CBDC bán lẻ dành cho cá nhân và doanh nghiệp thanh toán hàng ngày thay tiền mặt (thúc đẩy tài chính toàn diện); CBDC bán buôn dành riêng cho các tổ chức tài chính thanh toán giao dịch lớn liên ngân hàng nhằm giảm rủi ro hệ thống"
+      "CBDC bán lẻ phục vụ thanh toán liên ngân hàng giá trị lớn nhằm giảm rủi ro hệ thống; CBDC bán buôn dành cho cá nhân mua sắm hàng ngày",
+      "CBDC bán lẻ do ngân hàng thương mại tự phát hành để thay tiền gửi tiết kiệm; CBDC bán buôn do Quỹ Tiền tệ Quốc tế phát hành toàn cầu",
+      "CBDC bán lẻ chỉ dùng thanh toán hàng hóa vật lý tại quầy bán lẻ; CBDC bán buôn chỉ dùng cho cá nhân mua cổ phiếu trên sàn chứng khoán",
+      "CBDC bán lẻ cho công chúng thanh toán hàng ngày (tài chính toàn diện); CBDC bán buôn cho tổ chức tài chính thanh toán liên ngân hàng"
     ],
     "answer": 3,
     "explanation": "CBDC chia làm 2 loại rõ rệt: CBDC Bán lẻ (Retail) phục vụ công chúng (cá nhân, doanh nghiệp) thanh toán hàng ngày 24/7 thay thế tiền mặt và mở rộng tài chính toàn diện; còn CBDC Bán buôn (Wholesale) chuyên biệt cho các ngân hàng/tổ chức tài chính thanh toán các khoản giao dịch liên ngân hàng quy mô lớn để giảm rủi ro hệ thống.",
@@ -540,10 +540,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Ba thách thức lớn nhất mà các Ngân hàng Trung ương phải đối mặt khi triển khai CBDC là gì?",
     "options": [
-      "Thiếu nguyên liệu vàng, chi phí vận chuyển bằng xe bọc thép và không vận hành được cuối tuần",
-      "Lo ngại về quyền riêng tư cá nhân, rủi ro an ninh mạng và nguy cơ người dân rút tiền khỏi ngân hàng thương mại làm suy yếu vai trò NHTM",
-      "Tốc độ giao dịch quá chậm, không thể truy xuất giao dịch và không thanh toán được mệnh giá nhỏ",
-      "Làm tăng mạnh lượng tiền mặt giấy lưu thông và loại bỏ hoàn toàn chính sách tiền tệ"
+      "Thiếu hụt nguồn vàng dự trữ làm bản vị, chi phí vận chuyển bằng xe bọc thép tốn kém và không thể vận hành vào ngày cuối tuần",
+      "Lo ngại quyền riêng tư cá nhân, rủi ro an ninh mạng và nguy cơ rút tiền khỏi NHTM làm suy yếu vai trò trung gian của NHTM",
+      "Tốc độ xử lý giao dịch rất chậm so với séc giấy, không thể truy xuất dòng tiền và không thanh toán được các giao dịch nhỏ lẻ",
+      "Làm tăng mạnh chi phí in ấn tiền mặt giấy lưu thông, loại bỏ hoàn toàn chính sách tiền tệ và không hoạt động liên tục 24/7"
     ],
     "answer": 1,
     "explanation": "Dù mang lại lợi ích lớn về an ninh tài chính và vận hành 24/7, CBDC đối mặt 3 thách thức trọng yếu: (1) lo ngại quyền riêng tư cá nhân do tính truy xuất tập trung; (2) rủi ro an ninh mạng ở quy mô quốc gia; (3) nguy cơ 'phi trung gian hóa' khi người dân rút tiền gửi từ NHTM sang giữ CBDC an toàn tuyệt đối.",
@@ -561,10 +561,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Để hạn chế nguy cơ người dân rút ồ ạt tiền gửi khỏi hệ thống ngân hàng thương mại khi phát hành CBDC (như trường hợp đồng e-CNY), nhiều quốc gia đã áp dụng giải pháp thiết kế nào?",
     "options": [
-      "Trả lãi suất siêu cao cho ví CBDC để thu hút toàn bộ tiền tiết kiệm của dân cư",
-      "Cho phép ví CBDC tự do ẩn danh hoàn toàn và không giới hạn hạn mức chuyển khoản",
-      "Cấm toàn bộ ngân hàng thương mại nhận tiền gửi không kỳ hạn từ người dân",
-      "Áp dụng mô hình 2 tầng (NHTW phát hành, NHTM phân phối), không trả lãi hoặc đặt giới hạn số dư tối đa cho ví CBDC"
+      "Trả mức lãi suất siêu cao cho số dư ví CBDC nhằm thu hút toàn bộ nguồn tiền gửi tiết kiệm nhàn rỗi của hộ gia đình",
+      "Thiết kế ví CBDC hoạt động hoàn toàn ẩn danh như tiền mặt và không giới hạn số dư hay hạn mức chuyển khoản hằng ngày",
+      "Ban hành quy định cấm toàn bộ ngân hàng thương mại nhận tiền gửi không kỳ hạn và tiền gửi tiết kiệm từ dân cư",
+      "Áp dụng mô hình 2 tầng (NHTW phát hành, NHTM phân phối), không trả lãi hoặc giới hạn số dư tối đa cho ví CBDC"
     ],
     "answer": 3,
     "explanation": "Để bảo vệ nguồn vốn huy động và vai trò trung gian của hệ thống NHTM, các NHTW (điển hình như mô hình đồng Nhân dân tệ kỹ thuật số e-CNY) thiết kế CBDC theo mô hình 2 tầng (NHTW phát hành cho NHTM, NHTM phân phối đến công chúng), không trả lãi cho CBDC và/hoặc giới hạn số dư ví CBDC để người dân không rút sạch tiền tiết kiệm khỏi NHTM.",
@@ -583,10 +583,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Một trong những rủi ro vĩ mô lớn nhất nếu Ngân hàng Trung ương phát hành CBDC bán lẻ (Retail CBDC) không giới hạn số dư và trả lãi suất hấp dẫn là gì?",
     "options": [
-      "Làm tăng chi phí in ấn tiền giấy và vận chuyển tiền xu của Kho bạc",
-      "Gây ra hiện tượng 'phi trung gian hóa ngân hàng' (disintermediation) khi người dân ồ ạt rút tiền gửi khỏi NHTM chuyển sang ví CBDC an toàn hơn",
-      "Làm mất hoàn toàn khả năng truy xuất giao dịch chống rửa tiền của Nhà nước",
-      "Biến đồng nội tệ thành tài sản mã hóa phi tập trung tương tự Bitcoin"
+      "Làm tăng đột biến chi phí in ấn tiền giấy polymer, đúc tiền kim loại và chi phí vận chuyển tiền mặt của Kho bạc",
+      "Gây 'phi trung gian hóa ngân hàng' khi người dân ồ ạt rút tiền gửi khỏi NHTM chuyển sang ví CBDC an toàn hơn",
+      "Làm mất hoàn toàn khả năng truy xuất dòng tiền và gây tê liệt các biện pháp giám sát chống rửa tiền của Nhà nước",
+      "Biến đồng nội tệ pháp định thành tài sản mã hóa phi tập trung có giá biến động dữ dội không kiểm soát như Bitcoin"
     ],
     "answer": 1,
     "explanation": "Vì CBDC là khoản nợ trực tiếp của NHTW (rủi ro vỡ nợ bằng 0), nếu không giới hạn số dư hoặc có trả lãi, người dân sẽ rút tiền gửi tại NHTM chuyển sang CBDC — đặc biệt khi kinh tế bất ổn — làm cạn nguồn vốn huy động và gây rủi ro thanh khoản cho hệ thống NHTM. Do đó nhiều nước áp dụng mô hình 2 tầng, không trả lãi và giới hạn số dư ví CBDC.",
@@ -607,10 +607,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "So với các đồng tiền mã hóa tư nhân như Bitcoin, Tiền kỹ thuật số của Ngân hàng Trung ương (CBDC) khác biệt rõ rệt ở điểm nào?",
     "options": [
-      "CBDC được phát hành tập trung bởi NHTW, có giá trị ổn định gắn 1:1 với tiền pháp định và là khoản nợ trực tiếp của NHTW",
-      "CBDC luôn hoạt động hoàn toàn ẩn danh, không cơ quan nhà nước nào kiểm soát được dòng tiền",
-      "CBDC có giá biến động mạnh theo cung cầu đầu cơ và không có tổ chức phát hành đứng ra bảo đảm",
-      "CBDC chỉ được phép giao dịch trên các sàn tiền ảo quốc tế và không có tư cách pháp lý"
+      "CBDC được phát hành tập trung bởi NHTW, giá trị gắn ổn định 1:1 với tiền pháp định và là khoản nợ trực tiếp của NHTW",
+      "CBDC vận hành phi tập trung, luôn hoạt động hoàn toàn ẩn danh và không cơ quan nhà nước nào có thể truy xuất dòng tiền",
+      "CBDC có giá thị trường biến động mạnh theo cung cầu đầu cơ và không có bất kỳ tổ chức phát hành nào đứng ra bảo đảm",
+      "CBDC chỉ được phép giao dịch trên các sàn tiền mã hóa quốc tế và không có tư cách pháp lý trong thanh toán nội địa"
     ],
     "answer": 0,
     "explanation": "CBDC có 3 đặc điểm lõi: (1) Khoản nợ trực tiếp của NHTW, (2) Kiểm soát tập trung bởi NHTW, (3) Có khả năng truy xuất giao dịch, và gắn 1:1 với đồng tiền pháp định. Trái lại, Bitcoin vận hành phi tập trung, không có cơ quan bảo lãnh và giá biến động rất mạnh.",
@@ -652,10 +652,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Về thang đo cung tiền mở rộng từ M1 đến M4 theo tính thanh khoản giảm dần, phát biểu nào sau đây là ĐÚNG?",
     "options": [
-      "M2 = M1 + T + MMF; M3 = M2 + K (Cục Dự trữ Liên bang Mỹ đã ngừng công bố M3 từ năm 2006); M4 = M3 + S",
-      "M2 = M1 + R; M3 = M2 + D; M4 chỉ bao gồm vàng dự trữ tại Kho bạc",
-      "Tính thanh khoản tăng dần từ M1 lên M4 vì M4 chứa nhiều loại tài sản tài chính hơn",
-      "Mỹ ngừng công bố M1 từ năm 2006 và chỉ giữ lại M3 và M4"
+      "M2 = M1 + T + MMF; M3 = M2 + K (Cục Dự trữ Liên bang Mỹ ngừng công bố M3 từ năm 2006); M4 = M3 + S",
+      "M2 = M1 + R; M3 = M2 + D; M4 chỉ bao gồm vàng dự trữ tại Kho bạc và tiền mặt ngoài ngân hàng",
+      "Tính thanh khoản tăng dần từ M1 lên M4 vì khối M4 bao quát nhiều loại tài sản tài chính hơn",
+      "Fed Mỹ đã ngừng công bố M1 từ năm 2006 và hiện chỉ duy trì công bố hai khối cung tiền M3, M4"
     ],
     "answer": 0,
     "explanation": "Thang đo cung tiền được sắp xếp theo tính thanh khoản GIẢM DẦN: M1 = C + D → M2 = M1 + T (tiết kiệm có kỳ hạn) + MMF (cổ phiếu quỹ thị trường tiền tệ bán lẻ) → M3 = M2 + K (tiền gửi tại tổ chức tài chính phi ngân hàng; Fed Mỹ đã ngừng công bố M3 từ năm 2006) → M4 = M3 + S (giấy tờ có giá được chấp nhận thanh toán).",
@@ -676,9 +676,9 @@ window.TTNH_QUESTIONS_123 = [
     "question": "Một khách hàng ra cây ATM rút 2 triệu đồng tiền mặt từ tài khoản thanh toán không kỳ hạn của mình. Giao dịch này tác động như thế nào đến khối tiền hẹp M1 và khối tiền rộng M2?",
     "options": [
       "M1 tăng 2 triệu đồng và M2 tăng 2 triệu đồng",
-      "M1 giảm 2 triệu đồng và M2 không đổi",
-      "M1 không đổi và M2 không đổi",
-      "M1 tăng 2 triệu đồng và M2 không đổi"
+      "M1 giảm 2 triệu đồng và M2 hoàn toàn không đổi",
+      "M1 không đổi và M2 cũng hoàn toàn không đổi",
+      "M1 tăng 2 triệu đồng và M2 hoàn toàn không đổi"
     ],
     "answer": 2,
     "explanation": "Ta có M1 = C + D. Khi rút 2 triệu tiền mặt từ tài khoản thanh toán tại ATM: tiền mặt ngoài lưu thông C tăng thêm 2 triệu (+2tr), đồng thời tiền gửi thanh toán không kỳ hạn D giảm đi 2 triệu (−2tr). Hai khoản mục bù trừ nhau trong cùng khối M1 nên tổng M1 HOÀN TOÀN KHÔNG ĐỔI, và vì M2 = M1 + T + MMF nên M2 cũng không đổi.",
@@ -739,9 +739,9 @@ window.TTNH_QUESTIONS_123 = [
     "question": "Sắp xếp các hình thái tiền tệ sau theo đúng tiến trình lịch sử tiến hóa từ sơ khai đến hiện đại nhất:",
     "options": [
       "Hóa tệ phi kim loại → Hóa tệ kim loại → Tiền pháp định → Tiền điện tử (E-Money) → CBDC",
-      "Tiền pháp định → Hóa tệ kim loại → Séc → CBDC → Hóa tệ phi kim loại",
-      "Hóa tệ kim loại → Hóa tệ phi kim loại → CBDC → Tiền pháp định → E-Money",
-      "Hóa tệ phi kim loại → Tiền pháp định → Hóa tệ kim loại → E-Money → CBDC"
+      "Tiền pháp định → Hóa tệ kim loại → Tiền điện tử (E-Money) → CBDC → Hóa tệ phi kim loại",
+      "Hóa tệ kim loại → Hóa tệ phi kim loại → CBDC → Tiền pháp định → Tiền điện tử (E-Money)",
+      "Hóa tệ phi kim loại → Tiền pháp định → Hóa tệ kim loại → Tiền điện tử (E-Money) → CBDC"
     ],
     "answer": 0,
     "explanation": "Lịch sử tiến hóa của tiền tệ đi theo hướng giảm dần chi phí giao dịch và tách dần khỏi giá trị vật chất: Hóa tệ phi kim loại (muối, vỏ sò, cacao...) → Hóa tệ kim loại (xu vàng bạc từ Lydia) → Tiền pháp định (tiền giấy, polymer) → Thanh toán không tiền mặt & E-Money (séc, thẻ, ví điện tử) → CBDC (tiền kỹ thuật số của NHTW).",
@@ -760,10 +760,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Tìm nhận định SAI trong các phát biểu tổng hợp về kiến thức Chương 1 sau đây:",
     "options": [
-      "Tiền mặt và số dư tài khoản thanh toán đều thuộc khối tiền hẹp M1",
+      "Tiền mặt ngoài lưu thông và số dư tài khoản thanh toán không kỳ hạn đều thuộc khối tiền hẹp M1",
       "Hạn mức thẻ tín dụng chưa chi tiêu và tờ séc giấy đều được tính trực tiếp là tiền trong khối M1",
-      "CBDC bán lẻ hướng tới công chúng thanh toán hàng ngày, còn CBDC bán buôn phục vụ thanh toán liên ngân hàng",
-      "Hóa tệ có giá trị nội tại, còn tiền pháp định có giá trị nội tại nhỏ hơn rất nhiều so với mệnh giá"
+      "CBDC bán lẻ hướng tới công chúng thanh toán hàng ngày, còn CBDC bán buôn phục vụ liên ngân hàng",
+      "Hóa tệ có giá trị nội tại thật, còn tiền pháp định có giá trị nội tại rất nhỏ so với mệnh giá"
     ],
     "answer": 1,
     "explanation": "Bẫy thi kinh điển: Bản thân tờ séc KHÔNG phải là tiền (số dư tài khoản thanh toán mới là tiền), và thẻ tín dụng thực chất là khoản vay ngắn hạn (mua trước trả sau) chứ không phải tiền trong M1. Ba nhận định còn lại đều chính xác tuyệt đối.",
@@ -782,10 +782,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Nếu một nền kinh tế có 1.000 loại hàng hóa và xảy ra lạm phát phi mã, phát biểu nào kết hợp ĐÚNG cả hai kiến thức về chức năng của tiền tệ?",
     "options": [
-      "Nếu không có tiền cần tới 499.500 cặp tỷ giá trao đổi; khi lạm phát phi mã, chức năng lưu giữ giá trị của tiền bị bào mòn nặng nề nhất",
-      "Nếu không có tiền cần tới 999.000 cặp tỷ giá trao đổi; khi lạm phát phi mã, chức năng đo lường giá trị mạnh lên",
-      "Nếu không có tiền chỉ cần 1.000 cặp tỷ giá; khi lạm phát phi mã, tiền mặt có thanh khoản thấp hơn bất động sản",
-      "Nếu không có tiền cần 500.000 cặp tỷ giá; khi lạm phát phi mã, sức mua đồng tiền tăng gấp đôi"
+      "Không có tiền cần 499.500 cặp tỷ giá trao đổi; khi lạm phát phi mã, chức năng lưu giữ giá trị bị bào mòn nặng nề nhất",
+      "Không có tiền cần 999.000 cặp tỷ giá trao đổi; khi lạm phát phi mã, chức năng đo lường giá trị được củng cố mạnh hơn",
+      "Không có tiền chỉ cần 1.000 cặp tỷ giá trao đổi; khi lạm phát phi mã, tiền mặt có thanh khoản thấp hơn bất động sản",
+      "Không có tiền cần 500.000 cặp tỷ giá trao đổi; khi lạm phát phi mã, sức mua đồng tiền pháp định tăng mạnh gấp đôi"
     ],
     "answer": 0,
     "explanation": "Với N = 1.000 loại hàng hóa, số cặp tỷ giá trao đổi trực tiếp không dùng tiền là N(N−1)/2 = 1.000 × 999 / 2 = 499.500 cặp giá (gần nửa triệu cặp giá). Đồng thời, khi lạm phát phi mã xảy ra, sức mua của đồng tiền sụt giảm nhanh chóng làm suy yếu nặng nề nhất chức năng lưu giữ giá trị.",
@@ -804,10 +804,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Ba mảnh ghép cốt lõi cấu thành hệ sinh thái Thị trường Tài chính được phân chia theo kỳ hạn công cụ và đối tượng giao dịch là gì?",
     "options": [
-      "Thị trường bất động sản, Thị trường hàng hóa phái sinh và Thị trường vàng",
-      "Thị trường sơ cấp, Thị trường đấu thầu và Thị trường bảo hiểm nhân thọ",
+      "Thị trường bất động sản thương mại, Thị trường hàng hóa phái sinh và Thị trường vàng vật chất",
+      "Thị trường sơ cấp phát hành mới, Thị trường đấu thầu trái phiếu và Thị trường bảo hiểm nhân thọ",
       "Thị trường tiền tệ (< 1 năm), Thị trường vốn (≥ 1 năm & cổ phiếu) và Thị trường ngoại hối (FX)",
-      "Thị trường nội địa, Thị trường liên ngân hàng và Thị trường tiền mã hóa"
+      "Thị trường nội địa bán lẻ, Thị trường liên ngân hàng ngắn hạn và Thị trường tiền mã hóa tự do"
     ],
     "answer": 2,
     "explanation": "Hệ sinh thái Thị trường Tài chính gồm 3 mảnh ghép cốt lõi: (1) Thị trường tiền tệ giao dịch công cụ nợ ngắn hạn dưới 1 năm; (2) Thị trường vốn giao dịch công cụ nợ dài hạn từ 1 năm trở lên và cổ phiếu không có ngày đáo hạn; (3) Thị trường ngoại hối (FX) giao dịch các đồng tiền quốc tế.",
@@ -826,10 +826,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Điểm phân biệt cơ bản nhất về kỳ hạn giữa Thị trường Tiền tệ và Thị trường Vốn là gì?",
     "options": [
-      "Thị trường tiền tệ chỉ dành cho cá nhân, còn thị trường vốn chỉ dành cho Chính phủ",
-      "Thị trường tiền tệ giao dịch công cụ ngắn hạn dưới 1 năm; thị trường vốn giao dịch công cụ dài hạn từ 1 năm trở lên và cổ phiếu không có ngày đáo hạn",
-      "Thị trường tiền tệ chỉ mua bán tiền mặt, còn thị trường vốn chỉ mua bán vàng miếng",
-      "Thị trường tiền tệ có kỳ hạn từ 1 đến 3 năm; thị trường vốn có kỳ hạn trên 10 năm"
+      "Thị trường tiền tệ chỉ phục vụ nhu cầu vay tiêu dùng cá nhân; còn thị trường vốn chỉ phục vụ Chính phủ phát hành nợ",
+      "Thị trường tiền tệ giao dịch công cụ dưới 1 năm; còn thị trường vốn giao dịch công cụ từ 1 năm trở lên và cổ phiếu",
+      "Thị trường tiền tệ chỉ mua bán tiền mặt và ngoại tệ giấy; còn thị trường vốn chỉ giao dịch vàng miếng và bất động sản",
+      "Thị trường tiền tệ giao dịch công cụ kỳ hạn từ 1 đến 3 năm; còn thị trường vốn chỉ giao dịch chứng khoán trên 10 năm"
     ],
     "answer": 1,
     "explanation": "Mốc ranh giới chuẩn theo kỳ hạn ban đầu là 1 năm: công cụ trên Thị trường Tiền tệ có kỳ hạn dưới 1 năm (< 1 năm), còn Thị trường Vốn phục vụ nhu cầu đầu tư dài hạn gồm công cụ nợ có kỳ hạn từ 1 năm trở lên (≥ 1 năm) và cổ phiếu (vốn chủ sở hữu không có ngày đáo hạn).",
@@ -868,10 +868,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Một doanh nghiệp bán lẻ thu về 50 tỷ đồng tiền hàng dịp Tết nhưng 2 tháng nữa mới phải thanh toán cho nhà cung cấp. Việc doanh nghiệp đưa 50 tỷ đồng này đầu tư vào các công cụ trên Thị trường Tiền tệ minh họa cho mục đích cốt lõi nào?",
     "options": [
-      "Huy động vốn chủ sở hữu vĩnh viễn để mua sắm nhà máy mới",
-      "Lưu trữ nguồn vốn tạm thời nhàn rỗi một cách an toàn và sinh lời ngắn hạn thay vì để tiền nằm chết",
-      "Đầu cơ bất động sản dài hạn nhằm tối đa hóa lãi vốn sau 5 năm",
-      "Phòng ngừa rủi ro biến động tỷ giá ngoại hối trong dài hạn"
+      "Huy động nguồn vốn chủ sở hữu vĩnh viễn từ cổ đông để đầu tư xây dựng nhà máy sản xuất mới",
+      "Lưu trữ nguồn vốn tạm thời nhàn rỗi an toàn và sinh lời ngắn hạn thay vì để tiền nằm chết",
+      "Đầu cơ bất động sản và cổ phiếu dài hạn nhằm tối đa hóa lãi vốn sau chu kỳ kinh doanh 5 năm",
+      "Phòng ngừa rủi ro biến động tỷ giá ngoại hối kéo dài cho các hợp đồng nhập khẩu nhiều năm"
     ],
     "answer": 1,
     "explanation": "Thị trường Tiền tệ có 2 mục đích cốt lõi: (1) Giúp các tổ chức có nguồn vốn tạm thời nhàn rỗi tìm nơi lưu trữ an toàn và sinh lời ngắn hạn (như DN bán lẻ tạm giữ 50 tỷ trong 2 tháng); (2) Cung ứng nguồn vốn kịp thời cho các bên đang thiếu hụt thanh khoản ngắn hạn.",
@@ -889,10 +889,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Sáu nhóm chủ thể tham gia chính trên Thị trường Tiền tệ bao gồm những đối tượng nào?",
     "options": [
-      "Kho bạc Nhà nước, Ngân hàng Trung ương, NHTM, Doanh nghiệp, Tổ chức tài chính khác (bảo hiểm, quỹ hưu trí) và Cá nhân",
-      "Chỉ bao gồm Ngân hàng Trung ương và các Ngân hàng thương mại",
-      "Chỉ bao gồm Kho bạc Nhà nước, Sở Giao dịch Chứng khoán và công ty xuất nhập khẩu",
-      "Quỹ Tiền tệ Quốc tế, Ngân hàng Thế giới, Chính phủ nước ngoài và cá nhân"
+      "Kho bạc Nhà nước, NHTW, NHTM, Doanh nghiệp, Tổ chức tài chính khác (bảo hiểm, quỹ hưu trí) và Cá nhân",
+      "Chỉ bao gồm Ngân hàng Trung ương cùng các Ngân hàng thương mại lớn trực tiếp vay mượn dự trữ với nhau",
+      "Chỉ bao gồm Kho bạc Nhà nước, Sở Giao dịch Chứng khoán, công ty bảo hiểm và doanh nghiệp xuất nhập khẩu",
+      "Quỹ Tiền tệ Quốc tế (IMF), Ngân hàng Thế giới (WB), Chính phủ nước ngoài, ngân hàng đầu tư và cá nhân"
     ],
     "answer": 0,
     "explanation": "Trên sân chơi Thị trường Tiền tệ có đúng 6 nhóm chủ thể tham gia chính: (1) Kho bạc Nhà nước; (2) Ngân hàng Trung ương; (3) Ngân hàng thương mại; (4) Doanh nghiệp; (5) Các tổ chức tài chính khác như công ty bảo hiểm, quỹ hưu trí; (6) Các cá nhân.",
@@ -910,10 +910,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Về cơ chế phát hành và trả lợi tức, đặc điểm bản chất nào sau đây là ĐÚNG đối với Tín phiếu Kho bạc (TPKB)?",
     "options": [
-      "Do doanh nghiệp tư nhân phát hành và trả lãi coupon định kỳ hàng tháng",
-      "Do Kho bạc Nhà nước hoặc NHTW phát hành nhằm bù đắp thiếu hụt ngân sách tạm thời, bán theo cơ chế chiết khấu (giá mua P < mệnh giá F), không trả lãi định kỳ",
-      "Được bán cao hơn mệnh giá và có thời hạn tối thiểu 5 năm",
-      "Chỉ cho phép ngân hàng nước ngoài mua và không thể chuyển nhượng trước hạn"
+      "Do doanh nghiệp tư nhân niêm yết phát hành bổ sung vốn dài hạn, bán đúng mệnh giá và trả lãi coupon hằng tháng",
+      "Do Kho bạc Nhà nước hoặc NHTW phát hành bù đắp thiếu hụt ngân sách, bán chiết khấu (P < F), không trả lãi định kỳ",
+      "Do Chính phủ phát hành với giá bán cao hơn mệnh giá, có kỳ hạn tối thiểu 5 năm và trả cổ tức theo thu ngân sách",
+      "Chỉ phát hành riêng cho ngân hàng nước ngoài mua bằng ngoại tệ, trả lãi thả nổi hằng quý và cấm chuyển nhượng"
     ],
     "answer": 1,
     "explanation": "Tín phiếu Kho bạc (TPKB) là công cụ an toàn nhất trên Thị trường Tiền tệ, do Kho bạc Nhà nước hoặc NHTW phát hành để bù đắp thiếu hụt ngân sách tạm thời. TPKB KHÔNG trả lãi định kỳ mà bán theo cơ chế chiết khấu (mua giá P < mệnh giá F, đến ngày đáo hạn nhận đúng mệnh giá F), nên lợi tức chính là phần chênh lệch F − P.",
@@ -953,10 +953,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Xét về bản chất kinh tế và tính chất giao dịch, phát biểu nào sau đây là ĐÚNG về Hợp đồng mua lại (Repo)?",
     "options": [
-      "Là khoản vay dài hạn trên 5 năm không cần tài sản bảo đảm và giao dịch sôi động trên thị trường thứ cấp",
-      "Là cổ phiếu ưu đãi được ngân hàng cam kết mua lại sau 10 năm",
+      "Là khoản vay dài hạn trên 5 năm không cần tài sản bảo đảm, lãi suất cao và giao dịch sôi động trên thị trường thứ cấp",
+      "Là loại cổ phiếu ưu đãi trả cổ tức cố định được ngân hàng thương mại cam kết mua lại nguyên giá sau thời hạn 10 năm",
       "Là khoản vay ngắn hạn có tài sản thế chấp bằng chứng khoán, rủi ro thấp, lãi suất thấp và KHÔNG có thị trường thứ cấp",
-      "Là giấy hứa trả tiền do doanh nghiệp nhỏ phát hành có kỳ hạn trên 365 ngày"
+      "Là giấy hứa trả tiền tín chấp do doanh nghiệp nhỏ phát hành có kỳ hạn trên 365 ngày và niêm yết trên sàn chứng khoán"
     ],
     "answer": 2,
     "explanation": "Trong hợp đồng Repo, một bên bán chứng khoán hôm nay và cam kết mua lại chính chứng khoán đó vào một ngày xác định trong tương lai với giá cao hơn. Về bản chất, Repo là khoản vay ngắn hạn có thế chấp bằng chứng khoán → rủi ro thấp, lãi suất thấp. Điểm bẫy hay ra thi: KHÔNG có thị trường thứ cấp cho hợp đồng Repo!",
@@ -974,10 +974,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "So sánh Chứng chỉ tiền gửi có thể chuyển nhượng (CCTG) và Chấp phiếu Ngân hàng (CPNH), nhận định nào sau đây là CHÍNH XÁC?",
     "options": [
-      "CCTG là công cụ vô danh do NHTM phát hành (2 tuần – 1 năm) dễ mua bán thứ cấp; CPNH là hối phiếu được ngân hàng đóng dấu 'chấp nhận' thanh toán, phổ biến trong xuất nhập khẩu",
-      "CCTG ghi tên chính chủ không thể chuyển nhượng như sổ tiết kiệm; CPNH do Kho bạc Nhà nước phát hành",
-      "Cả CCTG và CPNH đều không có thị trường thứ cấp và chỉ dùng để vay vốn dài hạn trên 5 năm",
-      "CCTG chỉ dùng trong thương mại quốc tế; CPNH chỉ do doanh nghiệp không cần ngân hàng bảo chứng phát hành"
+      "CCTG là công cụ vô danh do NHTM phát hành (2 tuần – 1 năm) dễ mua bán thứ cấp; CPNH là hối phiếu được NH chấp nhận thanh toán trong XNK",
+      "CCTG ghi tên chính chủ không thể chuyển nhượng như sổ tiết kiệm thông thường; CPNH do Kho bạc Nhà nước trực tiếp phát hành bù đắp ngân sách",
+      "Cả CCTG và CPNH đều không có thị trường thứ cấp giao dịch lại và chỉ được các tập đoàn dùng để huy động vốn đầu tư dài hạn trên 5 năm",
+      "CCTG chỉ dùng thanh toán trong thương mại quốc tế có bảo lãnh; còn CPNH do doanh nghiệp tự phát hành không cần ngân hàng đóng dấu chấp nhận"
     ],
     "answer": 0,
     "explanation": "Phân biệt rõ hai công cụ:\n• CCTG (CD có thể chuyển nhượng): NHTM phát hành kỳ hạn 2 tuần đến 1 năm, là công cụ VÔ DANH nên chuyển nhượng dễ dàng trên thị trường thứ cấp; lợi tức gồm tiền lãi + chênh lệch giá mua bán.\n• CPNH (Banker's Acceptance): cực kỳ phổ biến trong xuất nhập khẩu — nhà xuất khẩu phát hành hối phiếu đòi nợ, ngân hàng đóng dấu 'chấp nhận' thanh toán để nhà xuất khẩu yên tâm giữ đến hạn hoặc bán chiết khấu lấy tiền sớm.",
@@ -1018,10 +1018,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Trên thị trường tài chính, vai trò kinh tế quan trọng nhất của thị trường thứ cấp (Secondary Market) là gì?",
     "options": [
-      "Trực tiếp cung cấp vốn mới cho doanh nghiệp phát hành chứng khoán lần đầu",
+      "Trực tiếp huy động và cung cấp nguồn vốn mới cho doanh nghiệp khi phát hành chứng khoán lần đầu",
       "Tạo tính thanh khoản cho các chứng khoán đã phát hành và xác định giá thị trường của chúng",
-      "Chỉ dành cho Ngân hàng Trung ương phát hành tiền giấy mới ra lưu thông",
-      "Đảm bảo mọi nhà đầu tư mua cổ phiếu đều chắc chắn có lãi và không bao giờ lỗ"
+      "Là kênh duy nhất dành cho Ngân hàng Trung ương phát hành tiền giấy mới đưa vào lưu thông",
+      "Bảo đảm mọi nhà đầu tư mua cổ phiếu trên sàn đều chắc chắn thu lãi dương và không bị thua lỗ"
     ],
     "answer": 1,
     "explanation": "Thị trường sơ cấp là nơi chứng khoán được bán lần đầu để huy động vốn mới cho tổ chức phát hành. Thị trường thứ cấp (nơi nhà đầu tư mua đi bán lại chứng khoán đã phát hành) tuy không trực tiếp mang vốn mới về cho doanh nghiệp nhưng cực kỳ quan trọng vì tạo thanh khoản và định giá thị trường, giúp nhà đầu tư yên tâm mua ở thị trường sơ cấp.",
@@ -1041,10 +1041,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Vì sao Tín phiếu Kho bạc (Treasury Bills) thường được xem là công cụ có mức rủi ro vỡ nợ thấp nhất trên thị trường tiền tệ?",
     "options": [
-      "Vì Tín phiếu Kho bạc có kỳ hạn dài trên 10 năm và trả lãi coupon hàng tháng",
-      "Vì do Chính phủ phát hành (bảo đảm bằng quyền thu thuế và phát hành tiền), kỳ hạn ngắn dưới 1 năm và thanh khoản cực cao",
-      "Vì được thế chấp bằng vàng vật chất tại từng ngân hàng thương mại",
-      "Vì doanh nghiệp phát hành luôn có lợi nhuận tăng trưởng trên 50%/năm"
+      "Vì có kỳ hạn rất dài trên 10 năm, trả lãi coupon cố định hàng tháng và được niêm yết độc quyền trên sàn chứng khoán",
+      "Vì do Chính phủ phát hành (bảo đảm bằng quyền thu thuế và phát hành tiền), kỳ hạn dưới 1 năm và thanh khoản cực cao",
+      "Vì mỗi tín phiếu đều được thế chấp trực tiếp bằng lượng vàng vật chất tương ứng lưu giữ tại từng ngân hàng thương mại",
+      "Vì các doanh nghiệp phát hành tín phiếu kho bạc luôn có tốc độ tăng trưởng lợi nhuận trên 50%/năm và không vay nợ"
     ],
     "answer": 1,
     "explanation": "Tín phiếu Kho bạc do Chính phủ (Bộ Tài chính/Kho bạc) phát hành với kỳ hạn ngắn (< 1 năm), được bảo đảm bằng uy tín quốc gia và nguồn thu ngân sách, đồng thời có thị trường giao dịch thứ cấp cực kỳ sâu rộng nên rủi ro vỡ nợ gần như bằng 0.",
@@ -1148,10 +1148,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Tìm phát biểu SAI trong các nhận định tổng hợp kiến thức trọng tâm Chương 2 sau đây:",
     "options": [
-      "Hợp đồng mua lại (Repo) có bản chất là vay ngắn hạn thế chấp chứng khoán và không có thị trường thứ cấp",
-      "Giá trái phiếu đang lưu hành luôn biến động ngược chiều với lãi suất thị trường vì tiền lãi coupon đã bị khóa cứng",
-      "Đối tượng mua bán chủ yếu trên thị trường ngoại hối là các khoản tiền gửi ngân hàng bằng các đồng tiền khác nhau",
-      "Khi bán Tín phiếu Kho bạc trước đáo hạn trên thị trường thứ cấp, công thức tính lợi suất bắt buộc phải lấy mệnh giá F trừ giá mua PP và chia cho tổng kỳ hạn gốc"
+      "Hợp đồng mua lại (Repo) có bản chất là khoản vay ngắn hạn có thế chấp bằng chứng khoán và hoàn toàn không có thị trường thứ cấp",
+      "Giá trái phiếu đang lưu hành luôn biến động ngược chiều với lãi suất thị trường do tiền lãi coupon đã bị khóa cứng không thay đổi",
+      "Đối tượng mua bán chủ yếu trên thị trường ngoại hối là các khoản tiền gửi ngân hàng ghi bằng các đồng tiền quốc tế khác nhau",
+      "Khi bán TPKB trước đáo hạn, công thức tính lợi suất bắt buộc phải lấy mệnh giá F trừ giá mua PP và chia cho tổng kỳ hạn gốc"
     ],
     "answer": 3,
     "explanation": "Phát biểu cuối là SAI (bẫy thi cực phổ biến!): khi bán TPKB trước ngày đáo hạn, công thức đúng là Y = (SP − PP) / PP × (365 / n), phải dùng GIÁ BÁN THỰC TẾ (SP) chứ KHÔNG dùng mệnh giá F, và dùng SỐ NGÀY THỰC NẮM (n) chứ KHÔNG dùng tổng kỳ hạn gốc!",
@@ -1192,10 +1192,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chính quyền một thành phố phát hành hai đợt trái phiếu đô thị: Đợt A để xây trường học công lập và công viên miễn phí; Đợt B để xây tuyến cầu thu phí và tuyến tàu điện metro bán vé. Đợt A và Đợt B lần lượt thuộc loại trái phiếu nào và dùng nguồn nào để trả nợ?",
     "options": [
-      "Đợt A là Trái phiếu Doanh thu (trả bằng học phí); Đợt B là Trái phiếu Nghĩa vụ chung (trả bằng thuế)",
-      "Đợt A là Trái phiếu Nghĩa vụ chung (trả bằng nguồn thuế chung của địa phương); Đợt B là Trái phiếu Doanh thu (trả bằng chính tiền thu phí/vé của dự án)",
-      "Cả hai đợt đều là Trái phiếu Chính phủ Trung ương bảo lãnh thanh toán",
-      "Cả hai đợt đều là Trái phiếu Doanh nghiệp trả bằng lợi nhuận chia cổ tức"
+      "Đợt A là Trái phiếu Doanh thu (trả nợ bằng học phí thu được); Đợt B là Trái phiếu Nghĩa vụ chung (trả nợ bằng ngân sách thuế chung)",
+      "Đợt A là Trái phiếu Nghĩa vụ chung (trả bằng nguồn thuế chung địa phương); Đợt B là Trái phiếu Doanh thu (trả bằng tiền phí/vé dự án)",
+      "Cả hai đợt đều là Trái phiếu Chính phủ Trung ương phát hành và được bảo lãnh thanh toán trực tiếp bằng nguồn dự trữ ngoại hối quốc gia",
+      "Cả hai đợt đều là Trái phiếu Doanh nghiệp do nhà thầu thi công phát hành và trả nợ bằng lợi nhuận sau thuế sau khi chia cổ tức cổ đông"
     ],
     "answer": 1,
     "explanation": "Phân biệt 2 nhánh Trái phiếu Đô thị cực dễ nhầm trong đề thi:\n• Trái phiếu Nghĩa vụ chung: tài trợ công trình công cộng không thu vé (trường học, công viên...) → lấy nguồn THUẾ CHUNG của địa phương trả nợ.\n• Trái phiếu Doanh thu: tài trợ công trình có nguồn thu riêng (cầu thu phí, metro, nhà máy nước...) → lấy chính TIỀN THU PHÍ/DOANH THU của dự án đó để trả gốc và lãi.",
@@ -1213,10 +1213,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Tại sao Trái phiếu Doanh nghiệp cùng kỳ hạn thường phải chào bán với mức lãi suất coupon cao hơn hẳn so với Trái phiếu Chính phủ?",
     "options": [
-      "Vì Trái phiếu Doanh nghiệp luôn được miễn thuế thu nhập cá nhân trên toàn quốc",
-      "Vì doanh nghiệp không bao giờ bị phá sản nên thu hút nhiều người mua hơn",
-      "Vì Trái phiếu Doanh nghiệp có rủi ro làm ăn thua lỗ hoặc mất khả năng thanh toán cao hơn Chính phủ, nên phải trả lãi cao hơn để bù đắp rủi ro",
-      "Vì pháp luật bắt buộc mọi công ty phải trả lãi tối thiểu gấp đôi Chính phủ"
+      "Vì Trái phiếu Doanh nghiệp luôn được miễn hoàn toàn thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp trên toàn quốc",
+      "Vì doanh nghiệp lớn không bao giờ gặp rủi ro phá sản nên luôn đặt lãi suất cao hơn để thu hút thêm nhiều cổ đông mua",
+      "Vì doanh nghiệp có rủi ro thua lỗ hoặc mất khả năng thanh toán cao hơn Chính phủ, nên phải trả lãi cao hơn để bù rủi ro",
+      "Vì pháp luật thị trường chứng khoán bắt buộc mọi công ty niêm yết phải trả lãi suất coupon tối thiểu gấp đôi Chính phủ"
     ],
     "answer": 2,
     "explanation": "Theo nguyên lý đánh đổi rủi ro – lợi suất (Risk–Return Trade-off): Trái phiếu Chính phủ được đảm bảo bằng uy tín quốc gia và nguồn thu thuế nên gần như không có rủi ro vỡ nợ; ngược lại doanh nghiệp có thể thua lỗ hoặc mất khả năng trả nợ, do đó phải trả phần bù rủi ro thông qua lãi suất coupon cao hơn mới thuyết phục được nhà đầu tư.",
@@ -1234,10 +1234,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Khi nhà đầu tư mua một tờ Trái phiếu doanh nghiệp, tư cách pháp lý của nhà đầu tư là gì và 3 thông số cố định luôn được in sẵn trên tờ trái phiếu gồm những gì?",
     "options": [
-      "Là chủ sở hữu công ty; 3 thông số: Cổ tức dự kiến, Quyền biểu quyết, Giá đóng cửa",
-      "Là cổ đông chiến lược; 3 thông số: Mệnh giá, Tỷ lệ cổ tức biến động, Vốn điều lệ",
+      "Là chủ sở hữu công ty phát hành; 3 thông số cố định: Tỷ lệ cổ tức dự kiến, Quyền biểu quyết cổ đông và Giá đóng cửa",
+      "Là cổ đông chiến lược dài hạn; 3 thông số cố định: Mệnh giá cổ phần, Tỷ lệ cổ tức biến động hàng năm và Vốn điều lệ",
       "Là CHỦ NỢ của tổ chức phát hành; 3 thông số khóa cứng: Mệnh giá (gốc), Lãi suất Coupon cố định và Kỳ hạn đáo hạn",
-      "Là bên nhận bảo lãnh; 3 thông số: Tỷ giá giao ngay, Phí quyền chọn và Kỳ hạn"
+      "Là bên nhận bảo lãnh thanh toán; 3 thông số cố định: Tỷ giá giao ngay, Phí quyền chọn tiền tệ và Kỳ hạn thanh toán"
     ],
     "answer": 2,
     "explanation": "Mua trái phiếu thực chất là CHO VAY TIỀN — nhà đầu tư là CHỦ NỢ, tổ chức phát hành là người đi vay (không phải chủ sở hữu công ty). Trên tờ trái phiếu in sẵn 3 thông số cố định: (1) Mệnh giá (gốc hoàn trả khi đáo hạn), (2) Lãi suất Coupon khóa cứng (tiền lãi trả đều mỗi kỳ), (3) Kỳ hạn đáo hạn.",
@@ -1277,10 +1277,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Nguyên nhân gốc rễ giải thích tại sao Giá Trái phiếu đang lưu hành luôn biến động NGƯỢC CHIỀU với Lãi suất thị trường là gì?",
     "options": [
-      "Vì mệnh giá trái phiếu tăng lên mỗi khi ngân hàng tăng lãi suất",
-      "Vì tiền lãi coupon in trên tờ trái phiếu cũ đã bị KHÓA CỨNG không đổi, nên giá mua bán trái phiếu phải co giãn ngược chiều để cân bằng lợi suất với thị trường mới",
-      "Vì tổ chức phát hành tự ý cắt giảm tiền gốc khi lãi suất tăng",
-      "Vì nhà đầu tư luôn ưa thích mua trái phiếu cũ có lãi thấp hơn trái phiếu mới"
+      "Vì mệnh giá hoàn trả khi đáo hạn của tờ trái phiếu cũ tự động tăng lên mỗi khi ngân hàng trung ương nâng lãi suất điều hành",
+      "Vì tiền lãi coupon in trên trái phiếu cũ đã bị khóa cứng không đổi, nên giá bán phải co giãn ngược chiều để cân bằng lợi suất",
+      "Vì tổ chức phát hành có quyền đơn phương cắt giảm một phần tiền gốc hoàn trả mỗi khi mặt bằng lãi suất thị trường tăng cao",
+      "Vì nhà đầu tư trên thị trường thứ cấp luôn sẵn sàng trả giá cao hơn để mua trái phiếu cũ có lãi coupon thấp hơn trái phiếu mới"
     ],
     "answer": 1,
     "explanation": "Bí mật nằm ở chỗ tiền lãi coupon của tờ trái phiếu cũ bị KHÓA CỨNG (không thể tự sửa theo lãi suất thị trường mới). Vì dòng tiền nhận về cố định, khi lãi suất thị trường tăng thì tờ cũ kém hấp dẫn hơn → giá bán buộc phải GIẢM để người mua mới đạt được đúng mức lợi suất thị trường; và ngược lại khi lãi suất giảm thì giá trái phiếu cũ TĂNG lên.",
@@ -1319,10 +1319,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Vẫn tờ Trái phiếu mệnh giá 100 triệu đồng, lãi suất coupon 8%/năm và còn đúng 1 năm nữa đáo hạn (thu về 108 triệu đồng sau 1 năm). Nếu lãi suất thị trường giảm mạnh xuống còn 5%/năm, giá bán hợp lý hiện tại của tờ trái phiếu cũ này sẽ thay đổi như thế nào?",
     "options": [
-      "Giảm xuống còn 97,1 triệu đồng",
-      "Giữ nguyên đúng bằng mệnh giá 100,0 triệu đồng",
-      "Tăng lên 108,0 triệu đồng",
-      "Tăng lên khoảng 102,9 triệu đồng"
+      "Giảm xuống dưới mệnh giá, còn khoảng 97,1 triệu đồng",
+      "Giữ nguyên đúng bằng mệnh giá gốc là 100,0 triệu đồng",
+      "Tăng vọt lên đúng bằng tổng thu hồi 108,0 triệu đồng",
+      "Tăng lên vượt mệnh giá, đạt khoảng 102,9 triệu đồng"
     ],
     "answer": 3,
     "explanation": "Khi lãi suất thị trường tụt xuống 5%/năm, tờ trái phiếu cũ trả 8%/năm trở thành hàng hiếm siêu hời khiến người mua sẵn sàng trả giá CAO HƠN mệnh giá:\n• Giá hiện tại P = 108 / (1 + 0,05) = 108 / 1,05 ≈ 102,86 ≈ 102,9 triệu đồng.\n• Kiểm chứng: mua 102,9 triệu, 1 năm sau nhận 108 triệu (lời 5,1 triệu) → 5,1 / 102,9 ≈ 5%/năm! Kết luận: Lãi suất GIẢM → Giá trái phiếu TĂNG vượt mệnh giá.",
@@ -1341,10 +1341,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Một nhà đầu tư đang nắm giữ trái phiếu Chính phủ kỳ hạn còn lại 5 năm với lãi suất coupon cố định 7%/năm. Nếu Ngân hàng Trung ương tăng mạnh lãi suất điều hành khiến lợi suất thị trường tăng lên 10%/năm, điều gì xảy ra với giá thị trường của tờ trái phiếu đó?",
     "options": [
-      "Giá trái phiếu tăng lên cao hơn mệnh giá để bù đắp lạm phát",
-      "Giá trái phiếu không đổi vì mệnh giá và lãi coupon đã ghi cố định trên hợp đồng",
-      "Giá trái phiếu giảm xuống thấp hơn mệnh giá để người mua mới có thể đạt mức lợi suất thực tế 10%/năm",
-      "Tổ chức phát hành tự động nâng lãi suất coupon từ 7% lên 10%"
+      "Giá trái phiếu tăng lên cao hơn mệnh giá để bù đắp trực tiếp áp lực lạm phát đang tăng trong nền kinh tế",
+      "Giá trái phiếu hoàn toàn không đổi vì mệnh giá và lãi suất coupon 7% đã được ghi cố định trên hợp đồng",
+      "Giá trái phiếu giảm xuống thấp hơn mệnh giá để người mua mới đạt được mức lợi suất thực tế 10%/năm",
+      "Tổ chức phát hành sẽ tự động điều chỉnh nâng lãi suất coupon từ 7% lên 10% để giữ giá bằng mệnh giá"
     ],
     "answer": 2,
     "explanation": "Đây là quy luật vàng của trái phiếu: Giá trái phiếu và lãi suất thị trường luôn biến động NGƯỢC CHIỀU nhau. Do tiền lãi coupon 7% bị khóa cứng, khi thị trường trả tới 10%, tờ trái phiếu cũ kém hấp dẫn hơn và buộc phải giảm giá bán dưới mệnh giá để lợi suất đến đáo hạn (YTM) của người mua mới đạt 10%.",
@@ -1363,10 +1363,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Ghép ĐÚNG định nghĩa của bốn công cụ ngoại hối Spot, Forward, Future và Swap:",
     "options": [
-      "Spot thanh toán sau 3 tháng; Forward chuẩn hóa trên sàn; Future thỏa thuận OTC; Swap là quyền chọn mua",
-      "Spot giao ngay (thanh toán T+2); Forward chốt tỷ giá hôm nay giao tương lai; Future chuẩn hóa khối lượng giao dịch tập trung trên sàn; Swap gồm đồng thời 1 mua + 1 bán cùng lượng, khác ngày, chốt cả 2 tỷ giá hôm nay",
-      "Spot là hoán đổi lãi suất; Forward chỉ dành cho cá nhân; Future thanh toán trong 2 ngày làm việc; Swap không chốt tỷ giá trước",
-      "Spot và Future đều không có nghĩa vụ thực hiện hợp đồng khi đáo hạn"
+      "Spot thanh toán sau 3 tháng; Forward chuẩn hóa khối lượng trên sàn; Future thỏa thuận riêng lẻ OTC; Swap là hợp đồng quyền chọn mua không nghĩa vụ",
+      "Spot giao ngay (T+2); Forward chốt tỷ giá giao sau; Future chuẩn hóa trên sàn; Swap gồm 1 mua + 1 bán cùng lượng, khác ngày, chốt 2 tỷ giá hôm nay",
+      "Spot là hoán đổi lãi suất; Forward chỉ dành cho cá nhân du lịch; Future thanh toán trong 2 ngày làm việc; Swap không chốt trước hai mức tỷ giá",
+      "Spot và Forward đều chuẩn hóa giao dịch tập trung trên sàn; Future và Swap đều cho người mua quyền chọn không bắt buộc thực hiện khi đáo hạn"
     ],
     "answer": 1,
     "explanation": "Ghi nhớ nhanh 4 công cụ đầu tiên trên thị trường FX:\n• Spot (Giao ngay): ký hôm nay, thanh toán chuyển giao trong vòng 2 ngày làm việc (T+2).\n• Forward (Kỳ hạn): chốt tỷ giá cố định hôm nay, giao nhận vào một ngày tương lai (thỏa thuận linh hoạt).\n• Future (Tương lai): ấn định trước tỷ giá giống Forward nhưng được TIÊU CHUẨN HÓA khối lượng và giao dịch tập trung trên sàn.\n• Swap (Hoán đổi): đồng thời 1 giao dịch mua + 1 giao dịch bán cùng số lượng của một đồng tiền, khác ngày thực hiện, chốt cả 2 tỷ giá ngay hôm ký.",
@@ -1385,10 +1385,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Từ khóa cốt lõi phân biệt Hợp đồng Quyền chọn tiền tệ (Option) với Hợp đồng Kỳ hạn (Forward) và Hợp đồng Tương lai (Future) là gì?",
     "options": [
-      "Người mua quyền chọn bắt buộc phải giao dịch ngoại tệ bất kể tỷ giá thị trường biến động ra sao",
-      "Quyền chọn chỉ áp dụng cho đồng USD và thanh toán bắt buộc trong vòng T+2",
-      "Người mua quyền chọn luôn được miễn mọi chi phí và hưởng chênh lệch lãi suất không giới hạn",
-      "Người mua quyền chọn CÓ QUYỀN nhưng KHÔNG CÓ NGHĨA VỤ mua (Call Option) hoặc bán (Put Option) ngoại tệ tại tỷ giá thỏa thuận trước"
+      "Người mua quyền chọn bắt buộc phải thực hiện giao dịch ngoại tệ khi đáo hạn bất kể tỷ giá thị trường biến động ra sao",
+      "Quyền chọn tiền tệ chỉ áp dụng duy nhất cho đồng USD và bắt buộc thanh toán chuyển giao trong vòng 2 ngày làm việc T+2",
+      "Người mua quyền chọn luôn được miễn mọi khoản phí hợp đồng và được ngân hàng đảm bảo hưởng chênh lệch lãi suất tối đa",
+      "Người mua quyền chọn CÓ QUYỀN nhưng KHÔNG CÓ NGHĨA VỤ mua (Call) hoặc bán (Put) ngoại tệ tại tỷ giá thỏa thuận trước"
     ],
     "answer": 3,
     "explanation": "Điểm tinh vi và là từ khóa vàng của Hợp đồng Quyền chọn (Option): người mua quyền chọn CÓ QUYỀN nhưng KHÔNG CÓ NGHĨA VỤ thực hiện giao dịch mua (Call Option) hay bán (Put Option) tại tỷ giá đã chốt. Ngược lại, Forward và Future đều mang tính bắt buộc thực hiện nghĩa vụ cho cả hai bên.",
@@ -1407,10 +1407,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Một công ty nhập khẩu linh kiện cần thanh toán 1 triệu USD sau 3 tháng và chốt tỷ giá 25.500 đồng/USD. Sau 3 tháng, tỷ giá thị trường thực tế giảm xuống còn 24.800 đồng/USD. So sánh kết quả giữa việc công ty dùng Hợp đồng Kỳ hạn (Forward) và Hợp đồng Quyền chọn mua (Call Option) ở mức 25.500 đồng:",
     "options": [
-      "Với Forward, công ty được quyền bỏ hợp đồng ra mua 24.800 đồng; với Call Option, công ty bắt buộc mua 25.500 đồng",
-      "Với cả Forward và Call Option, công ty đều bắt buộc phải mua đủ 1 triệu USD ở mức 25.500 đồng",
-      "Với Forward, công ty BẮT BUỘC mua ở mức 25.500 đồng; còn với Call Option, công ty có quyền BỎ KHÔNG THỰC HIỆN quyền chọn và ra thị trường mua rẻ hơn ở 24.800 đồng",
-      "Với Call Option, công ty chỉ có lợi khi tỷ giá giảm, còn khi tỷ giá tăng lên 26.500 đồng thì phải mua giá 26.500 đồng"
+      "Với Forward, công ty được quyền bỏ hợp đồng để ra mua 24.800 đồng; còn với Call Option, công ty bắt buộc phải mua đủ ở mức 25.500 đồng",
+      "Với cả Forward và Call Option, công ty đều có nghĩa vụ bắt buộc phải mua đủ 1 triệu USD tại mức tỷ giá đã chốt 25.500 đồng khi đáo hạn",
+      "Với Forward, công ty BẮT BUỘC mua ở mức 25.500 đồng; còn với Call Option, công ty được bỏ quyền để ra thị trường mua rẻ hơn ở 24.800 đồng",
+      "Với Call Option, công ty chỉ có lợi khi tỷ giá giảm xuống 24.800 đồng; còn khi tỷ giá tăng vọt lên 26.500 đồng thì phải mua giá 26.500 đồng"
     ],
     "answer": 2,
     "explanation": "Ví dụ thực chiến kinh điển về nhập khẩu 1 triệu USD (chốt 25.500đ):\n• Hợp đồng Forward mang tính bắt buộc → dù USD hạ xuống 24.800đ vẫn phải mua giá 25.500đ.\n• Quyền chọn mua Call Option: nếu USD tăng vọt lên 26.500đ thì thực hiện quyền mua rẻ ở 25.500đ; còn nếu USD giảm xuống 24.800đ thì BỎ QUYỀN (vì không có nghĩa vụ) và ra thị trường mua giá 24.800đ!",
@@ -1428,10 +1428,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "So sánh Cổ phiếu Phổ thông và Cổ phiếu Ưu đãi theo 3 tiêu chí (cổ tức, quyền bỏ phiếu, thứ tự bồi thường), phát biểu nào sau đây là ĐÚNG?",
     "options": [
-      "Cổ phiếu phổ thông có cổ tức biến động theo lợi nhuận, CÓ quyền bỏ phiếu bầu HĐQT; Cổ phiếu ưu đãi có cổ tức cố định, thường KHÔNG có quyền bỏ phiếu nhưng được ưu tiên bồi thường trước cổ đông phổ thông",
-      "Cổ phiếu ưu đãi có quyền bỏ phiếu gấp đôi cổ phiếu phổ thông và nhận cổ tức biến động theo doanh thu",
-      "Cổ phiếu phổ thông được hoàn trả tài sản trước cả chủ nợ trái phiếu khi công ty giải thể",
-      "Cả hai loại cổ phiếu đều có ngày đáo hạn bắt buộc sau 5 năm giống như trái phiếu"
+      "CP phổ thông: cổ tức biến động, CÓ quyền bỏ phiếu; CP ưu đãi: cổ tức cố định, thường KHÔNG bỏ phiếu nhưng bồi thường trước CP phổ thông",
+      "CP ưu đãi có quyền bỏ phiếu gấp đôi CP phổ thông, nhận cổ tức biến động theo doanh thu và chỉ được bồi thường sau cùng khi giải thể",
+      "CP phổ thông có mức cổ tức cố định hằng năm, không có quyền bầu HĐQT và được hoàn trả tài sản trước cả chủ nợ trái phiếu khi phá sản",
+      "Cả hai loại cổ phiếu đều có ngày đáo hạn bắt buộc sau 5 năm như trái phiếu, đều không có quyền bỏ phiếu và nhận bồi thường ngang chủ nợ"
     ],
     "answer": 0,
     "explanation": "Ghi nhớ bảng 3 tiêu chí so sánh Cổ phiếu Phổ thông vs Cổ phiếu Ưu đãi:\n1. Cổ tức: Phổ thông biến động theo lợi nhuận ↔ Ưu đãi cố định không đổi.\n2. Quyền bỏ phiếu: Phổ thông CÓ quyền bỏ phiếu ↔ Ưu đãi thường KHÔNG có quyền bỏ phiếu.\n3. Thứ tự bồi thường khi phá sản: Chủ nợ trái phiếu → Cổ đông ưu đãi → Cổ đông phổ thông.",
@@ -1514,10 +1514,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Ba nhóm chủ thể chính trên Thị trường Ngoại hối và vai trò trung tâm tạo thanh khoản thuộc về nhóm nào?",
     "options": [
-      "Ngân hàng thương mại (trung tâm tạo thanh khoản), Ngân hàng Trung ương (can thiệp ổn định tỷ giá khi cần) và Doanh nghiệp XNK cùng cá nhân",
-      "Công ty bảo hiểm (trung tâm), Kho bạc Nhà nước và hộ gia đình",
-      "Sở Giao dịch Chứng khoán (trung tâm), quỹ hưu trí và doanh nghiệp bán lẻ",
-      "Chỉ có duy nhất Ngân hàng Trung ương của các nước được phép mua bán ngoại hối"
+      "Ngân hàng thương mại (trung tâm tạo thanh khoản), Ngân hàng Trung ương (can thiệp tỷ giá khi cần) và Doanh nghiệp XNK cùng cá nhân",
+      "Công ty bảo hiểm (trung tâm tạo thanh khoản), Kho bạc Nhà nước (phát hành ngoại tệ) và các hộ gia đình gửi tiết kiệm ngoại tệ",
+      "Sở Giao dịch Chứng khoán (trung tâm tạo thanh khoản), các quỹ hưu trí tự nguyện và các doanh nghiệp bán lẻ nội địa không có XNK",
+      "Chỉ có duy nhất Ngân hàng Trung ương các quốc gia trực tiếp tạo thanh khoản và cấm ngân hàng thương mại hay cá nhân mua bán ngoại tệ"
     ],
     "answer": 0,
     "explanation": "Thị trường Ngoại hối phục vụ 4 mục đích (chuyển đổi tiền tệ, xác định tỷ giá theo cung cầu, phòng ngừa rủi ro tỷ giá, kinh doanh chênh lệch giá Arbitrage) với 3 chủ thể chính: NHTM đóng vai trò TRUNG TÂM tạo thanh khoản, NHTW tham gia can thiệp ổn định tỷ giá khi cần, và các Doanh nghiệp XNK cùng cá nhân (du học, du lịch...).",
@@ -1558,10 +1558,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Theo quy luật đối xứng của tỷ giá hối đoái, khi đồng NỘI TỆ GIẢM GIÁ so với ngoại tệ thì tác động lên hoạt động xuất nhập khẩu của quốc gia đó như thế nào?",
     "options": [
-      "Hàng hóa trong nước trở nên rẻ hơn tương đối với người nước ngoài → kích thích xuất khẩu, đồng thời làm hàng nhập khẩu đắt hơn",
-      "Hàng hóa trong nước trở nên đắt hơn với người nước ngoài → bất lợi xuất khẩu, hàng nhập khẩu rẻ hơn",
-      "Cả hàng xuất khẩu lẫn hàng nhập khẩu đều giảm giá mạnh như nhau",
-      "Tỷ giá chỉ ảnh hưởng đến giá cổ phiếu chứ không làm thay đổi giá tương đối giữa hàng nội và hàng ngoại"
+      "Hàng trong nước rẻ hơn tương đối với người nước ngoài → kích thích xuất khẩu, đồng thời làm hàng nhập khẩu đắt hơn",
+      "Hàng trong nước đắt hơn tương đối với người nước ngoài → gây bất lợi xuất khẩu, đồng thời làm hàng nhập khẩu rẻ hơn",
+      "Cả hàng xuất khẩu lẫn hàng nhập khẩu đều đồng loạt giảm giá mạnh như nhau khiến cán cân thương mại không thay đổi",
+      "Tỷ giá chỉ ảnh hưởng đến thị trường cổ phiếu chứ không làm thay đổi mức giá tương đối giữa hàng nội và hàng ngoại"
     ],
     "answer": 0,
     "explanation": "Quy luật đối xứng về tỷ giá:\n• Đồng nội tệ GIẢM GIÁ → hàng sản xuất trong nước RẺ hơn trong mắt người mua nước ngoài → KÍCH THÍCH XUẤT KHẨU, nhưng làm chi phí nhập khẩu nguyên liệu/hàng ngoại ĐẮT hơn.\n• Đồng nội tệ TĂNG GIÁ → hàng trong nước ĐẮT hơn → bất lợi xuất khẩu, hàng nhập khẩu rẻ hơn.",
@@ -1580,9 +1580,9 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Ba nhân tố cơ bản tác động đến Tỷ giá hối đoái trong DÀI HẠN là gì?",
     "options": [
-      "Lãi suất trong nước, lãi suất nước ngoài và tâm lý đầu cơ trong ngày",
-      "Tỷ lệ dự trữ bắt buộc, số lượng chi nhánh ngân hàng và giá cổ phiếu ngân hàng",
-      "Chỉ duy nhất hành động can thiệp mua bán ngoại tệ hằng tuần của Ngân hàng Trung ương",
+      "Chênh lệch lãi suất trong nước, lãi suất nước ngoài và tâm lý đầu cơ ngắn hạn theo từng phiên giao dịch",
+      "Tỷ lệ dự trữ bắt buộc của ngân hàng thương mại, mật độ chi nhánh vật lý và biến động giá cổ phiếu ngân hàng",
+      "Chỉ duy nhất các đợt can thiệp mua bán ngoại tệ định kỳ hằng tuần trên thị trường của Ngân hàng Trung ương",
       "Sự gia tăng mức giá chung trong nước (so với nước ngoài), thuế quan – hạn ngạch thương mại và năng suất lao động"
     ],
     "answer": 3,
@@ -1602,10 +1602,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Trong ngắn hạn, khi Cục Dự trữ Liên bang Mỹ (Fed) tăng mạnh lãi suất đồng USD (các yếu tố khác không đổi), dòng vốn quốc tế và tỷ giá đồng USD thường diễn biến như thế nào?",
     "options": [
-      "Dòng vốn tháo chạy khỏi USD sang các đồng tiền khác khiến đồng USD mất giá mạnh",
+      "Dòng vốn quốc tế ồ ạt tháo chạy khỏi tài sản bằng USD sang các đồng tiền khác khiến nhu cầu USD giảm mạnh và USD mất giá",
       "Dòng vốn toàn cầu có xu hướng đổ vào tài sản bằng USD để hưởng lãi suất cao → nhu cầu mua USD tăng vọt → đẩy đồng USD TĂNG GIÁ",
-      "Tỷ giá USD hoàn toàn bất biến vì lãi suất chỉ tác động trong dài hạn chứ không tác động trong ngắn hạn",
-      "Các doanh nghiệp xuất khẩu Mỹ ngay lập tức bán tháo USD khiến USD giảm giá sâu"
+      "Tỷ giá USD hoàn toàn bất biến trong ngắn hạn vì chênh lệch lãi suất chỉ tác động đến tỷ giá trong dài hạn chứ không ở ngắn hạn",
+      "Các doanh nghiệp xuất khẩu Mỹ ngay lập tức bán tháo toàn bộ tài sản bằng USD khiến nguồn cung tăng đột biến và USD giảm sâu"
     ],
     "answer": 1,
     "explanation": "Chênh lệch lãi suất là nhân tố nổi bật nhất tác động đến tỷ giá trong NGẮN HẠN. Khi Fed tăng mạnh lãi suất USD, tài sản định giá bằng USD trở nên hấp dẫn hơn → dòng vốn toàn cầu đổ vào mua USD → cầu USD tăng mạnh đẩy đồng USD tăng giá so với nhiều đồng tiền khác.",
@@ -1624,9 +1624,9 @@ window.TTNH_QUESTIONS_123 = [
     "question": "Tại Việt Nam, điểm phân biệt pháp lý quan trọng giữa Ngân hàng thương mại Cổ phần và Ngân hàng thương mại Trách nhiệm hữu hạn (TNHH) là gì?",
     "options": [
       "NHTM Cổ phần được phát hành cổ phiếu ra công chúng, còn NHTM TNHH không phát hành cổ phiếu ra công chúng",
-      "NHTM TNHH được phép in tiền pháp định, còn NHTM Cổ phần thì không",
-      "NHTM Cổ phần chỉ phục vụ cá nhân, còn NHTM TNHH chỉ phục vụ Chính phủ",
-      "NHTM TNHH không được phép nhận tiền gửi hay cung ứng dịch vụ thanh toán"
+      "NHTM TNHH được quyền trực tiếp in ấn tiền pháp định, còn NHTM Cổ phần chỉ được phân phối tiền mặt từ NHTW",
+      "NHTM Cổ phần chỉ được phép phục vụ khách hàng cá nhân, còn NHTM TNHH chỉ được phục vụ cơ quan Chính phủ",
+      "NHTM TNHH không được phép nhận tiền gửi dân cư hay cung ứng dịch vụ thanh toán như NHTM Cổ phần thông thường"
     ],
     "answer": 0,
     "explanation": "Trong hệ thống tài chính Việt Nam, Ngân hàng thương mại phục vụ rộng rãi cá nhân và doanh nghiệp, phổ biến dưới hai hình thức pháp lý: NHTM Cổ phần (được phát hành cổ phần/cổ phiếu ra công chúng) và NHTM TNHH (không phát hành cổ phiếu ra công chúng).",
@@ -1644,10 +1644,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Phân biệt giữa Ngân hàng Chuyên doanh và Ngân hàng Đa năng / Toàn cầu, nhận định nào sau đây là CHÍNH XÁC?",
     "options": [
-      "Ngân hàng chuyên doanh chỉ làm IPO; Ngân hàng đa năng chỉ mở sổ tiết kiệm",
-      "Ngân hàng chuyên doanh cấm phục vụ doanh nghiệp vừa và nhỏ (SME)",
-      "Cả hai loại hình đều không có nguồn tiền gửi và hoạt động hoàn toàn phi lợi nhuận",
-      "Ngân hàng chuyên doanh tập trung phục vụ chuyên biệt doanh nghiệp vừa và nhỏ (SME) cùng nhóm cá nhân giàu có; còn Ngân hàng đa năng kết hợp cả mảng thương mại lẫn đầu tư với lợi thế nguồn tiền gửi ổn định quy mô lớn"
+      "Ngân hàng chuyên doanh chỉ tư vấn IPO và M&A cho tập đoàn lớn; còn Ngân hàng đa năng chỉ mở sổ tiết kiệm cá nhân và cấm cho vay doanh nghiệp",
+      "Ngân hàng chuyên doanh bị pháp luật cấm phục vụ doanh nghiệp vừa và nhỏ (SME); còn Ngân hàng đa năng chỉ hoạt động tại một địa phương duy nhất",
+      "Cả hai loại hình ngân hàng này đều không được phép nhận tiền gửi từ dân cư và hoạt động hoàn toàn phi lợi nhuận theo chỉ định của Chính phủ",
+      "Ngân hàng chuyên doanh tập trung vào SME và cá nhân giàu có; còn Ngân hàng đa năng kết hợp thương mại lẫn đầu tư với nguồn tiền gửi quy mô lớn"
     ],
     "answer": 3,
     "explanation": "Trong 4 loại hình ngân hàng lớn: (1) NHTM phục vụ đại chúng; (2) NH Đầu tư chuyên IPO/M&A/trái phiếu; (3) NH Chuyên doanh phục vụ chuyên biệt doanh nghiệp vừa và nhỏ (SME) và nhóm khách hàng cá nhân giàu có; (4) NH Đa năng / Toàn cầu kết hợp cả hai mảng thương mại + đầu tư với lợi thế nguồn tiền gửi ổn định quy mô lớn.",
@@ -1665,10 +1665,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Điểm khác biệt đặc trưng nhất của hình thức TÀI TRỢ DỰ ÁN (Project Finance — như tài trợ dự án điện gió, đường cao tốc) khiến rủi ro thẩm định của ngân hàng rất cao là gì?",
     "options": [
-      "Khoản vay có kỳ hạn dưới 30 ngày nên ngân hàng không kịp thu hồi lãi",
-      "Khách hàng được quyền miễn hoàn trả vốn gốc nếu dự án thi công đúng tiến độ",
-      "Việc hoàn trả khoản vay phụ thuộc hoàn toàn vào DÒNG TIỀN NỘI BỘ do chính dự án tạo ra, không dựa vào tài sản tổng thể của công ty mẹ",
-      "Ngân hàng bắt buộc phải huy động bằng cách phát hành tiền mặt thay vì tiền gửi"
+      "Khoản vay dự án luôn có kỳ hạn cực ngắn dưới 30 ngày nên ngân hàng không kịp đánh giá khả năng trả nợ và thu hồi lãi",
+      "Chủ đầu tư được pháp luật miễn nghĩa vụ hoàn trả vốn gốc ngân hàng nếu công trình hạ tầng thi công xong đúng tiến độ",
+      "Việc hoàn trả khoản vay phụ thuộc hoàn toàn vào DÒNG TIỀN NỘI BỘ của chính dự án, không dựa vào tài sản công ty mẹ",
+      "Ngân hàng tài trợ bắt buộc phải tự huy động vốn bằng cách phát hành tiền mặt thay vì dùng nguồn tiền gửi của khách hàng"
     ],
     "answer": 2,
     "explanation": "Bẫy thi trọng tâm về Tài trợ dự án: khác với cho vay doanh nghiệp thông thường dựa vào uy tín và toàn bộ bảng cân đối tài sản của công ty mẹ, Tài trợ dự án (như điện gió, cao tốc) có nguồn trả nợ phụ thuộc HOÀN TOÀN vào dòng tiền nội bộ do chính dự án đó tạo ra sau khi vận hành — vì vậy khâu thẩm định khả thi có rủi ro rất cao!",
@@ -1686,10 +1686,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Phát biểu nào sau đây nêu ĐÚNG bản chất, đối tượng được bảo vệ và 3 đặc điểm cốt lõi của nghiệp vụ Bảo lãnh Ngân hàng?",
     "options": [
-      "Là thỏa thuận miệng giữa ngân hàng và khách hàng; bảo vệ bên được bảo lãnh; thuộc nghiệp vụ nội bảng 2 bên",
-      "Là cam kết bằng VĂN BẢN của NHTM bảo đảm nghĩa vụ tài chính của khách hàng; bảo vệ quyền lợi BÊN NHẬN BẢO LÃNH; có 3 đặc điểm: tính đa phương (3 bên), tính độc lập với hợp đồng gốc và là nghiệp vụ NGOẠI BẢNG",
-      "Là khoản giải ngân tiền mặt ngay lập tức vào tài khoản khách hàng; phụ thuộc chặt chẽ vào hợp đồng mua bán gốc",
-      "Là nghiệp vụ chuyển nhượng khoản phải thu giúp người bán lấy tiền sớm, chỉ có 2 bên tham gia"
+      "Là thỏa thuận miệng của NHTM; bảo vệ trực tiếp bên được bảo lãnh; có 3 đặc điểm: tính song phương 2 bên, phụ thuộc hợp đồng gốc và là nghiệp vụ nội bảng",
+      "Là cam kết bằng văn bản của NHTM; bảo vệ BÊN NHẬN BẢO LÃNH; có 3 đặc điểm: tính đa phương (3 bên), độc lập với hợp đồng gốc và là nghiệp vụ NGOẠI BẢNG",
+      "Là khoản giải ngân tiền mặt ngay vào tài khoản khách hàng; bảo vệ ngân hàng cấp vốn; phụ thuộc chặt chẽ vào hợp đồng gốc và hạch toán ngay vào nội bảng",
+      "Là nghiệp vụ mua lại khoản phải thu để người bán lấy tiền sớm; bảo vệ riêng doanh nghiệp xuất khẩu; chỉ có 2 bên tham gia và luôn phải thế chấp bất động sản"
     ],
     "answer": 1,
     "explanation": "Ghi nhớ trọn bộ bẫy thi về Bảo lãnh ngân hàng:\n• Hình thức: Cam kết bằng VĂN BẢN của NHTM.\n• Mục đích bảo vệ: bảo vệ quyền lợi của BÊN NHẬN BẢO LÃNH (không phải bảo vệ khách hàng đi xin bảo lãnh!).\n• 3 đặc điểm lõi: (1) Tính đa phương (3 bên: ngân hàng bảo lãnh, bên được bảo lãnh, bên nhận bảo lãnh); (2) Tính độc lập với hợp đồng gốc; (3) Là nghiệp vụ NGOẠI BẢNG (chưa giải ngân tiền ngay, chỉ phát sinh chi trả nếu khách hàng vi phạm nghĩa vụ).",
@@ -1708,10 +1708,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "So sánh 4 nghiệp vụ cấp tín dụng hay bị nhầm lẫn (Tài trợ dự án, Chiết khấu hối phiếu, Bao thanh toán, Bảo lãnh ngân hàng), nhận định nào sau đây là ĐÚNG?",
     "options": [
-      "Tài trợ dự án trả bằng dòng tiền nội bộ của dự án; Chiết khấu hối phiếu mua lại hối phiếu trước hạn thấp hơn mệnh giá; Bao thanh toán chuyển nhượng khoản phải thu/phải trả; Bảo lãnh ngân hàng là cam kết văn bản ngoại bảng bảo vệ bên nhận bảo lãnh",
-      "Bảo lãnh ngân hàng yêu cầu ngân hàng phải giải ngân tiền mặt ngay từ ngày ký hợp đồng giống cho vay truyền thống",
-      "Tài trợ dự án hoàn trả hoàn toàn bằng tài sản tổng thể của công ty mẹ chứ không quan tâm dòng tiền dự án",
-      "Chiết khấu hối phiếu và Bao thanh toán chỉ dành cho cá nhân đi vay mua nhà tiêu dùng"
+      "Tài trợ dự án trả bằng dòng tiền dự án; Chiết khấu mua hối phiếu thấp hơn mệnh giá; Bao thanh toán chuyển nhượng khoản phải thu/trả; Bảo lãnh là cam kết ngoại bảng",
+      "Bảo lãnh ngân hàng bắt buộc giải ngân tiền mặt ngay ngày ký hợp đồng; Tài trợ dự án chỉ cho vay dưới 30 ngày; Chiết khấu và Bao thanh toán đều là nghiệp vụ ngoại bảng",
+      "Tài trợ dự án trả nợ bằng tài sản công ty mẹ chứ không xét dòng tiền dự án; Chiết khấu mua cao hơn mệnh giá; Bảo lãnh bảo vệ bên xin bảo lãnh bằng thỏa thuận miệng",
+      "Chiết khấu hối phiếu và Bao thanh toán chỉ dành cho cá nhân vay mua nhà ở; Tài trợ dự án cấm thu phí hoàn vốn; Bảo lãnh ngân hàng chỉ có 2 bên và phụ thuộc hợp đồng gốc"
     ],
     "answer": 0,
     "explanation": "Tóm gọn 4 nghiệp vụ cấp tín dụng đặc thù Chương 3: (1) Tài trợ dự án → nguồn trả nợ từ dòng tiền nội bộ chính dự án; (2) Chiết khấu hối phiếu → NH mua lại hối phiếu trước đáo hạn giá thấp hơn mệnh giá để DN thu tiền mặt sớm; (3) Bao thanh toán → chuyển nhượng khoản phải thu/phải trả (4 loại hình, 3 hình thức); (4) Bảo lãnh → cam kết văn bản ngoại bảng, độc lập, 3 bên, bảo vệ bên nhận bảo lãnh.",
@@ -1731,10 +1731,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Mô hình 'Ngân hàng Đa năng' (Universal Bank) có đặc điểm nổi bật nào sau đây?",
     "options": [
-      "Chỉ được phép nhận tiền gửi tiết kiệm và cấm hoàn toàn hoạt động cho vay doanh nghiệp",
-      "Kết hợp cung cấp đồng thời cả dịch vụ ngân hàng thương mại truyền thống lẫn dịch vụ ngân hàng đầu tư (bảo lãnh phát hành, chứng khoán, quản lý tài sản...)",
-      "Chỉ hoạt động duy nhất trong lĩnh vực tài trợ nông nghiệp và hợp tác xã",
-      "Không thuộc đối tượng giám sát an toàn vốn của Ngân hàng Trung ương"
+      "Chỉ được phép nhận tiền gửi tiết kiệm ngắn hạn từ hộ gia đình và bị cấm hoàn toàn hoạt động cho vay hay bảo lãnh doanh nghiệp",
+      "Kết hợp cung cấp đồng thời cả dịch vụ ngân hàng thương mại truyền thống lẫn ngân hàng đầu tư (bảo lãnh phát hành, chứng khoán...)",
+      "Chỉ hoạt động chuyên biệt duy nhất trong lĩnh vực tài trợ sản xuất nông nghiệp, tín dụng nông thôn và các hợp tác xã địa phương",
+      "Được hoạt động tự do toàn cầu mà không thuộc đối tượng giám sát an toàn vốn, tỷ lệ thanh khoản hay kiểm tra của Ngân hàng Trung ương"
     ],
     "answer": 1,
     "explanation": "Ngân hàng đa năng (Universal Bank) kết hợp trọn gói dịch vụ của cả ngân hàng thương mại (huy động vốn, cho vay, thanh toán) và ngân hàng đầu tư (tư vấn M&A, IPO, chứng khoán, bảo hiểm, quản lý tài sản) trong cùng một định chế hoặc tập đoàn tài chính.",
@@ -1753,10 +1753,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Xét bảng cân đối kế toán của một Ngân hàng Thương mại, nếu sắp xếp các khoản mục TÀI SẢN theo thứ tự TÍNH THANH KHOẢN GIẢM DẦN (từ cao nhất xuống thấp nhất), thứ tự nào sau đây là hợp lý nhất?",
     "options": [
-      "Cho vay dài hạn bất động sản → Chứng khoán Chính phủ → Tiền mặt và dự trữ tại NHTW",
+      "Cho vay dài hạn bất động sản → Tài sản cố định trụ sở → Chứng khoán Chính phủ → Tiền mặt và dự trữ tại NHTW",
       "Tiền mặt và dự trữ tại NHTW → Tín phiếu & Chứng khoán Chính phủ → Các khoản cho vay khách hàng → Tài sản cố định",
-      "Tài sản cố định → Các khoản cho vay khách hàng → Tiền mặt và dự trữ tại NHTW",
-      "Các khoản cho vay doanh nghiệp → Tài sản cố định → Tiền mặt tại quỹ"
+      "Tài sản cố định trụ sở → Các khoản cho vay khách hàng → Tín phiếu & Chứng khoán Chính phủ → Tiền mặt và dự trữ tại NHTW",
+      "Các khoản cho vay doanh nghiệp → Chứng khoán Chính phủ → Tài sản cố định trụ sở → Tiền mặt tại quỹ và dự trữ NHTW"
     ],
     "answer": 1,
     "explanation": "Trên bảng cân đối NHTM: Dự trữ (tiền mặt tại quỹ + tiền gửi tại NHTW) có thanh khoản cao nhất (100%); tiếp theo là chứng khoán ngắn hạn/trái phiếu Chính phủ (dự trữ thứ cấp dễ bán nhanh); tiếp theo là danh mục cho vay khách hàng (thanh khoản thấp hơn, khó bán ngay mà không mất giá); cuối cùng là tài sản cố định (trụ sở, thiết bị).",
@@ -1775,10 +1775,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Xét theo góc độ chức năng và pháp lý, bản chất hoạt động ngân hàng gồm 3 trụ cột nào và nguồn lợi nhuận chính của ngân hàng thương mại đến từ đâu?",
     "options": [
-      "Sản xuất hàng tiêu dùng, kinh doanh bất động sản và xuất khẩu; lợi nhuận từ bán lẻ hàng hóa",
-      "Nhận tiền gửi, cấp tín dụng và cung ứng dịch vụ thanh toán qua tài khoản; lợi nhuận chính từ chênh lệch giữa lãi suất cho vay và lãi suất huy động",
-      "In tiền giấy, thu thuế ngân sách và quản lý hải quan; lợi nhuận từ phí phát hành tiền xu",
-      "Chỉ thực hiện môi giới cổ phiếu và bán bảo hiểm nhân thọ; lợi nhuận hoàn toàn từ cổ tức"
+      "Sản xuất hàng tiêu dùng, kinh doanh bất động sản và xuất nhập khẩu; nguồn lợi nhuận chính đến từ bán lẻ hàng hóa vật chất",
+      "Nhận tiền gửi, cấp tín dụng và cung ứng thanh toán qua tài khoản; lợi nhuận chính từ chênh lệch lãi suất cho vay và huy động",
+      "In tiền giấy pháp định, thu thuế ngân sách và kiểm soát hải quan; nguồn lợi nhuận chính đến từ lệ phí phát hành tiền kim loại",
+      "Chỉ thực hiện môi giới cổ phiếu niêm yết và bán bảo hiểm nhân thọ; nguồn lợi nhuận chính hoàn toàn đến từ chia cổ tức cổ phiếu"
     ],
     "answer": 1,
     "explanation": "Ngân hàng là doanh nghiệp kinh doanh tiền tệ đặc biệt, chịu sự giám sát và điều tiết chặt chẽ nhất nền kinh tế. Ba trụ cột hoạt động cốt lõi là: (1) nhận tiền gửi, (2) cấp tín dụng, và (3) cung ứng dịch vụ thanh toán qua tài khoản; nguồn lợi nhuận chính đến từ chênh lệch giữa lãi suất cho vay và lãi suất tiền gửi (huy động).",
@@ -1796,10 +1796,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Trong 5 chức năng của Ngân hàng thương mại, chức năng nào ở tầng vi mô được coi là QUAN TRỌNG NHẤT?",
     "options": [
-      "Chức năng trung gian tín dụng — gom vốn nhàn rỗi từ hàng triệu người gửi nhỏ lẻ chuyển thành nguồn vốn lớn cho người cần vay sản xuất kinh doanh",
-      "Chức năng tư vấn sáp nhập doanh nghiệp xuyên biên giới",
-      "Chức năng in ấn và phát hành tiền mặt giấy cho nền kinh tế",
-      "Chức năng định giá cổ phiếu trên sàn giao dịch tập trung"
+      "Chức năng trung gian tín dụng — gom vốn nhàn rỗi từ người gửi nhỏ lẻ thành nguồn vốn lớn cho người vay sản xuất kinh doanh",
+      "Chức năng tư vấn mua bán sáp nhập doanh nghiệp xuyên biên giới và tổ chức đấu giá phát hành cổ phiếu lần đầu ra công chúng",
+      "Chức năng trực tiếp in ấn, đúc tiền kim loại và phát hành tiền mặt pháp định ra lưu thông cho toàn bộ nền kinh tế quốc dân",
+      "Chức năng tổ chức vận hành sàn giao dịch chứng khoán tập trung và ấn định mức giá cổ phiếu niêm yết hằng ngày cho doanh nghiệp"
     ],
     "answer": 0,
     "explanation": "Ở tầng vi mô, NHTM có 3 chức năng: (1) Trung gian tín dụng (QUAN TRỌNG NHẤT — huy động tiền nhàn rỗi từ người gửi nhỏ lẻ chuyển sang người cần vốn sản xuất kinh doanh); (2) Trung gian thanh toán; (3) Trung gian đầu tư tài chính.",
@@ -1817,10 +1817,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Cặp chức năng nào sau đây thuộc TẦNG VĨ MÔ đặc biệt của hệ thống Ngân hàng thương mại?",
     "options": [
-      "Trung gian thanh toán và Trung gian đầu tư tài chính",
-      "Trung gian tín dụng và Dịch vụ thu hộ – chi hộ hóa đơn",
+      "Chức năng trung gian thanh toán không dùng tiền mặt và Chức năng trung gian đầu tư tài chính",
+      "Chức năng trung gian tín dụng huy động vốn và Dịch vụ thu hộ – chi hộ hóa đơn định kỳ",
       "Chức năng tạo tiền (bút tệ) và Chức năng truyền dẫn chính sách tiền tệ từ NHTW ra nền kinh tế",
-      "Chức năng lưu ký tài sản và Chức năng phát hành thẻ tín dụng"
+      "Chức năng lưu ký tài sản quý cho khách hàng và Chức năng phát hành thẻ tín dụng tiêu dùng"
     ],
     "answer": 2,
     "explanation": "5 chức năng của NHTM chia gọn thành hai tầng: 3 chức năng VI MÔ (trung gian tín dụng, trung gian thanh toán, trung gian đầu tư tài chính) và 2 chức năng VĨ MÔ đặc biệt (tạo tiền bút tệ qua vòng lặp tiền gửi – cho vay; truyền dẫn chính sách tiền tệ từ Ngân hàng Trung ương ra toàn bộ nền kinh tế).",
@@ -1838,10 +1838,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Bốn vai trò lớn của Ngân hàng thương mại trong nền kinh tế hiện đại là gì?",
     "options": [
-      "Huy động và phân bổ vốn hiệu quả; thúc đẩy hòa nhập tài chính toàn diện; hỗ trợ doanh nghiệp (đặc biệt SME); ổn định và tăng trưởng kinh tế bền vững",
-      "Độc quyền in tiền giấy; thu thuế xuất nhập khẩu; ấn định giá vàng; thay thế Bộ Tài chính",
-      "Xóa bỏ hoàn toàn thị trường chứng khoán; chỉ cho vay tập đoàn nhà nước; cấm giao dịch quốc tế; kiểm soát giá bất động sản",
-      "Chỉ cung cấp tín dụng tiêu dùng và không tham gia phân bổ vốn cho sản xuất kinh doanh"
+      "Huy động và phân bổ vốn hiệu quả; thúc đẩy tài chính toàn diện; hỗ trợ doanh nghiệp (nhất là SME); ổn định và tăng trưởng bền vững",
+      "Độc quyền in tiền giấy pháp định; trực tiếp thu thuế xuất nhập khẩu; ấn định giá vàng thế giới và thay thế hoàn toàn Bộ Tài chính",
+      "Xóa bỏ thị trường chứng khoán; chỉ cấp vốn cho tập đoàn nhà nước; cấm giao dịch thanh toán quốc tế và kiểm soát giá bất động sản",
+      "Chỉ cung cấp tín dụng tiêu dùng cá nhân, không tham gia phân bổ vốn sản xuất kinh doanh, không hỗ trợ SME và không tạo tiền bút tệ"
     ],
     "answer": 0,
     "explanation": "Từ 5 chức năng vi mô và vĩ mô, NHTM đóng 4 vai trò lớn đối với nền kinh tế: (1) Huy động và phân bổ vốn hiệu quả; (2) Thúc đẩy hòa nhập tài chính toàn diện (đưa dịch vụ ngân hàng đến mọi người dân); (3) Hỗ trợ phát triển doanh nghiệp, đặc biệt là doanh nghiệp nhỏ và vừa (SME); (4) Góp phần ổn định và tăng trưởng kinh tế bền vững.",
@@ -1860,10 +1860,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Ngoài nhận tiền gửi không kỳ hạn, tiền gửi có kỳ hạn và tiền gửi tiết kiệm, ngân hàng thương mại còn bổ sung nguồn vốn trung dài hạn bằng cách phát hành nhóm giấy tờ có giá nào?",
     "options": [
-      "Séc bảo chi, ủy nhiệm thu và thư tín dụng L/C",
-      "Hợp đồng bảo lãnh dự thầu và hợp đồng bao thanh toán",
+      "Séc bảo chi, ủy nhiệm chi, ủy nhiệm thu và thư tín dụng thương mại (L/C)",
+      "Hợp đồng bảo lãnh dự thầu xây dựng và hợp đồng bao thanh toán quốc tế",
       "Chứng chỉ tiền gửi (CD), kỳ phiếu, tín phiếu và trái phiếu ngân hàng",
-      "Cổ phiếu phổ thông của các doanh nghiệp khách hàng"
+      "Cổ phiếu phổ thông và trái phiếu doanh nghiệp của các khách hàng vay vốn"
     ],
     "answer": 2,
     "explanation": "Mảng huy động vốn truyền thống của NHTM gồm hai kênh chính: (1) Nhận tiền gửi (không kỳ hạn để thanh toán linh hoạt; có kỳ hạn và tiết kiệm để giữ vốn ổn định); (2) Phát hành giấy tờ có giá như Chứng chỉ tiền gửi (CD), kỳ phiếu, tín phiếu và trái phiếu ngân hàng để huy động thêm nguồn vốn trung dài hạn.",
@@ -1882,10 +1882,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Nhóm công cụ và nghiệp vụ nào sau đây thuộc mảng DỊCH VỤ THANH TOÁN truyền thống của Ngân hàng thương mại?",
     "options": [
-      "Tài trợ dự án điện gió, chiết khấu hối phiếu và cho vay thấu chi",
-      "Phát hành trái phiếu ngân hàng và nhận tiền gửi tiết kiệm kỳ hạn 24 tháng",
-      "Bảo lãnh dự thầu xây dựng và bao thanh toán quốc tế",
-      "Mở tài khoản thanh toán, phát hành thẻ, thực hiện séc, ủy nhiệm chi, nhờ thu, ủy nhiệm thu, thư tín dụng (L/C) và thu hộ – chi hộ"
+      "Tài trợ dự án hạ tầng điện gió, chiết khấu hối phiếu đòi nợ, cho vay vốn lưu động và cấp hạn mức thấu chi doanh nghiệp",
+      "Phát hành trái phiếu ngân hàng, bán kỳ phiếu trung hạn, phát hành chứng chỉ tiền gửi và nhận tiền gửi tiết kiệm 24 tháng",
+      "Phát hành cam kết bảo lãnh dự thầu xây dựng, bảo lãnh thực hiện hợp đồng, tài trợ xuất khẩu và bao thanh toán quốc tế",
+      "Mở tài khoản thanh toán, phát hành thẻ, séc, ủy nhiệm chi, nhờ thu, ủy nhiệm thu, thư tín dụng (L/C) và thu hộ – chi hộ"
     ],
     "answer": 3,
     "explanation": "Mảng Dịch vụ thanh toán của NHTM bao gồm: mở tài khoản thanh toán, phát hành thẻ ngân hàng, xử lý đa dạng lệnh thanh toán (séc, ủy nhiệm chi, nhờ thu, ủy nhiệm thu, thư tín dụng thương mại L/C) và cung cấp dịch vụ thu hộ – chi hộ (điện, nước, học phí tự động).",
@@ -1904,10 +1904,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Một sinh viên nhận tiền học bổng chuyển thẳng vào tài khoản ngân hàng, sau đó sử dụng ứng dụng để thanh toán tự động tiền điện và học phí hàng tháng. Chuỗi giao dịch này minh họa cho sự kết hợp của hai mảng nghiệp vụ nào tại NHTM?",
     "options": [
-      "Cấp tín dụng trung dài hạn và Bảo lãnh ngân hàng",
+      "Cấp tín dụng trung dài hạn và Bảo lãnh ngân hàng ngoại bảng",
       "Huy động vốn (tiền gửi không kỳ hạn) và Dịch vụ thanh toán",
-      "Bao thanh toán bên mua và Tài trợ xuất khẩu",
-      "Ngân hàng đầu tư và Tư vấn phát hành cổ phiếu IPO"
+      "Bao thanh toán bên mua hàng và Tài trợ xuất khẩu trả chậm",
+      "Nghiệp vụ ngân hàng đầu tư và Tư vấn phát hành cổ phiếu IPO"
     ],
     "answer": 1,
     "explanation": "Tiền lương hoặc học bổng nằm trong tài khoản thanh toán chính là mảng Huy động vốn tiền gửi không kỳ hạn; còn thao tác thanh toán hóa đơn điện, nước, học phí tự động là mảng Dịch vụ thanh toán (lệnh thanh toán / thu hộ – chi hộ) của NHTM.",
@@ -1925,10 +1925,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Ghép ĐÚNG ba hình thức cấp tín dụng chuyên biệt: Tài trợ BĐS thương mại, Tài trợ xuất khẩu và Tài trợ thương mại:",
     "options": [
-      "BĐS thương mại tài trợ khu công nghiệp, trung tâm thương mại; Tài trợ xuất khẩu hỗ trợ vốn từ khâu mua nguyên liệu đến giao hàng ra nước ngoài; Tài trợ thương mại là việc NH làm trung gian thanh toán an toàn (như L/C) giữa người mua và người bán",
-      "Tài trợ BĐS thương mại chỉ cho cá nhân mua căn hộ để ở; Tài trợ xuất khẩu cấm dùng trong thương mại quốc tế",
-      "Tài trợ thương mại chỉ áp dụng cho hàng hóa nội địa không qua ngân hàng",
-      "Cả ba hình thức đều thuộc nhóm huy động vốn ngắn hạn chứ không thuộc hoạt động cấp tín dụng"
+      "BĐS thương mại tài trợ KCN, trung tâm thương mại; Tài trợ xuất khẩu cấp vốn từ mua nguyên liệu đến giao hàng; Tài trợ thương mại làm trung gian thanh toán an toàn (L/C)",
+      "BĐS thương mại chỉ cho cá nhân mua căn hộ để ở; Tài trợ xuất khẩu chỉ cấp vốn bán lẻ nội địa; Tài trợ thương mại là nghiệp vụ huy động tiền gửi tiết kiệm cá nhân bằng ngoại tệ",
+      "Tài trợ thương mại chỉ áp dụng cho hàng hóa nội địa không qua ngân hàng; BĐS thương mại cấm xây KCN; Tài trợ xuất khẩu chỉ thanh toán sau khi người mua trả hết tiền",
+      "Cả ba hình thức này đều thuộc mảng huy động vốn ngắn hạn bằng giấy tờ có giá của ngân hàng thương mại chứ không thuộc danh mục các hoạt động cấp tín dụng chuyên biệt"
     ],
     "answer": 0,
     "explanation": "Phân biệt rõ 3 mảng tài trợ chuyên biệt trong cấp tín dụng: (1) Tài trợ BĐS thương mại phục vụ phát triển khu công nghiệp, trung tâm thương mại; (2) Tài trợ xuất khẩu cấp vốn lưu động trước và sau giao hàng cho doanh nghiệp xuất khẩu; (3) Tài trợ thương mại nơi ngân hàng làm trung gian bảo đảm thanh toán an toàn (qua L/C...) giữa bên mua và bên bán.",
@@ -1946,10 +1946,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Bản chất và lợi ích trực tiếp của nghiệp vụ CHIẾT KHẤU HỐI PHIẾU đối với doanh nghiệp là gì?",
     "options": [
-      "Ngân hàng giữ hộ hối phiếu miễn phí đến khi đáo hạn mà không ứng tiền trước",
-      "Ngân hàng mua lại tờ hối phiếu đòi nợ trước ngày đáo hạn với giá cao hơn mệnh giá",
-      "Ngân hàng phát hành cổ phiếu thay doanh nghiệp để xóa nợ cho người mua",
-      "Ngân hàng mua lại tờ hối phiếu đòi nợ trước ngày đáo hạn với giá thấp hơn mệnh giá, giúp doanh nghiệp thu hồi tiền mặt ngay lập tức và giảm rủi ro chậm trả"
+      "Ngân hàng chỉ nhận lưu giữ hộ tờ hối phiếu miễn phí cho đến ngày đáo hạn mà không ứng trước tiền mặt cho doanh nghiệp",
+      "Ngân hàng mua lại tờ hối phiếu đòi nợ trước ngày đáo hạn với giá cao hơn mệnh giá để tặng thêm vốn lưu động cho doanh nghiệp",
+      "Ngân hàng tự đứng ra phát hành cổ phiếu thay doanh nghiệp bán hàng nhằm xóa toàn bộ nghĩa vụ trả nợ của bên mua hàng",
+      "Ngân hàng mua lại hối phiếu trước hạn thấp hơn mệnh giá, giúp doanh nghiệp thu tiền mặt ngay và giảm rủi ro chậm trả"
     ],
     "answer": 3,
     "explanation": "Chiết khấu hối phiếu là nghiệp vụ cấp tín dụng trong đó NHTM mua lại tờ hối phiếu đòi nợ chưa đến hạn thanh toán của doanh nghiệp với mức giá THẤP HƠN mệnh giá (phần chênh lệch là lãi/phí chiết khấu), giúp doanh nghiệp có tiền mặt ngay lập tức để quay vòng kinh doanh và giảm rủi ro bị đối tác chậm trả.",
@@ -1967,10 +1967,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Bản chất của Bao thanh toán (Factoring) là gì và tại Việt Nam bao thanh toán được phân chia thành 4 loại hình nào?",
     "options": [
-      "Tài trợ vốn lưu động thông qua chuyển nhượng khoản phải thu hoặc khoản phải trả cho ngân hàng để nhận tiền sớm; 4 loại hình: bên bán hàng, bên mua hàng, trong nước và quốc tế",
-      "Cho vay mua nhà dài hạn; 4 loại hình: ngắn hạn, trung hạn, dài hạn và vĩnh viễn",
-      "Cam kết ngoại bảng bảo lãnh đấu thầu; 4 loại hình: vay vốn, thanh toán, thực hiện hợp đồng và dự thầu",
-      "Dịch vụ mở tài khoản số đẹp; 4 loại hình: cá nhân, hộ gia đình, doanh nghiệp nhỏ và tập đoàn"
+      "Tài trợ vốn lưu động qua chuyển nhượng khoản phải thu/phải trả để nhận tiền sớm; 4 loại hình: bên bán, bên mua, trong nước và quốc tế",
+      "Cho vay đầu tư tài sản cố định dài hạn có thế chấp bất động sản; 4 loại hình: bao thanh toán ngắn hạn, trung hạn, dài hạn và vĩnh viễn",
+      "Cam kết ngoại bảng bằng văn bản bảo đảm nghĩa vụ thanh toán; 4 loại hình: bảo lãnh vay vốn, thanh toán, thực hiện hợp đồng và dự thầu",
+      "Dịch vụ mở tài khoản thanh toán ưu tiên và quản lý dòng tiền; 4 loại hình: cá nhân, hộ gia đình, doanh nghiệp nhỏ và tập đoàn nhà nước"
     ],
     "answer": 0,
     "explanation": "Bao thanh toán (Factoring) là hình thức tài trợ vốn lưu động cho phép doanh nghiệp chuyển nhượng khoản phải thu hoặc khoản phải trả cho ngân hàng để nhận tiền sớm thay vì chờ đối tác trả chậm. Tại Việt Nam gồm đúng 4 loại hình: (1) Bao thanh toán bên bán hàng, (2) Bao thanh toán bên mua hàng, (3) Bao thanh toán trong nước, (4) Bao thanh toán quốc tế.",
@@ -1989,10 +1989,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Tại Việt Nam, ba HÌNH THỨC TRIỂN KHAI nghiệp vụ Bao thanh toán bao gồm những hình thức nào (cần phân biệt để không nhầm với 4 loại hình)?",
     "options": [
-      "Bao thanh toán bằng tiền mặt, bằng vàng và bằng ngoại tệ",
-      "Bao thanh toán bên bán, bên mua và quốc tế",
+      "Bao thanh toán bằng tiền mặt, bằng vàng miếng và bằng ngoại tệ tự do",
+      "Bao thanh toán bên bán hàng, bao thanh toán bên mua hàng và quốc tế",
       "Bao thanh toán theo món, bao thanh toán theo hạn mức và đồng bao thanh toán",
-      "Bao thanh toán có tài sản thế chấp, không thế chấp và thế chấp cổ phiếu"
+      "Bao thanh toán có tài sản thế chấp, tín chấp và thế chấp bằng cổ phiếu"
     ],
     "answer": 2,
     "explanation": "Cần phân biệt rạch ròi hai cách phân chia Bao thanh toán để không bị bẫy đề thi:\n• 4 LOẠI HÌNH: bên bán hàng, bên mua hàng, trong nước, quốc tế.\n• 3 HÌNH THỨC TRIỂN KHAI: (1) Bao thanh toán theo món; (2) Bao thanh toán theo hạn mức; (3) Đồng bao thanh toán.",
@@ -2033,10 +2033,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Lợi ích trực tiếp nhất mà doanh nghiệp bán hàng nhận được khi sử dụng dịch vụ Bao thanh toán (Factoring) tại ngân hàng là gì?",
     "options": [
-      "Chuyển hóa nhanh các khoản phải thu chưa đến hạn thành dòng tiền mặt ngay lập tức để quay vòng vốn lưu động",
-      "Được miễn hoàn toàn nghĩa vụ nộp thuế thu nhập doanh nghiệp trong 5 năm",
-      "Biến khoản vay ngân hàng thành vốn cổ phần không cần hoàn trả",
-      "Chuyển nhượng quyền sở hữu nhà xưởng và máy móc cho ngân hàng"
+      "Chuyển hóa nhanh các khoản phải thu chưa đến hạn thành dòng tiền mặt ngay để quay vòng vốn lưu động",
+      "Được cơ quan thuế miễn hoàn toàn nghĩa vụ kê khai và nộp thuế thu nhập doanh nghiệp trong suốt 5 năm",
+      "Chuyển đổi trực tiếp khoản nợ vay ngân hàng thành vốn cổ phần sở hữu vĩnh viễn không cần hoàn trả gốc",
+      "Chuyển nhượng toàn bộ quyền sở hữu nhà xưởng, dây chuyền sản xuất và máy móc thiết bị sang ngân hàng"
     ],
     "answer": 0,
     "explanation": "Bao thanh toán (Factoring) là hình thức cấp tín dụng bằng cách ngân hàng mua lại/ứng trước dựa trên các khoản phải thu bán hàng trả chậm của doanh nghiệp, giúp doanh nghiệp thu hồi dòng tiền sớm, giảm áp lực vốn lưu động và hỗ trợ quản lý thu nợ.",
@@ -2056,10 +2056,10 @@ window.TTNH_QUESTIONS_123 = [
     "source": "Tổng hợp đề thi",
     "question": "Một ngân hàng huy động phần lớn nguồn vốn bằng tiền gửi ngắn hạn (1–3 tháng) nhưng lại dùng nguồn vốn này để cho vay dài hạn (5–10 năm). Hiện tượng lệch pha kỳ hạn (maturity mismatch) này khiến ngân hàng đối mặt trực tiếp nhất với loại rủi ro nào?",
     "options": [
-      "Rủi ro mô hình",
+      "Rủi ro mô hình định giá công cụ phái sinh",
       "Rủi ro thanh khoản (và rủi ro lãi suất)",
-      "Rủi ro pháp lý về bản quyền phần mềm",
-      "Rủi ro tỷ giá hối đoái trực tiếp"
+      "Rủi ro pháp lý về bản quyền phần mềm lõi",
+      "Rủi ro tỷ giá hối đoái giao ngay trực tiếp"
     ],
     "answer": 1,
     "explanation": "Dùng vốn huy động ngắn hạn để tài trợ cho tài sản dài hạn (lệch pha kỳ hạn) là nguyên nhân kinh điển gây ra Rủi ro Thanh khoản: khi người gửi tiền đồng loạt rút tiền đáo hạn ngắn, ngân hàng không thể thu hồi ngay các khoản vay dài hạn để chi trả (đồng thời chịu rủi ro lãi suất nếu lãi suất huy động tăng mạnh).",
@@ -2099,10 +2099,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Trong hoạt động cấp tín dụng, nhóm Cho vay truyền thống của Ngân hàng thương mại bao gồm các nhu cầu nào sau đây?",
     "options": [
-      "Cho vay hộ gia đình mua nhà, tiêu dùng; cho vay bổ sung vốn lưu động ngắn hạn (kể cả hạn mức thấu chi) và cho vay trung dài hạn mở rộng nhà xưởng",
-      "Chỉ cấp vốn cho các dự án cao tốc không cần thẩm định khách hàng",
-      "Chỉ mua lại cổ phiếu niêm yết trên sàn để trở thành cổ đông lớn",
-      "Chỉ đứng ra cam kết ngoại bảng bảo lãnh cho nhà thầu xây dựng"
+      "Cho vay hộ gia đình mua nhà, tiêu dùng; cho vay vốn lưu động ngắn hạn (kể cả thấu chi) và cho vay trung dài hạn mở rộng nhà xưởng",
+      "Chỉ cấp vốn cho các dự án cao tốc, điện gió hoàn toàn không cần thẩm định hồ sơ năng lực tài chính hay tài sản bảo đảm của khách hàng",
+      "Chỉ mua lại cổ phiếu niêm yết trực tiếp trên sàn chứng khoán để ngân hàng trở thành cổ đông lớn nắm quyền điều hành doanh nghiệp vay",
+      "Chỉ đứng ra phát hành thư cam kết ngoại bảng bảo lãnh dự thầu xây dựng mà tuyệt đối không giải ngân tiền mặt trực tiếp cho khách hàng"
     ],
     "answer": 0,
     "explanation": "Hoạt động cấp tín dụng mang lại nguồn thu lớn nhất nhưng cũng tiềm ẩn nhiều rủi ro nhất. Trong đó Cho vay truyền thống đáp ứng các nhu cầu phổ biến: cho vay hộ gia đình mua nhà/tiêu dùng, cho vay vốn lưu động ngắn hạn của doanh nghiệp (kể cả hạn mức thấu chi), và cho vay trung dài hạn đầu tư mở rộng nhà xưởng.",
@@ -2183,9 +2183,9 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Tìm phát biểu SAI trong các nhận định tổng kết kiến thức Chương 3 dưới đây:",
     "options": [
-      "Ngân hàng đầu tư chuyên hỗ trợ tập đoàn lớn và Chính phủ làm IPO, phát hành trái phiếu và tư vấn M&A",
-      "Tạo tiền bút tệ và truyền dẫn chính sách tiền tệ là 2 chức năng vĩ mô đặc biệt của hệ thống NHTM",
-      "Digital Bank là thực thể ngân hàng số thuần cung cấp dịch vụ qua kênh ảo và không có chi nhánh vật lý",
+      "Ngân hàng đầu tư chuyên hỗ trợ tập đoàn lớn và Chính phủ làm IPO, phát hành trái phiếu và tư vấn M&A để thu phí",
+      "Tạo tiền bút tệ và truyền dẫn chính sách tiền tệ là 2 chức năng vĩ mô đặc biệt của hệ thống ngân hàng thương mại",
+      "Digital Bank là thực thể ngân hàng số thuần cung cấp dịch vụ qua kênh ảo và hoàn toàn không có chi nhánh vật lý",
       "Rủi ro do vi phạm quy định chống rửa tiền (AML) thuộc Rủi ro Thị trường, còn khách hàng vỡ nợ thuộc Rủi ro Hoạt động"
     ],
     "answer": 3,
@@ -2205,10 +2205,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Đặc điểm hoạt động nào sau đây mô tả ĐÚNG về Ngân hàng Đầu tư (Investment Bank)?",
     "options": [
-      "Mở hàng nghìn quầy giao dịch bán lẻ để huy động sổ tiết kiệm từ hộ gia đình",
-      "Chuyên cấp hạn mức thấu chi nhỏ lẻ cho sinh viên và hộ kinh doanh cá thể",
-      "Không nhận tiền gửi bán lẻ mà chuyên hỗ trợ tập đoàn lớn và Chính phủ phát hành cổ phiếu lần đầu (IPO), phát hành trái phiếu và tư vấn mua bán sáp nhập (M&A) để thu phí tư vấn và hoa hồng",
-      "Chịu trách nhiệm thực thi chính sách tiền tệ và kiểm soát tỷ lệ dự trữ bắt buộc quốc gia"
+      "Mở hàng nghìn quầy giao dịch bán lẻ trên toàn quốc để huy động sổ tiết kiệm từ hộ gia đình và hưởng chênh lệch lãi suất tiền gửi – cho vay",
+      "Chuyên cấp hạn mức thấu chi nhỏ lẻ, phát hành thẻ tín dụng tiêu dùng cho sinh viên, hộ kinh doanh cá thể và cung cấp dịch vụ thu hộ hóa đơn",
+      "Không nhận tiền gửi bán lẻ mà chuyên hỗ trợ tập đoàn lớn, Chính phủ làm IPO, phát hành trái phiếu và tư vấn M&A để thu phí tư vấn, hoa hồng",
+      "Chịu trách nhiệm độc quyền in tiền pháp định, thực thi chính sách tiền tệ quốc gia và điều chỉnh tỷ lệ dự trữ bắt buộc của toàn hệ thống"
     ],
     "answer": 2,
     "explanation": "Ngân hàng Đầu tư (Investment Bank) khác hẳn NHTM ở chỗ không nhận tiền gửi bán lẻ từ công chúng mà chuyên tư vấn, bảo lãnh phát hành cổ phiếu lần đầu ra công chúng (IPO), phát hành trái phiếu và tư vấn mua bán – sáp nhập (M&A) cho tập đoàn lớn và Chính phủ, tạo doanh thu từ phí tư vấn và hoa hồng.",
@@ -2227,10 +2227,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Trung bình",
     "question": "Điểm khác biệt cốt lõi giữa E-Banking (Ngân hàng điện tử) và Digital Banking (Dịch vụ ngân hàng kỹ thuật số) là gì?",
     "options": [
-      "E-Banking chỉ là KÊNH HỖ TRỢ cho ngân hàng truyền thống làm giao dịch cơ bản (chuyển tiền, tra số dư qua Online/Mobile); còn Digital Banking SỐ HÓA TOÀN BỘ quy trình của quầy giao dịch và chi nhánh từ hoạt động lõi đến vận hành",
-      "E-Banking không có chi nhánh vật lý, còn Digital Banking bắt buộc khách hàng đến quầy ký giấy",
-      "E-Banking chỉ chạy trên điện thoại di động, còn Digital Banking chỉ chạy trên máy rút tiền ATM",
-      "Hai khái niệm này hoàn toàn đồng nghĩa và không có bất kỳ khác biệt nào về quy trình vận hành"
+      "E-Banking là kênh hỗ trợ giao dịch cơ bản cho NH truyền thống; còn Digital Banking số hóa toàn bộ quy trình chi nhánh từ lõi đến vận hành",
+      "E-Banking hoàn toàn không có hệ thống chi nhánh vật lý nào; còn Digital Banking vẫn bắt buộc khách hàng phải trực tiếp ra quầy ký chứng từ giấy",
+      "E-Banking chỉ chạy độc quyền trên ứng dụng điện thoại di động; còn Digital Banking chỉ vận hành trên hệ thống máy rút tiền tự động ATM đặt ngoài phố",
+      "Hai khái niệm này hoàn toàn đồng nghĩa về bản chất công nghệ, quy trình lõi cũng như phạm vi số hóa và chỉ khác nhau ở tên gọi thương hiệu tiếp thị"
     ],
     "answer": 0,
     "explanation": "Phân biệt rõ hai cấp độ số hóa: E-Banking (gồm Online Banking trên máy tính & Mobile Banking trên điện thoại) mới chỉ đóng vai trò KÊNH HỖ TRỢ cho ngân hàng truyền thống làm các tác vụ cơ bản; trong khi Digital Banking tiến xa hơn hẳn khi SỐ HÓA TOÀN BỘ công việc và quy trình của quầy giao dịch/chi nhánh từ hoạt động lõi bên trong đến khâu vận hành phục vụ khách hàng.",
@@ -2248,10 +2248,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Đâu là đặc điểm nhận diện CỐT LÕI NHẤT để phân biệt một Digital Bank (Ngân hàng số thuần) với các ngân hàng truyền thống có triển khai ứng dụng Digital Banking?",
     "options": [
-      "Digital Bank không chịu sự quản lý của pháp luật hay Ngân hàng Trung ương",
-      "Digital Bank chỉ cung cấp dịch vụ tra cứu số dư chứ không cho phép mở tài khoản hay vay vốn",
-      "Digital Bank là thực thể công nghệ tài chính hoạt động 100% qua kênh ảo và KHÔNG CÓ HỆ THỐNG CHI NHÁNH VẬT LÝ",
-      "Digital Bank chỉ chấp nhận giao dịch bằng tiền mã hóa Bitcoin thay vì VND"
+      "Digital Bank hoạt động ngoài khuôn khổ pháp luật và hoàn toàn không chịu sự giám sát của Ngân hàng Trung ương",
+      "Digital Bank chỉ hỗ trợ tra cứu số dư cơ bản chứ không cho phép mở tài khoản mới, gửi tiết kiệm hay vay vốn",
+      "Digital Bank là thực thể công nghệ tài chính vận hành 100% qua kênh ảo và KHÔNG CÓ HỆ THỐNG CHI NHÁNH VẬT LÝ",
+      "Digital Bank chỉ cho phép thanh toán bằng tiền mã hóa Bitcoin phi tập trung thay vì sử dụng đồng pháp định VND"
     ],
     "answer": 2,
     "explanation": "Bộ ba dễ nhầm nhất Chương 3:\n• E-Banking = kênh hỗ trợ giao dịch cơ bản.\n• Digital Banking = số hóa toàn bộ quy trình của ngân hàng (vẫn có thể có chi nhánh).\n• Digital Bank (Ngân hàng số thuần) = thực thể Fintech cung cấp đầy đủ dịch vụ từ mở tài khoản đến vay vốn 100% trực tuyến qua kênh ảo, điểm khác biệt cốt lõi nhất là KHÔNG CÓ CHI NHÁNH VẬT LÝ!",
@@ -2311,10 +2311,10 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Cơ bản",
     "question": "Trong quản trị rủi ro ngân hàng, điểm khác biệt cơ bản giữa khái niệm 'Rủi ro' (Risk) và 'Sự không chắc chắn' (Uncertainty) là gì?",
     "options": [
-      "Rủi ro là những bất định CÓ THỂ đo lường được xác suất xảy ra; còn Sự không chắc chắn là những điều KHÔNG THỂ đo lường được xác suất",
-      "Rủi ro luôn gây ra thiệt hại tài chính, còn Sự không chắc chắn luôn mang lại lợi nhuận",
-      "Rủi ro chỉ tồn tại ở ngân hàng thương mại, còn Sự không chắc chắn chỉ tồn tại ở thị trường ngoại hối",
-      "Hai khái niệm này hoàn toàn giống nhau vì đều không thể tính toán bằng mô hình toán học"
+      "Rủi ro là những bất định CÓ THỂ đo lường được xác suất xảy ra; còn Sự không chắc chắn là những điều KHÔNG THỂ đo lường xác suất",
+      "Rủi ro luôn chắc chắn gây ra thiệt hại tài chính trực tiếp cho ngân hàng; còn Sự không chắc chắn luôn đem lại cơ hội lợi nhuận cao",
+      "Rủi ro chỉ phát sinh trong hoạt động cho vay của ngân hàng thương mại; còn Sự không chắc chắn chỉ xuất hiện trên thị trường ngoại hối",
+      "Hai khái niệm này hoàn toàn tương đồng về mặt học thuật vì cả hai đều là tình huống bất định không thể ước lượng bằng mô hình toán học"
     ],
     "answer": 0,
     "explanation": "Phân biệt chuẩn học thuật trước khi phân loại 8 rủi ro: Rủi ro (Risk) là những bất định CÓ THỂ đo lường/ước lượng được xác suất xảy ra; còn Sự không chắc chắn (Uncertainty) là những tình huống bất định KHÔNG THỂ đo lường được xác suất.",
@@ -2332,9 +2332,9 @@ window.TTNH_QUESTIONS_123 = [
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Chỉ từ một tin đồn thất thiệt lan truyền trên mạng xã hội, hàng nghìn người gửi tiền hoảng loạn đổ xô đến quầy rút tiền cùng lúc khiến ngân hàng không kịp chuẩn bị tiền mặt chi trả. Hiện tượng hiệu ứng dây chuyền cực nguy hiểm này thể hiện sự chuyển hóa từ loại rủi ro nào sang loại rủi ro nào?",
     "options": [
-      "Từ Rủi ro Mô hình sang Rủi ro Thị trường",
-      "Từ Rủi ro Tuân thủ sang Rủi ro Chiến lược",
-      "Từ Rủi ro Thị trường sang Rủi ro Hoạt động",
+      "Từ Rủi ro Mô hình định giá sang bùng phát Rủi ro Thị trường",
+      "Từ Rủi ro Tuân thủ pháp lý sang bùng phát Rủi ro Chiến lược",
+      "Từ Rủi ro Thị trường chung sang bùng phát Rủi ro Hoạt động",
       "Từ Rủi ro Danh tiếng sang bùng phát Rủi ro Thanh khoản"
     ],
     "answer": 3,
