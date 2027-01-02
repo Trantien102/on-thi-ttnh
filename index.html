@@ -124,8 +124,8 @@
       <h1>Học Sâu &amp; Luyện Đề Thông Minh — Sai Câu Nào Xem Ngay Clip Giải Thích</h1>
       <p>Toàn bộ 2 học phần <strong>Tiền tệ, Ngân hàng &amp; Fintech (Bản V2 mới nhất)</strong> và <strong>Triết học Mác – Lênin</strong> được gộp chung trong một nền tảng duy nhất. Tiến độ làm bài, câu sai và thẻ ghi nhớ của từng môn được lưu tự động ngay trên trình duyệt của bạn.</p>
       <div class="hero-stats">
-        <div class="hstat"><div class="v">751</div><div class="l">Tổng câu trắc nghiệm (2 môn)</div></div>
-        <div class="hstat"><div class="v">88</div><div class="l">Clip bài giảng cắt theo từng mục</div></div>
+        <div class="hstat"><div class="v">823</div><div class="l">Tổng câu trắc nghiệm (2 môn)</div></div>
+        <div class="hstat"><div class="v">112</div><div class="l">Clip bài giảng &amp; công thức</div></div>
         <div class="hstat"><div class="v">9</div><div class="l">Chương học phủ kín đề thi</div></div>
         <div class="hstat"><div class="v" id="portal-total-done">0</div><div class="l">Tổng số câu bạn đã luyện</div></div>
       </div>
@@ -141,25 +141,25 @@
         </div>
         <div class="card-body">
           <div class="metrics">
-            <div class="m-box"><div class="mv">390</div><div class="ml">Câu trắc nghiệm</div></div>
-            <div class="m-box"><div class="mv">52</div><div class="ml">Clip bài giảng</div></div>
-            <div class="m-box"><div class="mv">21</div><div class="ml">Công thức bấm máy</div></div>
+            <div class="m-box"><div class="mv">462</div><div class="ml">Câu (108 tính toán)</div></div>
+            <div class="m-box"><div class="mv">76</div><div class="ml">Clip (24 chuyên CT)</div></div>
+            <div class="m-box"><div class="mv">24</div><div class="ml">Công thức bấm máy</div></div>
           </div>
           <div class="prog-wrap">
             <div class="prog-row">
               <span>Tiến độ đã luyện</span>
-              <span id="ttnh-prog-text">0 / 390 câu (0%)</span>
+              <span id="ttnh-prog-text">0 / 462 câu (0%)</span>
             </div>
             <div class="prog-bar"><div class="prog-fill ttnh" id="ttnh-prog-fill"></div></div>
           </div>
           <ul class="feat-list">
             <li><span>✅</span><span>Đủ 6 chương: Tiền tệ &amp; NĐ 52/2024 · TTTC, YTM, PPP · NHTM, Luật TCTD 2024 &amp; Basel CAR · NHTW &amp; Lạm phát · Fintech NĐ 94/2025 · Big Data 7V, AI, Blockchain &amp; API.</span></li>
-            <li><span>🧮</span><span>Trung tâm Học Tính Toán 21 công thức đổi số ngẫu nhiên vô hạn (TPKB, Trái phiếu, CAR, Số nhân tiền, Ngân sách Ch.5, Dữ liệu Ch.6).</span></li>
-            <li><span>🎬</span><span>52 clip đồ họa cắt lớp 7 tầng mới tinh — làm sai lập tức bật đúng đoạn giải thích kế bên!</span></li>
+            <li><span>🧮</span><span><strong>MỚI:</strong> 24 Công thức đổi số vô hạn + <strong>108 câu Test Bank tính toán</strong> + <strong>24 Clip giảng riêng từng công thức</strong> (giải từng bước &amp; chỉ rõ 2 bẫy thi!).</span></li>
+            <li><span>🎬</span><span>Tổng 76 clip đồ họa cắt lớp 7 tầng — làm sai bất kỳ câu lý thuyết hay tính toán nào đều bật đúng clip giải thích kế bên!</span></li>
           </ul>
           <div class="actions">
             <a class="btn btn-ttnh" href="./ttnh/index.html">🚀 Vào ôn Tiền tệ Ngân hàng</a>
-            <a class="btn btn-ghost" href="./ttnh/index.html#videos">🎬 52 Clip</a>
+            <a class="btn btn-ghost" href="./ttnh/index.html#videos">🎬 76 Clip</a>
           </div>
         </div>
       </article>
@@ -215,10 +215,10 @@
           return { done, wrong, pct: Math.min(100, Math.round((done / total) * 100)) };
         } catch (_) { return { done: 0, wrong: 0, pct: 0 }; }
       }
-      const t1 = readDone("ttnh_quiz_state_v1", 390);
+      const t1 = readDone("ttnh_quiz_state_v1", 462);
       const t2 = readDone("triet_quiz_state_v1", 361);
       document.getElementById("portal-total-done").textContent = t1.done + t2.done;
-      document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 390 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
+      document.getElementById("ttnh-prog-text").textContent = `${t1.done} / 462 câu (${t1.pct}%)${t1.wrong ? " · " + t1.wrong + " câu cần ôn" : ""}`;
       document.getElementById("ttnh-prog-fill").style.width = t1.pct + "%";
       document.getElementById("triet-prog-text").textContent = `${t2.done} / 361 câu (${t2.pct}%)${t2.wrong ? " · " + t2.wrong + " câu cần ôn" : ""}`;
       document.getElementById("triet-prog-fill").style.width = t2.pct + "%";
