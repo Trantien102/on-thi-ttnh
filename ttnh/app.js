@@ -1,7 +1,7 @@
 /* ============================================================================
  * ÔN THI TIỀN TỆ, NGÂN HÀNG & FINTECH — APP CONTROLLER
  * Split-screen Practice + Auto Video Remediation on Wrong/Unsure + Timed Exam
- * + Wrong-by-Clip Review + 38-Clip Library + Randomized Formula Trainer
+ * + Wrong-by-Clip Review + 55-Clip Library + Randomized Formula Trainer
  * + Flashcards + Studocu/Word Importer with Automatic Clip Matching
  * ============================================================================ */
 
@@ -263,7 +263,7 @@
     const grid = document.getElementById("home-chapters-grid");
     grid.innerHTML = CHAPTERS.map((ch) => {
       const chQs = allQ.filter((q) => q.chapter === ch.id);
-      const chClips = CLIPS.filter((c) => c.chapter === ch.id || (ch.id === 6 && c.chapter === 5));
+      const chClips = CLIPS.filter((c) => c.chapter === ch.id);
       let chCorrect = 0, chDone = 0, chWrong = 0;
       chQs.forEach((q) => {
         const rec = state.records[q.id];
@@ -273,7 +273,7 @@
         else if (rec.status === "unsure") { chWrong++; }
       });
       const pct = chQs.length ? Math.round((chCorrect / chQs.length) * 100) : 0;
-      const clipText = ch.id === 6 ? "Liên kết 4 clip Fintech/Công nghệ" : `${chClips.length} clip bài giảng`;
+      const clipText = `${chClips.length} clip bài giảng`;
 
       return `
         <article class="chapter-card">
@@ -292,7 +292,7 @@
           <div class="ch-btns">
             <button class="btn btn-emerald btn-sm" data-act="practice-ch" data-ch="${ch.id}">🎯 Luyện tập</button>
             <button class="btn btn-sm" data-act="summary-ch" data-ch="${ch.id}">📄 Tóm tắt</button>
-            <button class="btn btn-sm" data-act="videos-ch" data-ch="${ch.id === 6 ? 5 : ch.id}">🎬 Clip</button>
+            <button class="btn btn-sm" data-act="videos-ch" data-ch="${ch.id}">🎬 Clip</button>
             ${ch.hasFormula ? `<button class="btn btn-warn btn-sm" data-act="formula-ch" data-ch="${ch.id}">🧮 Công thức</button>` : ""}
           </div>
         </article>
@@ -322,9 +322,7 @@
     const chFilter = practice.chapter;
     const matchingClips = CLIPS.filter((c) => {
       if (chFilter === "all" || chFilter === "custom") return true;
-      const chNum = Number(chFilter);
-      if (chNum === 6) return c.chapter === 5;
-      return c.chapter === chNum;
+      return c.chapter === Number(chFilter);
     });
 
     sel.innerHTML = `<option value="all">🎬 Tất cả clip (${matchingClips.length} clip)</option>` +
@@ -415,8 +413,7 @@
 
     document.getElementById("vp-source-label").textContent = `📺 ${clip.sourceLabel}`;
     document.getElementById("vp-clip-title").textContent = clip.title;
-    const ch6Note = q.chapter === 6 ? " · 🔗 Clip nền tảng Công nghệ Fintech (Ch.5–6)" : "";
-    document.getElementById("vp-time-range").textContent = `⏱ Mốc trong video gốc: ${clip.timeRange} (${formatDuration(clip.duration)})${ch6Note}`;
+    document.getElementById("vp-time-range").textContent = `⏱ Mốc trong video gốc: ${clip.timeRange} (${formatDuration(clip.duration)})`;
     document.getElementById("vp-clip-duration").textContent = formatDuration(clip.duration);
 
     const directLink = document.getElementById("vp-open-direct");
@@ -888,8 +885,23 @@
   }
 
   // ============================================================================
-  // 5. 38-CLIP VIDEO LIBRARY
+  // 5. 55-CLIP VIDEO LIBRARY
   // ============================================================================
+  function populateVlibChapterDropdown() {
+    const sel = document.getElementById("vlib-chapter");
+    if (!sel) return;
+    const prev = sel.value || "all";
+    const opts = [
+      `<option value="all">Tất cả 6 chương (${CLIPS.length} clip)</option>`,
+      ...[1, 2, 3, 4, 5, 6].map((ch) => {
+        const cnt = CLIPS.filter((c) => c.chapter === ch).length;
+        return `<option value="${ch}">Chương ${ch} (${cnt} clip)</option>`;
+      })
+    ];
+    sel.innerHTML = opts.join("");
+    sel.value = [...sel.options].some((o) => o.value === prev) ? prev : "all";
+  }
+
   function renderVideoLibrary() {
     const chVal = document.getElementById("vlib-chapter").value;
     const kw = document.getElementById("vlib-search").value.trim().toLowerCase();
@@ -1002,7 +1014,11 @@
 
     const grid = document.getElementById("hb-grid");
     if (!filtered.length) {
-      grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><h3>Không tìm thấy công thức khớp từ khóa</h3></div>`;
+      if (chVal === "3" && !kw && !hotOnly) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><h3>Chương 3 (Ngân hàng Thương mại) không có công thức tính toán trong giáo trình</h3><p>Hãy chọn Chương 1, 2 hoặc 4 để ôn 11 công thức chuẩn giáo án, hoặc chuyển sang Luyện tập để ôn câu hỏi lý thuyết Chương 3.</p></div>`;
+      } else {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><h3>Không tìm thấy công thức khớp từ khóa</h3></div>`;
+      }
       return;
     }
 
@@ -1049,7 +1065,7 @@
     }).join("");
   }
 
-  // ---- 6B. Randomized Formula Drill (18 forms) ----
+  // ---- 6B. Randomized Formula Drill (11 forms) ----
   function renderFormulaList() {
     const listEl = document.getElementById("formula-list");
     listEl.innerHTML = FORMULAS.map((f, idx) => {
@@ -1133,7 +1149,7 @@
     }
   }
 
-  // ---- 6C. Calculation-Only Multiple Choice (36 questions + side video) ----
+  // ---- 6C. Calculation-Only Multiple Choice (66 questions + side video) ----
   function populateCalcMcqFormulas() {
     const sel = document.getElementById("cm-formula");
     if (!sel) return;
@@ -1156,7 +1172,27 @@
   }
 
   function renderCalcMcq() {
-    if (!calcMcq.list.length) return;
+    if (!calcMcq.list.length) {
+      const chLabel = calcMcq.chapter === "all" ? "Tất cả" : `Chương ${calcMcq.chapter}`;
+      document.getElementById("cm-idx-badge").textContent = "Câu 0 / 0";
+      document.getElementById("cm-ch-badge").textContent = chLabel;
+      document.getElementById("cm-diff-badge").textContent = "0 câu";
+      document.getElementById("cm-score-badge").textContent = "Đã làm đúng: 0/0";
+      document.getElementById("cm-section").textContent = "";
+      document.getElementById("cm-question").textContent = calcMcq.chapter === "3"
+        ? "Chương 3 (Ngân hàng Thương mại) không có câu hỏi tính toán trong giáo trình. Vui lòng chọn Chương 1, 2 hoặc 4 (hoặc luyện lý thuyết Chương 3 ở mục Luyện tập)."
+        : "Không có câu hỏi tính toán nào khớp bộ lọc hiện tại.";
+      document.getElementById("cm-options").innerHTML = "";
+      document.getElementById("cm-palette").innerHTML = "";
+      document.getElementById("cm-btn-retry").style.display = "none";
+      document.getElementById("cm-hint-box").classList.remove("show", "is-hint");
+      document.getElementById("cm-explain").classList.remove("show", "is-correct", "is-wrong", "is-hint");
+      document.getElementById("cm-prev").disabled = true;
+      document.getElementById("cm-next").disabled = true;
+      pauseAllVideos(null);
+      return;
+    }
+    document.getElementById("cm-next").disabled = false;
     const q = calcMcq.list[calcMcq.index];
     const rec = state.records[q.id];
     const isAnswered = rec && (rec.status === "correct" || rec.status === "wrong");
@@ -1245,7 +1281,7 @@
     updateGlobalBadges();
   }
 
-  // ---- 6D. Rapid Formula Recognition Drill (18 questions) ----
+  // ---- 6D. Rapid Formula Recognition Drill (11 questions) ----
   function renderFormulaQuiz() {
     if (!fqState.list.length) return;
     const item = fqState.list[fqState.index];
@@ -1375,37 +1411,48 @@
   const CLIP_KEYWORD_RULES = [
     { clipId: "ch1_00", ch: 1, kw: ["karl marx", "mishkin", "thu nhập", "của cải", "tài sản thuần", "net worth", "ngang giá chung"] },
     { clipId: "ch1_01", ch: 1, kw: ["trao đổi", "đo lường giá trị", "lưu giữ giá trị", "thanh khoản", "trùng khớp", "cặp giá", "n(n-1)"] },
-    { clipId: "ch1_02", ch: 1, kw: ["hóa tệ", "vỏ sò", "lydia", "bản vị vàng", "song bản vị", "bretton woods"] },
-    { clipId: "ch1_03", ch: 1, kw: ["pháp định", "fiat", "siêu lạm phát", "zimbabwe", "độc quyền phát hành", "đồng việt nam"] },
-    { clipId: "ch1_04", ch: 1, kw: ["séc", "e-money", "tiền điện tử", "thẻ ghi nợ", "thẻ tín dụng", "ví điện tử", "bitcoin"] },
-    { clipId: "ch1_05", ch: 1, kw: ["cbdc", "bán lẻ", "bán buôn", "e-cny", "mô hình 2 tầng", "tiền kỹ thuật số của nhtw"] },
-    { clipId: "ch1_06", ch: 1, kw: ["m0", "m1", "m2", "m3", "m4", "cung tiền", "rút atm", "tiết kiệm"] },
-    { clipId: "ch2_00", ch: 2, kw: ["sơ cấp", "thứ cấp", "thị trường tài chính", "tài chính trực tiếp", "tài chính gián tiếp"] },
-    { clipId: "ch2_01", ch: 2, kw: ["thị trường tiền tệ", "dưới 1 năm", "ngắn hạn", "nhàn rỗi"] },
-    { clipId: "ch2_02", ch: 2, kw: ["tín phiếu kho bạc", "tpkb", "treasury bill", "chiết khấu", "360", "365"] },
-    { clipId: "ch2_03", ch: 2, kw: ["repo", "hợp đồng mua lại", "cctg", "chứng chỉ tiền gửi", "thương phiếu", "270 ngày", "chấp phiếu", "cpnh"] },
-    { clipId: "ch2_04", ch: 2, kw: ["thị trường vốn", "trái phiếu", "coupon", "mệnh giá", "dòng tiền"] },
-    { clipId: "ch2_05", ch: 2, kw: ["trái phiếu đô thị", "nghĩa vụ chung", "doanh thu", "trái phiếu doanh nghiệp", "trái phiếu chính phủ"] },
-    { clipId: "ch2_06", ch: 2, kw: ["giá trái phiếu", "lợi suất", "ngược chiều", "lãi suất thị trường", "định giá trái phiếu"] },
-    { clipId: "ch2_07", ch: 2, kw: ["cổ phiếu phổ thông", "cổ phiếu ưu đãi", "cổ tức", "thế chấp", "cho thuê tài chính"] },
-    { clipId: "ch2_08", ch: 2, kw: ["thị trường ngoại hối", "fx", "tiền gửi ngân hàng"] },
-    { clipId: "ch2_09", ch: 2, kw: ["spot", "forward", "future", "swap", "option", "quyền chọn", "kỳ hạn", "hoán đổi", "tương lai"] },
-    { clipId: "ch2_10", ch: 2, kw: ["tỷ giá", "nội tệ tăng giá", "xuất khẩu", "nhập khẩu", "thuế quan", "năng suất"] },
-    { clipId: "ch3_00", ch: 3, kw: ["ngân hàng đa năng", "ngân hàng đầu tư", "ngân hàng chuyên doanh", "loại hình ngân hàng"] },
-    { clipId: "ch3_01", ch: 3, kw: ["trung gian tín dụng", "trung gian thanh toán", "tạo tiền", "bút tệ", "chức năng của ngân hàng"] },
-    { clipId: "ch3_02", ch: 3, kw: ["huy động vốn", "ủy nhiệm chi", "nhờ thu", "l/c", "tín dụng chứng từ", "bảng cân đối nhtm"] },
-    { clipId: "ch3_03", ch: 3, kw: ["cấp tín dụng", "tài trợ dự án", "chiết khấu hối phiếu", "thấu chi", "cho vay"] },
-    { clipId: "ch3_04", ch: 3, kw: ["bao thanh toán", "factoring", "bảo lãnh ngân hàng", "ngoại bảng", "khoản phải thu"] },
-    { clipId: "ch3_05", ch: 3, kw: ["e-banking", "digital banking", "digital bank", "ngân hàng số", "chi nhánh vật lý"] },
-    { clipId: "ch3_06", ch: 3, kw: ["rủi ro tín dụng", "rủi ro thanh khoản", "rủi ro hoạt động", "rủi ro thị trường", "rủi ro danh tiếng", "rủi ro tuân thủ", "rủi ro mô hình"] },
-    { clipId: "ch45_01", ch: 4, kw: ["riksbank", "1668", "fed", "1913", "1951", "độc lập", "người cho vay cuối cùng", "chức năng nhtw"] },
-    { clipId: "ch45_02", ch: 4, kw: ["omo", "thị trường mở", "tiền cơ sở", "mb", "tài khóa", "bảng cân đối nhtw"] },
-    { clipId: "ch45_03", ch: 4, kw: ["số nhân tiền", "m1 =", "m2 =", "dự trữ bắt buộc", "dự trữ dư thừa", "1/rr"] },
-    { clipId: "ch45_04", ch: 4, kw: ["fisher", "mv=py", "keynes", "ưa thích thanh khoản", "động cơ đầu cơ", "friedman", "thu nhập thường xuyên"] },
-    { clipId: "ch45_05", ch: 4, kw: ["chính sách tiền tệ", "tái chiết khấu", "mục tiêu cuối cùng", "truyền dẫn", "tobin", "thắt chặt", "mở rộng"] },
-    { clipId: "ch45_06", ch: 5, kw: ["fintech", "3 làn sóng", "big data", "7v", "volume", "variety", "velocity", "veracity", "ai", "học máy", "machine learning", "cloud"] },
-    { clipId: "ch45_07", ch: 5, kw: ["p2p", "94/2025", "insurtech", "regtech", "crowdfunding", "blockchain", "chuỗi khối", "smart contract", "hợp đồng thông minh", "proof of work", "aml", "kyc"] },
-    { clipId: "ch45_08", ch: 5, kw: ["lee & shin", "sandbox", "world bank", "otp", "api", "open banking", "ngân hàng mở", "abstraction", "interoperability"] }
+    { clipId: "ch1_02", ch: 1, kw: ["hóa tệ", "vỏ sò", "lydia", "phi kim loại", "kim loại", "giá trị nội tại"] },
+    { clipId: "ch1_03", ch: 1, kw: ["pháp định", "fiat", "siêu lạm phát", "độc quyền phát hành", "đồng việt nam", "tiền giấy"] },
+    { clipId: "ch1_04", ch: 1, kw: ["séc", "mệnh lệnh vô điều kiện", "tài khoản thanh toán"] },
+    { clipId: "ch1_05", ch: 1, kw: ["e-money", "tiền điện tử", "thanh toán điện tử", "thẻ ghi nợ", "thẻ tín dụng", "ví điện tử", "mobile banking"] },
+    { clipId: "ch1_06", ch: 1, kw: ["cbdc", "bindseil", "bán lẻ", "bán buôn", "tiền kỹ thuật số của nhtw"] },
+    { clipId: "ch1_07", ch: 1, kw: ["m0", "m1", "m2", "m3", "m4", "cung tiền", "rút atm", "tiết kiệm"] },
+    { clipId: "ch2_00", ch: 2, kw: ["thị trường tiền tệ", "dưới 1 năm", "ngắn hạn", "nhàn rỗi", "kho bạc nhà nước"] },
+    { clipId: "ch2_01", ch: 2, kw: ["tín phiếu kho bạc", "tpkb", "treasury bill", "chiết khấu", "360", "365"] },
+    { clipId: "ch2_02", ch: 2, kw: ["repo", "hợp đồng mua lại", "cctg", "chứng chỉ tiền gửi", "thị trường thứ cấp"] },
+    { clipId: "ch2_03", ch: 2, kw: ["thương phiếu", "270 ngày", "chấp phiếu", "cpnh", "commercial paper"] },
+    { clipId: "ch2_04", ch: 2, kw: ["thị trường vốn", "trái phiếu", "coupon", "mệnh giá", "nghĩa vụ chung", "giá trái phiếu", "lợi suất"] },
+    { clipId: "ch2_05", ch: 2, kw: ["cổ phiếu phổ thông", "cổ phiếu ưu đãi", "cổ tức", "thế chấp", "cho thuê tài chính"] },
+    { clipId: "ch2_06", ch: 2, kw: ["thị trường ngoại hối", "fx", "giao ngay", "spot", "forward", "future", "kỳ hạn", "tương lai"] },
+    { clipId: "ch2_07", ch: 2, kw: ["swap", "option", "quyền chọn", "hoán đổi"] },
+    { clipId: "ch2_08", ch: 2, kw: ["tỷ giá", "nội tệ tăng giá", "xuất khẩu", "nhập khẩu", "thuế quan", "năng suất"] },
+    { clipId: "ch3_00", ch: 3, kw: ["nhtm", "ngân hàng thương mại", "loại hình ngân hàng", "cổ phần", "tnhh"] },
+    { clipId: "ch3_01", ch: 3, kw: ["ngân hàng đa năng", "ngân hàng đầu tư", "ngân hàng chuyên doanh", "toàn cầu", "ipo", "m&a"] },
+    { clipId: "ch3_02", ch: 3, kw: ["trung gian tín dụng", "trung gian thanh toán", "tạo tiền", "chức năng của ngân hàng", "vai trò"] },
+    { clipId: "ch3_03", ch: 3, kw: ["huy động vốn", "ủy nhiệm chi", "nhờ thu", "l/c", "cho vay", "tài trợ dự án", "thanh toán"] },
+    { clipId: "ch3_04", ch: 3, kw: ["bao thanh toán", "factoring", "bảo lãnh ngân hàng", "chiết khấu hối phiếu", "khoản phải thu"] },
+    { clipId: "ch3_05", ch: 3, kw: ["e-banking", "digital banking", "ngân hàng điện tử", "dịch vụ số"] },
+    { clipId: "ch3_06", ch: 3, kw: ["digital bank", "ngân hàng số", "rủi ro tín dụng", "rủi ro thanh khoản", "rủi ro thị trường", "rủi ro lãi suất", "rủi ro tài chính"] },
+    { clipId: "ch3_07", ch: 3, kw: ["rủi ro hoạt động", "rủi ro danh tiếng", "rủi ro tuân thủ", "rủi ro chiến lược", "rủi ro phi tài chính"] },
+    { clipId: "ch4_00", ch: 4, kw: ["độc lập", "người cho vay cuối cùng", "chức năng nhtw", "cấu trúc nhtw", "ngân hàng trung ương"] },
+    { clipId: "ch4_01", ch: 4, kw: ["bảng cân đối nhtw", "tiền cơ sở", "mb", "cơ sở tiền tệ", "tài sản có", "tài sản nợ"] },
+    { clipId: "ch4_02", ch: 4, kw: ["omo", "thị trường mở", "chữ t", "vay nhtw", "trả nợ nhtw", "rút tiền mặt"] },
+    { clipId: "ch4_03", ch: 4, kw: ["giản đơn", "1/rr", "chuỗi tạo tiền", "dự trữ bắt buộc"] },
+    { clipId: "ch4_04", ch: 4, kw: ["số nhân tiền", "m1 =", "m2 =", "dự trữ dư thừa", "tỷ lệ tiền mặt"] },
+    { clipId: "ch4_05", ch: 4, kw: ["fisher", "mv=py", "keynes", "ưa thích thanh khoản", "động cơ đầu cơ", "3 động cơ"] },
+    { clipId: "ch4_06", ch: 4, kw: ["friedman", "thu nhập thường xuyên", "cân bằng cung", "cầu tiền"] },
+    { clipId: "ch4_07", ch: 4, kw: ["chính sách tiền tệ", "tái chiết khấu", "mục tiêu cuối cùng", "thắt chặt", "mở rộng", "công cụ"] },
+    { clipId: "ch4_08", ch: 4, kw: ["truyền dẫn", "tobin", "kênh lãi suất", "kênh tỷ giá", "kênh tín dụng"] },
+    { clipId: "ch5_00", ch: 5, kw: ["fintech", "3 làn sóng", "bis", "imf", "fsb", "forbes", "động lực"] },
+    { clipId: "ch5_01", ch: 5, kw: ["tầm quan trọng", "thách thức", "kinh tế số", "tài chính truyền thống"] },
+    { clipId: "ch5_02", ch: 5, kw: ["p2p", "94/2025", "tài chính cá nhân", "thanh toán số", "sandbox"] },
+    { clipId: "ch5_03", ch: 5, kw: ["crowdfunding", "insurtech", "regtech", "bảo hiểm số", "tuân thủ"] },
+    { clipId: "ch5_04", ch: 5, kw: ["lee & shin", "hệ sinh thái", "hợp tác", "cạnh tranh", "rủi ro fintech", "world bank"] },
+    { clipId: "ch6_00", ch: 6, kw: ["big data", "dữ liệu lớn", "mapreduce", "7v", "volume", "variety", "velocity", "veracity"] },
+    { clipId: "ch6_01", ch: 6, kw: ["có cấu trúc", "bán cấu trúc", "không cấu trúc", "xml", "json", "ứng dụng big data"] },
+    { clipId: "ch6_02", ch: 6, kw: ["trí tuệ nhân tạo", "ai", "học máy", "machine learning", "mitchell", "nasa", "mckinsey"] },
+    { clipId: "ch6_03", ch: 6, kw: ["blockchain", "chuỗi khối", "yaga", "smart contract", "hợp đồng thông minh", "hàm băm"] },
+    { clipId: "ch6_04", ch: 6, kw: ["api", "open banking", "ngân hàng mở", "giao diện lập trình", "abstraction", "interoperability"] }
   ];
 
   function autoMatchClip(text) {
@@ -2184,6 +2231,7 @@ D. Doanh nghiệp xuất nhập khẩu nông sản`;
   // ---- Boot ----
   bindEvents();
   populateClipDropdown();
+  populateVlibChapterDropdown();
   applyPracticeFilters(true);
   renderHome();
   updateCustomCount();

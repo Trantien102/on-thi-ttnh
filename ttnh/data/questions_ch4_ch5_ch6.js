@@ -1,9 +1,10 @@
+// Câu hỏi Chương 4–6 — bám sát 100% nội dung giáo án
 window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q01",
     "chapter": 4,
     "clipId": "ch4_00",
-    "section": "Tổng quan Chương 4 · Vai trò NHTW & Chính sách tiền tệ",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
     "difficulty": "Cơ bản",
     "question": "Trong hệ thống tài chính hiện đại, vai trò bao trùm của Ngân hàng Trung ương (NHTW) và Chính sách tiền tệ được ví như 'bộ não' điều hành vì lý do nào sau đây?",
     "options": [
@@ -24,7 +25,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q02",
     "chapter": 4,
     "clipId": "ch4_00",
-    "section": "Tổng quan Chương 4 · Phân biệt NHTW và NHTM",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
     "difficulty": "Trung bình",
     "question": "Điểm khác biệt căn bản giữa Ngân hàng Trung ương (NHTW) và Ngân hàng Thương mại (NHTM) trong hệ thống ngân hàng hai cấp là gì?",
     "options": [
@@ -42,55 +43,10 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q03",
-    "chapter": 4,
-    "clipId": "ch4_00",
-    "section": "1. NHTW: Lịch sử (Riksbank, Fed, NHNN VN), 5 Chức năng & Người cho vay cuối cùng",
-    "difficulty": "Cơ bản",
-    "question": "Ngân hàng Trung ương đầu tiên trên thế giới là ngân hàng nào và Cục Dự trữ Liên bang Mỹ (Fed) được thành lập vào năm nào?",
-    "options": [
-      "Sveriges Riksbank (Thụy Điển) thành lập năm 1668; Fed thành lập năm 1913",
-      "Ngân hàng Anh (Bank of England) thành lập năm 1668; Fed thành lập năm 1929",
-      "Sveriges Riksbank (Thụy Điển) thành lập năm 1791; Fed thành lập năm 1945",
-      "Ngân hàng Trung ương châu Âu (ECB) thành lập năm 1668; Fed thành lập năm 1913"
-    ],
-    "answer": 0,
-    "explanation": "Về mốc lịch sử NHTW thế giới: Sveriges Riksbank của Thụy Điển là NHTW đầu tiên trên thế giới (thành lập năm 1668), còn Cục Dự trữ Liên bang Mỹ (Fed) chính thức ra đời năm 1913.",
-    "keywords": [
-      "Sveriges Riksbank",
-      "1668",
-      "Fed",
-      "1913"
-    ]
-  },
-  {
-    "id": "ch4_q04",
-    "chapter": 4,
-    "clipId": "ch4_00",
-    "section": "1. NHTW: Lịch sử (Riksbank, Fed, NHNN VN), 5 Chức năng & Người cho vay cuối cùng",
-    "difficulty": "Cơ bản",
-    "question": "Trình tự các mốc lịch sử đúng của Ngân hàng Nhà nước Việt Nam là phương án nào sau đây?",
-    "options": [
-      "Thành lập Ngân hàng Quốc gia Việt Nam ngày 06/05/1945 → Đổi tên thành NHNN Việt Nam năm 1954 → Chuyển sang hệ thống ngân hàng hai cấp năm 1986",
-      "Thành lập Ngân hàng Quốc gia Việt Nam ngày 06/05/1951 → Chuyển sang hệ thống ngân hàng hai cấp năm 1961 → Đổi tên thành NHNN Việt Nam năm 1990",
-      "Thành lập Ngân hàng Quốc gia Việt Nam ngày 06/05/1951 → Đổi tên thành NHNN Việt Nam năm 1961 → Chuyển sang hệ thống ngân hàng hai cấp năm 1990",
-      "Thành lập Ngân hàng Nhà nước Việt Nam ngày 06/05/1961 → Đổi tên thành Ngân hàng Quốc gia năm 1975 → Chuyển sang hệ thống hai cấp vào năm 1995"
-    ],
-    "answer": 2,
-    "explanation": "Ghi nhớ 3 mốc vàng của Việt Nam: 06/05/1951 thành lập Ngân hàng Quốc gia Việt Nam; năm 1961 đổi tên thành Ngân hàng Nhà nước Việt Nam; năm 1990 chính thức chuyển sang hệ thống ngân hàng hai cấp tách bạch NHTW và NHTM.",
-    "keywords": [
-      "NHNN Việt Nam",
-      "6/5/1951",
-      "1961",
-      "1990",
-      "hệ thống hai cấp"
-    ]
-  },
-  {
     "id": "ch4_q05",
     "chapter": 4,
     "clipId": "ch4_00",
-    "section": "1. NHTW: Lịch sử (Riksbank, Fed, NHNN VN), 5 Chức năng & Người cho vay cuối cùng",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Hoạt động nào sau đây KHÔNG thuộc 5 chức năng cốt lõi của Ngân hàng Trung ương?",
     "options": [
@@ -108,10 +64,31 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch4_q06",
+    "chapter": 4,
+    "clipId": "ch4_00",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
+    "difficulty": "Trung bình",
+    "question": "Khi một ngân hàng thương mại rơi vào tình trạng thiếu hụt thanh khoản đột ngột do khách hàng rút tiền hàng loạt, NHTW thực hiện chức năng 'Người cho vay cuối cùng' (Lender of Last Resort) nhằm mục tiêu gì?",
+    "options": [
+      "Thâu tóm cổ phần kiểm soát để chuyển đổi ngân hàng thương mại yếu kém đó thành doanh nghiệp tư nhân",
+      "Cấp vốn thanh khoản kịp thời cho tổ chức tín dụng để ngăn chặn khủng hoảng đổ vỡ dây chuyền hệ thống",
+      "Bồi thường trực tiếp toàn bộ khoản lỗ đầu tư chứng khoán ngắn hạn cho các cổ đông sáng lập ngân hàng",
+      "Thay thế hoàn toàn chức năng nhận tiền gửi và cho vay tiêu dùng của ngân hàng thương mại trên thị trường"
+    ],
+    "answer": 1,
+    "explanation": "Với tư cách Người cho vay cuối cùng, NHTW cho vay thanh khoản đối với các tổ chức tín dụng gặp khó khăn thanh khoản tạm thời, qua đó chặn đứng hiệu ứng rút tiền hàng loạt (bank run) và bảo vệ sự ổn định của toàn hệ thống tài chính.",
+    "keywords": [
+      "người cho vay cuối cùng",
+      "thanh khoản",
+      "khủng hoảng ngân hàng"
+    ]
+  },
+  {
     "id": "ch4_q07",
     "chapter": 4,
-    "clipId": "ch4_01",
-    "section": "2. 3 Mô hình Tổ chức NHTW, 4 Mức độ Độc lập & Thẩm quyền CSTT theo Luật NHNN",
+    "clipId": "ch4_00",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
     "difficulty": "Trung bình",
     "question": "Trong 3 mô hình tổ chức NHTW (độc lập với Chính phủ, trực thuộc Chính phủ, trực thuộc Bộ Tài chính), nhóm quốc gia nào có NHTW theo mô hình TRỰC THUỘC CHÍNH PHỦ?",
     "options": [
@@ -131,8 +108,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q08",
     "chapter": 4,
-    "clipId": "ch4_01",
-    "section": "2. 3 Mô hình Tổ chức NHTW, 4 Mức độ Độc lập & Thẩm quyền CSTT theo Luật NHNN",
+    "clipId": "ch4_00",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Sắp xếp 4 mức độ độc lập của NHTW theo thứ tự từ RỘNG NHẤT đến HẸP NHẤT và nêu đúng quy luật thực nghiệm về mối quan hệ giữa tính độc lập của NHTW với lạm phát:",
     "options": [
@@ -150,10 +127,44 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch4_s28",
+    "chapter": 4,
+    "clipId": "ch4_00",
+    "section": "4.1 Ngân hàng Trung ương: Chức năng & Cấu trúc",
+    "difficulty": "Trung bình",
+    "question": "Bốn mức độ độc lập của Ngân hàng Trung ương độc lập với Chính phủ bao gồm những mức nào?",
+    "options": [
+      "Độc lập thu thuế, độc lập chi ngân sách, độc lập xuất nhập khẩu và độc lập tư pháp quốc gia",
+      "Độc lập mục tiêu (Goal), chỉ tiêu (Target), công cụ (Instrument) và độc lập giới hạn (Limited autonomy)",
+      "Độc lập phát hành cổ phiếu, độc lập niêm yết trái phiếu, độc lập bảo hiểm và độc lập kiểm toán",
+      "Độc lập huy động dân cư, độc lập cho vay bất động sản, độc lập định giá đất và độc lập thương mại"
+    ],
+    "answer": 1,
+    "explanation": "4 mức độ: Goal autonomy (mục tiêu), Target autonomy (chỉ tiêu), Instrument autonomy (công cụ), Limited autonomy (giới hạn).",
+    "keywords": []
+  },
+  {
+    "id": "tb4_03",
+    "chapter": 4,
+    "clipId": "ch4_00",
+    "section": "4.1. Ngân hàng Trung ương: Chức năng, Cấu trúc & Độc lập",
+    "difficulty": "Cơ bản",
+    "question": "Ba mô hình tổ chức cấu trúc Ngân hàng Trung ương phổ biến trên thế giới gồm những mô hình nào?",
+    "options": [
+      "(1) NHTW độc lập với Chính phủ (Mỹ, Đức, Anh, Nhật); (2) NHTW trực thuộc Chính phủ (Việt Nam, Hàn Quốc); (3) NHTW trực thuộc Bộ Tài chính",
+      "(1) Ngân hàng thương mại cổ phần tư nhân; (2) Hệ thống quỹ tín dụng nhân dân cơ sở; (3) Doanh nghiệp kinh doanh bảo hiểm nhân thọ và phi nhân thọ",
+      "(1) Thị trường tiền tệ liên ngân hàng sơ cấp; (2) Thị trường giao dịch chứng khoán thứ cấp tập trung; (3) Thị trường giao dịch phi tập trung OTC",
+      "(1) Chính sách tài khóa thu chi ngân sách; (2) Chính sách thương mại xuất nhập khẩu hàng hóa; (3) Chính sách kiểm soát tỷ giá hối đoái đa phương"
+    ],
+    "answer": 0,
+    "explanation": "Ba mô hình cấu trúc kinh điển: Độc lập với Chính phủ (Fed, ECB, BoE, BoJ), Trực thuộc Chính phủ (NHNN VN, BoK, BI), và Trực thuộc Bộ Tài chính.",
+    "keywords": []
+  },
+  {
     "id": "ch4_q09",
     "chapter": 4,
-    "clipId": "ch4_02",
-    "section": "3. Bảng Cân đối Kế toán NHTW, Cơ sở Tiền tệ (MB = C + R) & Bẫy Rút tiền mặt",
+    "clipId": "ch4_01",
+    "section": "4.2. Bảng Cân đối Kế toán NHTW & Tiền cơ sở MB",
     "difficulty": "Cơ bản",
     "question": "Hai khoản mục chính nằm ở bên TÀI SẢN (Assets) trên Bảng cân đối kế toán của Ngân hàng Trung ương là gì?",
     "options": [
@@ -163,7 +174,7 @@ window.TTNH_QUESTIONS_456 = [
       "Thuế thu nhập doanh nghiệp và Quỹ dự trữ ngoại hối của các ngân hàng thương mại"
     ],
     "answer": 1,
-    "explanation": "Trên Bảng cân đối kế toán NHTW: bên Tài sản gồm Chứng khoán NHTW nắm giữ và Cho vay đối với các TCTD (chiết khấu sơ cấp, thứ cấp, theo mùa); bên Nợ phải trả gồm Tiền lưu hành (C) và Dự trữ của NHTM (R), cộng lại bằng Tiền cơ sở MB = C + R.",
+    "explanation": "Trên Bảng cân đối kế toán NHTW: bên Tài sản gồm Chứng khoán NHTW nắm giữ và Cho vay đối với các tổ chức tài chính; bên Nợ phải trả gồm Tiền đang lưu hành (C) và Dự trữ của NHTM (R), cộng lại bằng Tiền cơ sở MB = C + R.",
     "keywords": [
       "bảng cân đối NHTW",
       "tài sản",
@@ -174,8 +185,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q10",
     "chapter": 4,
-    "clipId": "ch4_02",
-    "section": "3. Bảng Cân đối Kế toán NHTW, Cơ sở Tiền tệ (MB = C + R) & Bẫy Rút tiền mặt",
+    "clipId": "ch4_01",
+    "section": "4.2. Bảng Cân đối Kế toán NHTW & Tiền cơ sở MB",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Vì sao khoản mục Dự trữ của các ngân hàng thương mại gửi tại NHTW (R) được hạch toán ở bên NỢ PHẢI TRẢ trên Bảng cân đối kế toán của NHTW?",
     "options": [
@@ -193,52 +204,90 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q12",
+    "id": "ch4_s01",
     "chapter": 4,
-    "clipId": "ch4_02",
-    "section": "3. Bảng Cân đối Kế toán NHTW, Cơ sở Tiền tệ (MB = C + R) & Bẫy Rút tiền mặt",
-    "difficulty": "Trung bình",
-    "question": "Nếu các ngân hàng thương mại TRẢ NỢ vay chiết khấu 200.000 cho NHTW (trong các loại cho vay sơ cấp, thứ cấp hoặc theo mùa), Bảng cân đối NHTW và tiền cơ sở (MB) biến động ra sao?",
+    "clipId": "ch4_01",
+    "section": "4.2. Bảng Cân đối Kế toán NHTW & Tiền cơ sở MB",
+    "difficulty": "Cơ bản",
+    "question": "Trên Bảng cân đối kế toán của NHTW, những biến động nào ở bên Tài sản sẽ trực tiếp làm TĂNG cung tiền?",
     "options": [
-      "Cho vay TCTD (Tài sản) tăng 200.000; Dự trữ (R) tăng 200.000 và Tiền cơ sở (MB) tăng 200.000",
-      "Cho vay TCTD (Tài sản) giảm 200.000; Dự trữ (R) không đổi nhưng Tiền cơ sở (MB) tăng 200.000",
-      "Cho vay TCTD (Tài sản) giảm 200.000; Dự trữ (R) và Tiền cơ sở (MB) cùng giảm đúng 200.000",
-      "Chứng khoán nắm giữ giảm 200.000; Tiền mặt lưu hành (C) tăng 200.000 và Tiền cơ sở không đổi"
+      "NHTW gia tăng nắm giữ chứng khoán và tăng cho vay đối với các tổ chức tín dụng",
+      "NHTW bán ra lượng chứng khoán đang nắm giữ và giảm cho vay các tổ chức tín dụng",
+      "NHTW tăng lượng tiền mặt đang lưu hành ngoài ngân hàng và giảm dự trữ bắt buộc R",
+      "NHTW giảm nắm giữ trái phiếu Chính phủ và yêu cầu các NHTM hoàn trả toàn bộ nợ vay"
     ],
-    "answer": 2,
-    "explanation": "Cho vay chiết khấu (gồm 3 loại: sơ cấp, thứ cấp và theo mùa) tác động 1:1 lên MB. Khi NHTW cho vay thêm, R và MB tăng 1:1; ngược lại khi NHTM trả nợ 200.000, khoản Cho vay TCTD bên Tài sản giảm 200.000 và Dự trữ R bên Nợ giảm 200.000 → MB giảm 200.000.",
+    "answer": 0,
+    "explanation": "Biến động bên Tài sản của NHTW làm tăng cung tiền gồm: (1) NHTW gia tăng nắm giữ chứng khoán Chính phủ hoặc các chứng khoán khác; (2) NHTW tăng cho vay đối với các ngân hàng và tổ chức tín dụng (cho vay chiết khấu).",
     "keywords": [
-      "cho vay chiết khấu",
-      "sơ cấp thứ cấp theo mùa",
-      "trả nợ NHTW"
+      "bảng cân đối NHTW",
+      "tài sản",
+      "tăng cung tiền"
     ]
   },
   {
-    "id": "ch4_q13",
+    "id": "ch4_s02",
     "chapter": 4,
-    "clipId": "ch4_02",
-    "section": "3. Bảng Cân đối Kế toán NHTW, Cơ sở Tiền tệ (MB = C + R) & Bẫy Rút tiền mặt",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Khi công chúng ồ ạt rút 300 tỷ đồng từ tài khoản tiền gửi ngân hàng ra nắm giữ dưới dạng tiền mặt, tổng Tiền cơ sở (MB = C + R) sẽ thay đổi như thế nào?",
+    "clipId": "ch4_01",
+    "section": "4.2. Bảng Cân đối Kế toán NHTW & Tiền cơ sở MB",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm tài chính khác biệt giữa bên Tài sản và bên Nợ phải trả trên Bảng cân đối kế toán của NHTW là gì?",
     "options": [
-      "MB tăng thêm đúng 300 tỷ đồng vì lượng tiền mặt lưu thông ngoài ngân hàng (C) tăng lên",
-      "MB hoàn toàn không đổi, vì C tăng thêm 300 tỷ đồng đúng bằng mức R giảm đi 300 tỷ đồng",
-      "MB giảm đi đúng 300 tỷ đồng vì lượng dự trữ của hệ thống ngân hàng (R) bị rút bớt ra ngoài",
-      "MB giảm mạnh gấp nhiều lần 300 tỷ đồng do tác động khuếch đại của số nhân tiền gửi giản đơn"
+      "Tài sản có khả năng sinh lãi, trong khi Nợ phải trả (C và R) gần như không phát sinh chi phí lãi",
+      "Nợ phải trả có khả năng sinh lãi rất cao, trong khi Tài sản hoàn toàn không tạo ra thu nhập lãi",
+      "Cả Tài sản và Nợ phải trả đều chịu lãi suất thả nổi bằng đúng tỷ lệ dự trữ bắt buộc trên thị trường",
+      "Tiền đang lưu hành (C) nằm ở bên Tài sản sinh lãi, còn Chứng khoán nằm ở bên Nợ không chi phí"
     ],
-    "answer": 1,
-    "explanation": "Bẫy kinh điển cần đóng khung đỏ: MB = C + R. Khi người dân rút 300 tỷ tiền gửi ra tiền mặt, C tăng +300 tỷ trong khi dự trữ R tại ngân hàng giảm đúng -300 tỷ → ΔMB = (+300) + (-300) = 0. Tổng MB hoàn toàn KHÔNG đổi, chỉ đổi cơ cấu giữa C và R (lưu ý: cung tiền M1 mới giảm do tỷ lệ c tăng làm giảm số nhân m1).",
+    "answer": 0,
+    "explanation": "Trên Bảng cân đối kế toán NHTW, bên Tài sản (Chứng khoán và Cho vay các tổ chức tài chính) là tài sản có khả năng sinh lãi, còn bên Nợ phải trả (Lượng tiền đang lưu hành C và Dự trữ R) gần như không có chi phí.",
     "keywords": [
-      "bẫy rút tiền mặt",
-      "MB không đổi",
-      "C + R"
+      "tài sản sinh lãi",
+      "nợ không chi phí",
+      "bảng cân đối NHTW"
     ]
+  },
+  {
+    "id": "ch4_s10",
+    "chapter": 4,
+    "clipId": "ch4_01",
+    "section": "4.2. Bảng Cân đối Kế toán NHTW & Tiền cơ sở MB",
+    "difficulty": "Cơ bản",
+    "question": "Trên Bảng cân đối kế toán của NHTW, hai thành phần cấu thành Cơ sở tiền tệ (MB = C + R) bên Nợ phải trả được hiểu như thế nào?",
+    "options": [
+      "C là lượng tiền trong tay công chúng (NHTW nợ); R là dự trữ NHTM gửi tại NHTW",
+      "C là trái phiếu Chính phủ NHTW nắm giữ; R là khoản cho vay chiết khấu các NHTM",
+      "C là tiền gửi tiết kiệm có kỳ hạn tại NHTM; R là tổng dư nợ cho vay doanh nghiệp",
+      "C là quỹ bình ổn tỷ giá hối đoái quốc gia; R là nguồn thu thuế ngân sách nhà nước"
+    ],
+    "answer": 0,
+    "explanation": "Tiền tệ đang lưu hành (C) là lượng tiền trong tay công chúng và là khoản nợ NHTW có trách nhiệm hoàn trả; Dự trữ (R) là khoản tiền NHTM trích dự trữ theo quy định gửi tại NHTW. Tổng hai khoản mục này tạo nên Cơ sở tiền tệ MB = C + R.",
+    "keywords": [
+      "tiền lưu hành C",
+      "dự trữ R",
+      "cơ sở tiền tệ MB"
+    ]
+  },
+  {
+    "id": "ch4_s29",
+    "chapter": 4,
+    "clipId": "ch4_01",
+    "section": "4.2 Bảng Cân đối Kế toán NHTW & MB",
+    "difficulty": "Cơ bản",
+    "question": "Trên bảng cân đối kế toán của Ngân hàng Trung ương, đặc điểm tài chính giữa bên Tài sản và bên Nợ phải trả là gì?",
+    "options": [
+      "Bên Tài sản hoàn toàn không sinh lãi; bên Nợ phải trả chịu lãi suất cao hơn thị trường",
+      "Cả hai bên đều chịu chi phí lãi cố định cao tương đương trái phiếu doanh nghiệp dài hạn",
+      "Bên Nợ phải trả chỉ gồm vốn cổ đông; bên Tài sản chỉ gồm tiền mặt đang lưu thông ngoài dân",
+      "Bên Tài sản có khả năng sinh lãi; bên Nợ phải trả gần như không tốn chi phí trả lãi"
+    ],
+    "answer": 3,
+    "explanation": "Tài sản (chứng khoán, cho vay các TCTD) có khả năng sinh lãi; Nợ phải trả (tiền lưu hành C, dự trữ R) gần như không có chi phí.",
+    "keywords": []
   },
   {
     "id": "ch4_q11",
     "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
     "difficulty": "Trung bình",
     "question": "Khi NHTW thực hiện nghiệp vụ thị trường mở (OMO) BÁN RA 500.000 đơn vị chứng khoán cho hệ thống ngân hàng thương mại, Dự trữ (R) và Tiền cơ sở (MB) thay đổi như thế nào?",
     "options": [
@@ -257,10 +306,52 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch4_q12",
+    "chapter": 4,
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
+    "difficulty": "Trung bình",
+    "question": "Nếu các ngân hàng thương mại TRẢ NỢ vay chiết khấu 200.000 cho NHTW, Bảng cân đối NHTW và tiền cơ sở (MB) biến động ra sao?",
+    "options": [
+      "Cho vay TCTD (Tài sản) tăng 200.000; Dự trữ (R) tăng 200.000 và Tiền cơ sở (MB) tăng 200.000",
+      "Cho vay TCTD (Tài sản) giảm 200.000; Dự trữ (R) không đổi nhưng Tiền cơ sở (MB) tăng 200.000",
+      "Cho vay TCTD (Tài sản) giảm 200.000; Dự trữ (R) và Tiền cơ sở (MB) cùng giảm đúng 200.000",
+      "Chứng khoán nắm giữ giảm 200.000; Tiền mặt lưu hành (C) tăng 200.000 và Tiền cơ sở không đổi"
+    ],
+    "answer": 2,
+    "explanation": "Cho vay chiết khấu tác động 1:1 lên MB. Khi NHTW cho vay thêm, R và MB tăng 1:1; ngược lại khi NHTM trả nợ 200.000, khoản Cho vay TCTD bên Tài sản giảm 200.000 và Dự trữ R bên Nợ giảm 200.000 → MB giảm 200.000.",
+    "keywords": [
+      "cho vay chiết khấu",
+      "trả nợ NHTW",
+      "MB giảm"
+    ]
+  },
+  {
+    "id": "ch4_q13",
+    "chapter": 4,
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
+    "difficulty": "Vận dụng / Bẫy thi",
+    "question": "Khi công chúng ồ ạt rút 300 tỷ đồng từ tài khoản tiền gửi ngân hàng ra nắm giữ dưới dạng tiền mặt, tổng Tiền cơ sở (MB = C + R) sẽ thay đổi như thế nào?",
+    "options": [
+      "MB tăng thêm đúng 300 tỷ đồng vì lượng tiền mặt lưu thông ngoài ngân hàng (C) tăng lên",
+      "MB hoàn toàn không đổi, vì C tăng thêm 300 tỷ đồng đúng bằng mức R giảm đi 300 tỷ đồng",
+      "MB giảm đi đúng 300 tỷ đồng vì lượng dự trữ của hệ thống ngân hàng (R) bị rút bớt ra ngoài",
+      "MB giảm mạnh gấp nhiều lần 300 tỷ đồng do tác động khuếch đại của số nhân tiền gửi giản đơn"
+    ],
+    "answer": 1,
+    "explanation": "Bẫy kinh điển cần đóng khung đỏ: MB = C + R. Khi người dân rút 300 tỷ tiền gửi ra tiền mặt, C tăng +300 tỷ trong khi dự trữ R tại ngân hàng giảm đúng -300 tỷ → ΔMB = (+300) + (-300) = 0. Tổng MB hoàn toàn KHÔNG đổi, chỉ đổi cơ cấu giữa C và R (lưu ý: cung tiền M1 mới giảm do tỷ lệ c tăng làm giảm số nhân m1).",
+    "keywords": [
+      "bẫy rút tiền mặt",
+      "MB không đổi",
+      "C + R"
+    ]
+  },
+  {
     "id": "ch4_q14",
     "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
     "difficulty": "Cơ bản",
     "question": "Trong các công cụ sau đây, công cụ nào KHÔNG thuộc nhóm công cụ kiểm soát tiền cơ sở (MB) của NHTW?",
     "options": [
@@ -278,121 +369,83 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q29",
+    "id": "ch4_s03",
     "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
-    "difficulty": "Cơ bản",
-    "question": "Trong 3 công cụ kinh điển của Chính sách tiền tệ (OMO, cho vay chiết khấu, dự trữ bắt buộc rr), công cụ nào nổi bật với 4 ưu điểm: chính xác, tức thời, chủ động hoàn toàn và dễ đảo ngược?",
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
+    "difficulty": "Trung bình",
+    "question": "Khi NHTW mua trái phiếu trị giá $100.000 từ một NHTM qua OMO, tài khoản chữ T của NHTM đó thay đổi ngay như thế nào?",
     "options": [
-      "Quy định và điều chỉnh tỷ lệ dự trữ bắt buộc (rr)",
-      "Nghiệp vụ thị trường mở (OMO) mua bán chứng khoán",
-      "Chính sách cho vay và điều chỉnh lãi suất chiết khấu",
-      "Chính sách trả lãi trên dự trữ dư thừa sau năm 2008"
+      "Bên Tài sản của NHTM: Chứng khoán tăng +$100.000 và Dự trữ tại NHTW giảm −$100.000",
+      "Bên Tài sản của NHTM: Chứng khoán giảm −$100.000 và Dự trữ tại NHTW tăng +$100.000",
+      "Bên Tài sản NHTM: Dự trữ tăng +$100.000 và bên Nợ phải trả: Vay từ NHTW tăng +$100.000",
+      "Bên Nợ phải trả của NHTM: Tiền gửi thanh toán tăng +$100.000 và Chứng khoán giảm −$100.000"
     ],
     "answer": 1,
-    "explanation": "Nghiệp vụ thị trường mở (OMO) là công cụ quan trọng và linh hoạt nhất của CSTT nhờ 4 ưu điểm vàng: chính xác về khối lượng, tác động tức thời, NHTW chủ động hoàn toàn (khác với chiết khấu phụ thuộc NHTM có đi vay hay không) và dễ dàng đảo ngược chiều mua/bán. Ngoài 3 công cụ kinh điển, sau 2008 có thêm trả lãi dự trữ và tại Việt Nam có các quy định theo Nghị định 102/2022.",
+    "explanation": "Khi NHTM bán $100.000 trái phiếu cho NHTW, trên bảng cân đối NHTM bên Tài sản ghi nhận Chứng khoán giảm −$100.000 và Dự trữ (tiền gửi tại NHTW) tăng +$100.000; còn ở NHTW thì Chứng khoán tăng +$100.000 và Tiền gửi NHTM tại NHTW (R) tăng +$100.000, làm MB tăng.",
     "keywords": [
-      "công cụ CSTT",
-      "4 ưu điểm OMO",
-      "Nghị định 102/2022"
-    ]
-  },
-  {
-    "id": "ch4_q31",
-    "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
-    "difficulty": "Trung bình",
-    "question": "Khi nền kinh tế rơi vào suy thoái và tỷ lệ thất nghiệp tăng cao, NHTW nên thực thi chính sách tiền tệ theo hướng nào và vận dụng công cụ ra sao?",
-    "options": [
-      "Chính sách tiền tệ mở rộng: mua trái phiếu trên OMO hoặc giảm dự trữ bắt buộc (rr) để tăng cung tiền, hạ lãi suất",
-      "Chính sách tiền tệ thắt chặt: bán trái phiếu trên OMO và tăng tỷ lệ dự trữ bắt buộc (rr) để hút bớt tiền lưu thông",
-      "Chính sách tiền tệ mở rộng: bán trái phiếu trên OMO và nâng lãi suất chiết khấu nhằm thu hẹp tăng trưởng tín dụng",
-      "Chính sách tiền tệ trung tính: nâng tỷ lệ dự trữ bắt buộc lên mức 50% để bảo toàn thanh khoản tiền gửi ngân hàng"
-    ],
-    "answer": 0,
-    "explanation": "Chống suy thoái & thất nghiệp → dùng CSTT mở rộng (nới lỏng): NHTW mua chứng khoán trên OMO, giảm rr hoặc hạ lãi suất chiết khấu → cung tiền tăng → lãi suất cân bằng giảm → khuyến khích đầu tư và tiêu dùng, kích thích sản lượng Y và việc làm.",
-    "keywords": [
-      "CSTT mở rộng",
-      "chống suy thoái",
-      "mua OMO",
-      "giảm rr"
-    ]
-  },
-  {
-    "id": "ch4_q32",
-    "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
-    "difficulty": "Trung bình",
-    "question": "Để kiềm chế nền kinh tế tăng trưởng quá nóng và lạm phát tăng cao, tổ hợp biện pháp nào sau đây thể hiện đúng Chính sách tiền tệ thắt chặt?",
-    "options": [
-      "Mua chứng khoán trên OMO và hạ tỷ lệ dự trữ bắt buộc (rr) để mở rộng cung tiền",
-      "Hạ lãi suất tái cấp vốn và mở rộng hạn mức cho vay chiết khấu cho các NHTM",
-      "Bán chứng khoán trên OMO hoặc tăng tỷ lệ dự trữ bắt buộc (rr) để giảm cung tiền",
-      "Mua ngoại tệ dự trữ không trung hòa nhằm bơm thêm lượng nội tệ vào lưu thông"
-    ],
-    "answer": 2,
-    "explanation": "Chống lạm phát quá nóng → dùng CSTT thắt chặt: bán chứng khoán trên OMO (hút MB về), tăng tỷ lệ dự trữ bắt buộc rr (giảm số nhân tiền) hoặc tăng lãi suất điều hành để giảm cung tiền, nâng mặt bằng lãi suất và hạ nhiệt tổng cầu.",
-    "keywords": [
-      "CSTT thắt chặt",
-      "chống lạm phát",
-      "bán OMO",
-      "tăng rr"
-    ]
-  },
-  {
-    "id": "wb_q14",
-    "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
-    "difficulty": "Cơ bản",
-    "source": "Tổng hợp đề thi",
-    "question": "Khi Ngân hàng Trung ương thực hiện MUA chứng khoán Chính phủ trên Nghiệp vụ Thị trường mở (OMO), tác động trực tiếp đến Tiền cơ sở (MB) và Cung tiền (MS) là gì?",
-    "options": [
-      "Dự trữ hệ thống ngân hàng tăng → Tiền cơ sở MB tăng → Cung tiền MS tăng theo hướng mở rộng",
-      "Dự trữ hệ thống ngân hàng giảm → Tiền cơ sở MB giảm → Cung tiền MS giảm theo hướng thắt chặt",
-      "Tiền cơ sở MB hoàn toàn không đổi nhưng thuế suất thu nhập doanh nghiệp được điều chỉnh tăng",
-      "Chỉ làm biến động tỷ giá hối đoái trên thị trường mà không tác động bảng cân đối của NHTW"
-    ],
-    "answer": 0,
-    "explanation": "Khi NHTW MUA chứng khoán trên OMO, NHTW bơm tiền thanh toán vào tài khoản dự trữ (R) của các ngân hàng thương mại. Dự trữ R tăng lên làm Tiền cơ sở MB (= C + R) tăng theo đúng 1:1, từ đó qua cơ chế số nhân tiền làm Cung tiền MS mở rộng.",
-    "keywords": [
+      "tài khoản chữ T",
       "OMO",
-      "mua chứng khoán",
-      "tiền cơ sở MB",
-      "cung tiền mở rộng"
+      "NHTM",
+      "dự trữ"
     ]
   },
   {
-    "id": "wb_q17",
+    "id": "tb4_05",
     "chapter": 4,
-    "clipId": "ch4_03",
-    "section": "4. Nghiệp vụ Thị trường mở (OMO), Tái cấp vốn / Tái chiết khấu & Kiểm soát Cung tiền",
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
     "difficulty": "Trung bình",
-    "source": "Tổng hợp đề thi",
-    "question": "Khi nền kinh tế đang đối mặt với áp lực lạm phát tăng rất cao, Ngân hàng Trung ương thường áp dụng gói biện pháp Chính sách Tiền tệ THẮT CHẶT nào sau đây?",
+    "question": "Hoạt động nào sau đây của Ngân hàng Trung ương trực tiếp làm TĂNG Cơ số tiền tệ (MB)?",
     "options": [
-      "Mua mạnh trái phiếu trên OMO, hạ lãi suất tái chiết khấu và giảm mạnh tỷ lệ dự trữ bắt buộc",
-      "Bán chứng khoán trên OMO để hút tiền về, nâng lãi suất điều hành và tăng tỷ lệ dự trữ bắt buộc",
-      "In thêm lượng lớn tiền mặt lưu thông để cấp vốn trực tiếp cho các doanh nghiệp xuất khẩu lớn",
-      "Hạ tỷ lệ dự trữ bắt buộc xuống mức 0% để các ngân hàng thương mại mở rộng cho vay không giới hạn"
+      "Bán trái phiếu Chính phủ trên thị trường mở (OMO) nhằm hút bớt thanh khoản từ các NHTM",
+      "Mua chứng khoán Chính phủ trên thị trường mở (OMO) hoặc tăng cho vay các tổ chức tín dụng",
+      "Tăng lãi suất tái chiết khấu và tái cấp vốn nhằm hạn chế nhu cầu vay của hệ thống NHTM",
+      "Thu hồi các khoản vay chiết khấu đến hạn khi các NHTM hoàn trả nợ gốc lại cho NHTW"
     ],
     "answer": 1,
-    "explanation": "Để kiềm chế lạm phát cao, NHTW thực thi Chính sách Tiền tệ thắt chặt nhằm thu hẹp cung tiền và làm nguội tổng cầu: Bán giấy tờ có giá trên OMO (hút dự trữ R về), tăng lãi suất tái chiết khấu/tái cấp vốn và có thể tăng tỷ lệ dự trữ bắt buộc rr.",
-    "keywords": [
-      "chính sách tiền tệ thắt chặt",
-      "chống lạm phát",
-      "bán OMO",
-      "tăng lãi suất"
-    ]
+    "explanation": "Khi NHTW tăng nắm giữ chứng khoán Chính phủ (mua trên OMO) hoặc tăng cho vay đối với các tổ chức tín dụng, dự trữ R tăng lên kéo theo Cơ số tiền tệ MB = C + R tăng. Ngược lại, bán chứng khoán hoặc thu hồi nợ vay làm MB giảm.",
+    "keywords": []
+  },
+  {
+    "id": "tb4_07",
+    "chapter": 4,
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
+    "difficulty": "Trung bình",
+    "question": "Khi NHTW bán ra 500 tỷ đồng Tín phiếu Kho bạc trên thị trường mở cho các NHTM, Bảng cân đối kế toán của NHTW biến động ngay lập tức như thế nào?",
+    "options": [
+      "Tài sản (Chứng khoán) giảm 500 tỷ; Nợ phải trả (Dự trữ R của NHTM) giảm 500 tỷ ➔ MB giảm 500 tỷ",
+      "Tài sản (Chứng khoán) tăng 500 tỷ; Nợ phải trả (Dự trữ R của NHTM) tăng 500 tỷ ➔ MB tăng 500 tỷ",
+      "Tài sản (Chứng khoán) giảm 500 tỷ; Nợ phải trả giữ nguyên không đổi ➔ MB không hề biến động",
+      "Chỉ ghi giảm tài khoản tiền gửi của Bộ Tài chính tại Kho bạc Nhà nước, nên cơ số tiền tệ MB giữ nguyên"
+    ],
+    "answer": 0,
+    "explanation": "Bán chứng khoán trên OMO làm khoản mục Chứng khoán bên Tài sản giảm 500 tỷ, đồng thời NHTM trả tiền từ tài khoản tại NHTW nên Dự trữ R bên Nợ giảm 500 tỷ ➔ MB giảm đúng 500 tỷ (tỷ lệ 1:1).",
+    "keywords": []
+  },
+  {
+    "id": "tb4_23",
+    "chapter": 4,
+    "clipId": "ch4_02",
+    "section": "4.2. Tài khoản chữ T: OMO, Vay/Trả NHTM & Rút tiền mặt",
+    "difficulty": "Trung bình",
+    "question": "Vào dịp cận Tết Nguyên Đán, người dân đồng loạt rút 15.000 tỷ đồng tiền mặt từ các NHTM để chi tiêu và lì xì (NHTW chưa can thiệp OMO). Tác động tức thời đến C, R và Cơ số tiền tệ MB là gì?",
+    "options": [
+      "C tăng 15.000 tỷ, R giảm 15.000 tỷ ➔ MB KHÔNG ĐỔI",
+      "C tăng 15.000 tỷ, R tăng 15.000 tỷ ➔ MB tăng 30.000 tỷ",
+      "C giảm 15.000 tỷ, R giảm 15.000 tỷ ➔ MB giảm 30.000 tỷ",
+      "C tăng 15.000 tỷ, R giữ nguyên ➔ MB tăng đúng 15.000 tỷ"
+    ],
+    "answer": 0,
+    "explanation": "Tình huống kinh điển: Rút tiền mặt chỉ chuyển hóa từ Dự trữ R sang Tiền mặt lưu hành C trên bên Nợ của NHTW nên tổng MB = C + R hoàn toàn KHÔNG ĐỔI (dù số nhân tiền m1 giảm do tỷ lệ c tăng)!",
+    "keywords": []
   },
   {
     "id": "ch4_q15",
     "chapter": 4,
-    "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
     "difficulty": "Cơ bản",
     "question": "Công thức tạo tiền gửi giản đơn ΔD = (1/rr) × ΔR chỉ đúng khi nền kinh tế thỏa mãn đầy đủ 3 giả định lý tưởng nào?",
     "options": [
@@ -413,8 +466,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q16",
     "chapter": 4,
-    "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Một ngân hàng thương mại ĐƠN LẺ nhận được khoản tiền gửi mới 100.000 đồng. Biết tỷ lệ dự trữ bắt buộc rr = 20%, ngân hàng đơn lẻ này có thể cho vay thêm tối đa bao nhiêu?",
     "options": [
@@ -434,8 +487,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q17",
     "chapter": 4,
-    "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
     "difficulty": "Trung bình",
     "question": "Xét TOÀN BỘ HỆ THỐNG ngân hàng trong mô hình tạo tiền giản đơn (c = 0, e = 0). Nếu tỷ lệ dự trữ bắt buộc rr = 20% và dự trữ tăng thêm ΔR = 50.000, tổng lượng tiền gửi mới tạo ra (ΔD) là bao nhiêu?",
     "options": [
@@ -455,8 +508,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q18",
     "chapter": 4,
-    "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
     "difficulty": "Trung bình",
     "question": "Trong mô hình tạo tiền gửi giản đơn (e = 0, c = 0), giả sử NHTW quy định tỷ lệ dự trữ bắt buộc rr = 10% và bơm thêm ΔR = 100.000 vào hệ thống ngân hàng. Tổng tiền gửi của toàn hệ thống có thể mở rộng thêm tối đa bao nhiêu?",
     "options": [
@@ -474,10 +527,48 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch4_s04",
+    "chapter": 4,
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
+    "difficulty": "Trung bình",
+    "question": "Trong chuỗi tạo tiền (tỷ lệ dự trữ bắt buộc rr = 10%, e = 0, cho vay 100% chuyển khoản), khi $100.000 được gửi vào Ngân hàng A thì Ngân hàng B nhận được và tiếp tục cho vay tối đa bao nhiêu?",
+    "options": [
+      "Ngân hàng B nhận tiền gửi $100.000, trích dự trữ $10.000 và cho vay $90.000",
+      "Ngân hàng B nhận tiền gửi $90.000, trích dự trữ $9.000 và cho vay $81.000",
+      "Ngân hàng B nhận tiền gửi $81.000, trích dự trữ $8.100 và cho vay $72.900",
+      "Ngân hàng B nhận tiền gửi $90.000, trích dự trữ $10.000 và cho vay $80.000"
+    ],
+    "answer": 1,
+    "explanation": "Ngân hàng A nhận $100.000 tiền gửi, trích dự trữ 10% là $10.000 và cho vay $90.000. Số tiền $90.000 này được gửi tiếp vào Ngân hàng B, khiến Ngân hàng B có tiền gửi +$90.000, trích dự trữ 10% là $9.000 và đem cho vay $81.000.",
+    "keywords": [
+      "chuỗi tạo tiền",
+      "rr = 10%",
+      "ngân hàng A B"
+    ]
+  },
+  {
+    "id": "tb4_10",
+    "chapter": 4,
+    "clipId": "ch4_03",
+    "section": "4.2. Số nhân Tiền gửi Giản đơn & Chuỗi Tạo tiền",
+    "difficulty": "Trung bình",
+    "question": "Trong mô hình tạo tiền giản đơn (c = 0, e = 0), nếu tỷ lệ dự trữ bắt buộc rr = 5% và NHTW bơm thêm vào hệ thống ngân hàng lượng dự trữ mới ΔR = 200 tỷ đồng, lượng tiền gửi thanh toán có thể mở rộng tối đa ΔD là bao nhiêu?",
+    "options": [
+      "1.000 tỷ đồng",
+      "2.000 tỷ đồng",
+      "4.000 tỷ đồng",
+      "10.000 tỷ đồng"
+    ],
+    "answer": 2,
+    "explanation": "Số nhân tiền gửi giản đơn = 1 / rr = 1 / 0,05 = 20 lần. Tổng tiền gửi mở rộng tối đa ΔD = 20 × 200 = 4.000 tỷ đồng.",
+    "keywords": []
+  },
+  {
     "id": "ch4_q19",
     "chapter": 4,
     "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
     "difficulty": "Cơ bản",
     "question": "Trong điều kiện thực tế (công chúng giữ tiền mặt với tỷ lệ c, tiền gửi có kỳ hạn tỷ lệ t, quỹ thị trường tiền tệ tỷ lệ f; ngân hàng giữ dự trữ dư thừa tỷ lệ e), công thức đúng của số nhân tiền hẹp (m1) và số nhân tiền rộng (m2) là gì?",
     "options": [
@@ -498,7 +589,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q20",
     "chapter": 4,
     "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Phát biểu nào sau đây ĐÚNG về chủ thể quyết định các tham số trong số nhân tiền m1 = (1 + c) / (rr + e + c) và chiều tác động của chúng?",
     "options": [
@@ -519,7 +610,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q21",
     "chapter": 4,
     "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Cho tỷ lệ dự trữ bắt buộc rr = 10%, tỷ lệ tiền mặt ngoài ngân hàng c = 0,4 và tỷ lệ dự trữ dư thừa e = 0. Số nhân tiền hẹp m1 bằng bao nhiêu và nếu MB tăng thêm 1 USD thì M1 tăng thêm bao nhiêu?",
     "options": [
@@ -538,18 +629,89 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch4_s05",
+    "chapter": 4,
+    "clipId": "ch4_04",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
+    "difficulty": "Cơ bản",
+    "question": "So với khối tiền M1, khối tiền M2 bổ sung thêm những thành phần nào và số nhân tiền m2 phụ thuộc vào các nhân tố cơ bản nào?",
+    "options": [
+      "M2 bổ sung tiền gửi tiết kiệm (T) và quỹ trên thị trường tiền tệ (MMF); m2 phụ thuộc vào c, e, rr và t (tỷ lệ tiền gửi kỳ hạn)",
+      "M2 bổ sung dự trữ bắt buộc (RR) và chứng khoán Chính phủ; m2 chỉ phụ thuộc vào tỷ lệ dự trữ bắt buộc rr do NHTW ấn định",
+      "M2 bổ sung dự trữ vượt mức (ER) và tiền mặt lưu thông (C); m2 phụ thuộc duy nhất vào hành vi quản trị của các ngân hàng thương mại",
+      "M2 bổ sung trái phiếu doanh nghiệp và cổ phiếu niêm yết; m2 hoàn toàn không chịu ảnh hưởng của tỷ lệ tiền mặt công chúng nắm giữ"
+    ],
+    "answer": 0,
+    "explanation": "Trong khi M1 = C + D, khối tiền M2 = C + D + T + MMF (bổ sung tiền gửi tiết kiệm T và quỹ trên thị trường tiền tệ MMF). Số nhân tiền m2 = (1 + c + t + f)/(rr + e + c) phụ thuộc vào hành vi công chúng (c, t/f), quản trị NHTM (e) và quy định NHTW (rr).",
+    "keywords": [
+      "khối tiền M2",
+      "số nhân m2",
+      "4 nhân tố"
+    ]
+  },
+  {
+    "id": "tb4_08",
+    "chapter": 4,
+    "clipId": "ch4_04",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
+    "difficulty": "Trung bình",
+    "question": "Theo mô hình tạo tiền mở rộng m1 = (1 + c) / (rr + e + c), khi công chúng đột ngột thích giữ nhiều TIỀN MẶT hơn (tỷ lệ c = C/D tăng, các yếu tố khác không đổi), số nhân tiền m1 và cung tiền M1 biến động ra sao?",
+    "options": [
+      "Số nhân tiền m1 GIẢM và cung tiền M1 GIẢM vì tiền mặt rò rỉ khỏi hệ thống NHTM nên không quay vòng tạo tiền gửi",
+      "Số nhân tiền m1 TĂNG và cung tiền M1 TĂNG vì biến số c xuất hiện ở tử số làm giá trị phân số khuếch đại lên",
+      "Số nhân tiền m1 KHÔNG ĐỔI và cung tiền M1 giữ nguyên vì biến số c xuất hiện đồng thời ở cả tử số và mẫu số nên tự triệt tiêu",
+      "Số nhân tiền m1 giảm nhẹ nhưng cung tiền M1 vẫn tăng gấp đôi nhờ lượng tiền mặt lưu thông ngoài ngân hàng tăng mạnh"
+    ],
+    "answer": 0,
+    "explanation": "Vì rr + e < 1 nên khi tăng cùng một lượng c ở cả tử và mẫu của phân số > 1, giá trị m1 chắc chắn GIẢM! Hiểu bản chất: tiền mặt nằm trong túi dân không qua NHTM nên không tạo ra vòng nhân tín dụng.",
+    "keywords": []
+  },
+  {
+    "id": "tb4_09",
+    "chapter": 4,
+    "clipId": "ch4_04",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
+    "difficulty": "Trung bình",
+    "question": "Trong giai đoạn bất ổn kinh tế, các NHTM trở nên thận trọng và tăng mạnh tỷ lệ dự trữ vượt mức (e = ER/D tăng). Giả sử MB không đổi, số nhân tiền m1 và tổng cung tiền M1 sẽ thay đổi như thế nào?",
+    "options": [
+      "Số nhân tiền m1 giảm mạnh và cung tiền M1 giảm (thu hẹp tín dụng)",
+      "Số nhân tiền m1 tăng mạnh và cung tiền M1 tăng nhanh (mở rộng tín dụng)",
+      "Số nhân tiền m1 không đổi nên tổng cung tiền M1 hầu như giữ nguyên",
+      "Tỷ lệ dự trữ bắt buộc rr tự động giảm về 0 nên M1 tăng trở lại"
+    ],
+    "answer": 0,
+    "explanation": "e nằm ở mẫu số của m1 = (1 + c)/(rr + e + c). Khi NHTM tăng nắm giữ dự trữ dư thừa thay vì cho vay (e ↑), số nhân tiền m1 giảm mạnh ➔ M1 sụt giảm.",
+    "keywords": []
+  },
+  {
+    "id": "tb4_24",
+    "chapter": 4,
+    "clipId": "ch4_04",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
+    "difficulty": "Khó",
+    "question": "Một nền kinh tế có MB = 1.000 tỷ, tỷ lệ tiền mặt c = 0,25, tỷ lệ dự trữ bắt buộc rr = 0,10, tỷ lệ dự trữ vượt mức e = 0,15. Tính số nhân tiền m1 và khối lượng cung tiền M1.",
+    "options": [
+      "m1 = 2,5; M1 = 2.500 tỷ",
+      "m1 = 2,0; M1 = 2.000 tỷ",
+      "m1 = 4,0; M1 = 4.000 tỷ",
+      "m1 = 10,0; M1 = 10.000 tỷ"
+    ],
+    "answer": 0,
+    "explanation": "m1 = (1 + c) / (rr + e + c) = (1 + 0,25) / (0,10 + 0,15 + 0,25) = 1,25 / 0,50 = 2,5. Do đó M1 = m1 × MB = 2,5 × 1.000 = 2.500 tỷ đồng.",
+    "keywords": []
+  },
+  {
     "id": "wb_q16",
     "chapter": 4,
     "clipId": "ch4_04",
-    "section": "5. Mô hình Tạo tiền Giản đơn (1/rr) & Số nhân Tiền Mở rộng m1, m2 (Tác động c, rr, e, t, f)",
+    "section": "4.2. Số nhân Tiền m1, m2 & Các nhân tố tác động",
     "difficulty": "Vận dụng",
-    "source": "Tổng hợp đề thi",
     "question": "Trong công thức số nhân tiền thực tế m1 = (1 + c) / (rr + e + c), nếu các Ngân hàng Thương mại trở nên lạc quan hơn về nền kinh tế và quyết định GIẢM tỷ lệ dự trữ dư thừa (e) để đẩy mạnh cho vay (các yếu tố khác không đổi), điều gì sẽ xảy ra?",
     "options": [
       "Số nhân tiền m1 giảm xuống và cung tiền M1 thu hẹp",
       "Số nhân tiền m1 tăng lên và cung tiền M1 mở rộng",
       "Tiền cơ sở MB giảm mạnh còn số nhân tiền m1 không đổi",
-      "Không ảnh hưởng gì đến khả năng tạo tiền gửi của hệ thống ngân hàng"
+      "Không làm thay đổi khả năng tạo tiền của hệ thống"
     ],
     "answer": 1,
     "explanation": "Trong công thức m1 = (1 + c) / (rr + e + c), tỷ lệ dự trữ dư thừa e nằm ở mẫu số. Khi e GIẢM, mẫu số nhỏ đi ➔ số nhân tiền m1 TĂNG LÊN. Vì NHTM giữ ít tiền nhàn rỗi hơn và cho vay nhiều hơn, quá trình tạo tiền bút tệ mạnh hơn nên cung tiền M1 = m1 × MB tăng lên.",
@@ -564,7 +726,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q22",
     "chapter": 4,
     "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "section": "4.4. Lý thuyết Fisher (MV=PY) & Keynes (3 Động cơ)",
     "difficulty": "Cơ bản",
     "question": "Theo Lý thuyết số lượng tiền của Irving Fisher (M × V = P × Y), giả định về vòng quay tiền (V) trong ngắn hạn và vai trò của lãi suất đối với cầu tiền là gì?",
     "options": [
@@ -586,7 +748,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q23",
     "chapter": 4,
     "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "section": "4.4. Lý thuyết Fisher (MV=PY) & Keynes (3 Động cơ)",
     "difficulty": "Trung bình",
     "question": "Một nền kinh tế có tổng thu nhập danh nghĩa P × Y = 6.000 tỷ đồng và lượng cung tiền M = 1.500 tỷ đồng. Theo phương trình trao đổi của Fisher, vòng quay tiền V bằng bao nhiêu và hệ quả gì xảy ra nếu cung tiền M tăng quá mức trong khi V, Y ổn định?",
     "options": [
@@ -607,7 +769,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q24",
     "chapter": 4,
     "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "section": "4.4. Lý thuyết Fisher (MV=PY) & Keynes (3 Động cơ)",
     "difficulty": "Cơ bản",
     "question": "Trong Lý thuyết ưa thích thanh khoản, John Maynard Keynes chỉ ra con người nắm giữ tiền vì đúng 3 động cơ nào?",
     "options": [
@@ -628,7 +790,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch4_q25",
     "chapter": 4,
     "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "section": "4.4. Lý thuyết Fisher (MV=PY) & Keynes (3 Động cơ)",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Theo hàm cầu tiền thực của Keynes Md/P = L(i, Y), cầu tiền thực và vòng quay tiền (V) thay đổi như thế nào khi lãi suất (i) tăng lên?",
     "options": [
@@ -646,10 +808,27 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q26",
+    "id": "tb4_22",
     "chapter": 4,
     "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "section": "4.4. Lý thuyết Fisher (MV=PY) & Keynes (3 Động cơ)",
+    "difficulty": "Trung bình",
+    "question": "Trong năm, nền kinh tế có khối lượng tiền cung ứng M = 3.000 tỷ đồng, sản lượng thực tế Y = 1.500 tỷ đơn vị và mức giá trung bình P = 10 đồng/đơn vị. Theo phương trình trao đổi Irving Fisher (MV = PY), vòng quay của tiền (V) là bao nhiêu?",
+    "options": [
+      "V = 2 vòng/năm",
+      "V = 5 vòng/năm",
+      "V = 10 vòng/năm",
+      "V = 0,2 vòng/năm"
+    ],
+    "answer": 1,
+    "explanation": "Từ M × V = P × Y ➔ V = (P × Y) / M = (10 × 1.500) / 3.000 = 15.000 / 3.000 = 5 vòng/năm (trung bình 1 đồng tiền được chi tiêu 5 lần trong năm).",
+    "keywords": []
+  },
+  {
+    "id": "ch4_q26",
+    "chapter": 4,
+    "clipId": "ch4_06",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
     "difficulty": "Trung bình",
     "question": "Theo Lý thuyết cầu tiền hiện đại của Milton Friedman, cầu tiền thực phụ thuộc dương vào biến số thu nhập nào và chịu cạnh tranh từ 3 loại tài sản thay thế nào?",
     "options": [
@@ -669,8 +848,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q27",
     "chapter": 4,
-    "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "clipId": "ch4_06",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Theo học thuyết của Milton Friedman, khi lạm phát dự tính (πe) tăng mạnh, cầu tiền thực của công chúng sẽ biến động như thế nào và vì sao?",
     "options": [
@@ -690,8 +869,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q28",
     "chapter": 4,
-    "clipId": "ch4_05",
-    "section": "6. 3 Lý thuyết Cầu tiền: Fisher (MV=PY), Keynes (3 Động cơ & Bẫy thanh khoản) & Friedman",
+    "clipId": "ch4_06",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Khi so sánh quan điểm về ảnh hưởng của LÃI SUẤT và tính chất của VÒNG QUAY TIỀN (V) giữa 3 học thuyết cầu tiền, nhận định nào sau đây là CHÍNH XÁC NHẤT?",
     "options": [
@@ -710,10 +889,107 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q30",
+    "id": "ch4_s06",
     "chapter": 4,
     "clipId": "ch4_06",
-    "section": "7. Lạm phát Chuyên sâu: Cầu kéo, Chi phí đẩy, Lạm phát Đình đốn (Stagflation) & Đường Phillips",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
+    "difficulty": "Cơ bản",
+    "question": "Trên đồ thị cân bằng cung – cầu tiền tệ (trục tung là lãi suất, trục hoành là lượng tiền), hình dạng của đường cầu tiền (D) và đường cung tiền (S) là gì?",
+    "options": [
+      "Đường cầu tiền (D) dốc xuống (nghịch biến với lãi suất); đường cung tiền (S) thẳng đứng do NHTW kiểm soát",
+      "Đường cầu tiền (D) thẳng đứng không đổi theo lãi suất; đường cung tiền (S) dốc xuống từ trái sang phải",
+      "Đường cầu tiền (D) dốc lên (đồng biến với lãi suất); đường cung tiền (S) nằm ngang song song với trục hoành",
+      "Cả đường cầu tiền (D) và đường cung tiền (S) đều nằm ngang song song trục lượng tiền tại mức lãi suất cố định"
+    ],
+    "answer": 0,
+    "explanation": "Trong mô hình cân bằng cung – cầu tiền tệ: đường cầu tiền (D) dốc xuống vì cầu tiền tương quan âm với lãi suất; đường cung tiền (S) là đường thẳng đứng vì lượng cung tiền do NHTW kiểm soát.",
+    "keywords": [
+      "cân bằng cung cầu tiền",
+      "đường cầu tiền",
+      "đường cung tiền"
+    ]
+  },
+  {
+    "id": "ch4_s07",
+    "chapter": 4,
+    "clipId": "ch4_06",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
+    "difficulty": "Trung bình",
+    "question": "Trên đồ thị cân bằng cung – cầu tiền tệ, nếu cầu tiền giảm hoặc NHTW tăng cung tiền thì đường nào dịch chuyển và lãi suất cân bằng biến động ra sao?",
+    "options": [
+      "Cầu tiền giảm làm đường D dịch trái và lãi suất giảm; Cung tiền tăng làm đường S dịch phải và lãi suất giảm",
+      "Cầu tiền giảm làm đường D dịch phải và lãi suất tăng; Cung tiền tăng làm đường S dịch trái và lãi suất tăng",
+      "Cầu tiền giảm làm đường S dịch trái và lãi suất tăng; Cung tiền tăng làm đường D dịch phải và lãi suất giảm",
+      "Cả hai trường hợp đều làm đường cầu tiền và đường cung tiền đứng yên nên lãi suất cân bằng không đổi"
+    ],
+    "answer": 0,
+    "explanation": "Khi cầu tiền giảm, đường D dịch chuyển sang trái khiến lãi suất cân bằng giảm; khi NHTW tăng cung tiền, đường S thẳng đứng dịch chuyển sang phải cũng làm lãi suất cân bằng trên thị trường giảm xuống.",
+    "keywords": [
+      "dịch chuyển đường D",
+      "dịch chuyển đường S",
+      "lãi suất cân bằng"
+    ]
+  },
+  {
+    "id": "ch4_s30",
+    "chapter": 4,
+    "clipId": "ch4_06",
+    "section": "4.4.3 Lý thuyết Friedman & Cân bằng Cung–Cầu Tiền",
+    "difficulty": "Vận dụng",
+    "question": "So sánh giữa lý thuyết của Keynes và Milton Friedman, điểm khác biệt nào sau đây được nêu ĐÚNG?",
+    "options": [
+      "Keynes cho rằng lãi suất không ảnh hưởng cầu tiền; Friedman cho rằng lãi suất tác động rất mạnh lên cầu tiền",
+      "Keynes chỉ xét thu nhập thường xuyên dài hạn; Friedman chỉ xét động cơ đầu cơ trái phiếu ngắn hạn",
+      "Keynes xem vận tốc tiền luôn cố định tuyệt đối; Friedman xem tiền chỉ dùng duy nhất để mua hàng hóa",
+      "Keynes so lợi tức tiền với trái phiếu và lãi suất tác động mạnh; Friedman so với 3 tài sản và lãi suất ít tác động"
+    ],
+    "answer": 3,
+    "explanation": "So sánh kinh điển: Keynes (tiền vs trái phiếu, lãi suất ảnh hưởng mạnh); Friedman (tiền vs trái phiếu/cổ phiếu/hàng hóa, lãi suất ít ảnh hưởng, vận tốc thay đổi).",
+    "keywords": []
+  },
+  {
+    "id": "tb4_12",
+    "chapter": 4,
+    "clipId": "ch4_06",
+    "section": "4.4. Lý thuyết Friedman, So sánh & Cân bằng Cung–Cầu tiền",
+    "difficulty": "Trung bình",
+    "question": "Điểm khác biệt quan trọng giữa hàm cầu tiền của Milton Friedman và John Maynard Keynes là gì?",
+    "options": [
+      "Friedman dùng thu nhập thường xuyên (Yp), so sánh tiền với 3 tài sản thay thế và coi cầu tiền ít nhạy lãi suất; Keynes nhấn mạnh cầu đầu cơ rất nhạy lãi suất, V biến động",
+      "Keynes khẳng định lãi suất hoàn toàn không tác động đến cầu tiền giao dịch hay đầu cơ, trong khi Friedman cho rằng cầu tiền phụ thuộc duy nhất vào lãi suất trái phiếu ngắn hạn",
+      "Friedman chỉ xét duy nhất động cơ đầu cơ trái phiếu chính phủ và bỏ qua yếu tố lạm phát kỳ vọng, còn Keynes coi tiền là tài sản sinh lời cao nhất so với cổ phiếu và hàng hóa",
+      "Cả Friedman và Keynes đều đồng thuận rằng vòng quay tiền tệ V là hằng số cố định tuyệt đối trong mọi chu kỳ kinh tế, tương tự giả định cổ điển của Irving Fisher"
+    ],
+    "answer": 0,
+    "explanation": "Bảng so sánh cực hay ra thi: Fisher (V cố định, không có lãi suất) · Keynes (3 động cơ, cầu tiền rất nhạy lãi suất, V biến động) · Friedman (thu nhập thường xuyên Yp, 3 tài sản thay thế, cầu tiền ít nhạy lãi suất, V ổn định dễ dự báo).",
+    "keywords": []
+  },
+  {
+    "id": "ch4_q29",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Cơ bản",
+    "question": "Trong 3 công cụ kinh điển của Chính sách tiền tệ (OMO, cho vay chiết khấu, dự trữ bắt buộc rr), công cụ nào nổi bật với 4 ưu điểm: chính xác, tức thời, chủ động hoàn toàn và dễ đảo ngược?",
+    "options": [
+      "Quy định và điều chỉnh tỷ lệ dự trữ bắt buộc (rr)",
+      "Nghiệp vụ thị trường mở (OMO) mua bán chứng khoán",
+      "Chính sách cho vay và điều chỉnh lãi suất chiết khấu",
+      "Công cụ điều chỉnh thuế suất thu nhập doanh nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Nghiệp vụ thị trường mở (OMO) là công cụ linh hoạt nhất trong 3 công cụ của CSTT (OMO, cho vay chiết khấu, dự trữ bắt buộc) nhờ 4 ưu điểm: chính xác về khối lượng, tác động tức thời, NHTW chủ động hoàn toàn và dễ đảo ngược chiều mua/bán.",
+    "keywords": [
+      "công cụ CSTT",
+      "OMO",
+      "4 ưu điểm"
+    ]
+  },
+  {
+    "id": "ch4_q30",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Mục tiêu nào sau đây KHÔNG phải là một trong 3 mục tiêu cuối cùng của Chính sách tiền tệ?",
     "options": [
@@ -731,31 +1007,172 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch4_q06",
+    "id": "ch4_q31",
     "chapter": 4,
     "clipId": "ch4_07",
-    "section": "8. Hệ thống Mục tiêu, 3 Công cụ Gián tiếp vs Trực tiếp & CSTT Mở rộng vs Thắt chặt",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
     "difficulty": "Trung bình",
-    "question": "Khi một ngân hàng thương mại rơi vào tình trạng thiếu hụt thanh khoản đột ngột do khách hàng rút tiền hàng loạt, NHTW thực hiện chức năng 'Người cho vay cuối cùng' (Lender of Last Resort) nhằm mục tiêu gì?",
+    "question": "Khi nền kinh tế rơi vào suy thoái và tỷ lệ thất nghiệp tăng cao, NHTW nên thực thi chính sách tiền tệ theo hướng nào và vận dụng công cụ ra sao?",
     "options": [
-      "Thâu tóm cổ phần kiểm soát để chuyển đổi ngân hàng thương mại yếu kém đó thành doanh nghiệp tư nhân",
-      "Cấp vốn thanh khoản kịp thời cho tổ chức tín dụng để ngăn chặn khủng hoảng đổ vỡ dây chuyền hệ thống",
-      "Bồi thường trực tiếp toàn bộ khoản lỗ đầu tư chứng khoán ngắn hạn cho các cổ đông sáng lập ngân hàng",
-      "Thay thế hoàn toàn chức năng nhận tiền gửi và cho vay tiêu dùng của ngân hàng thương mại trên thị trường"
+      "Chính sách tiền tệ mở rộng: mua trái phiếu trên OMO hoặc giảm dự trữ bắt buộc (rr) để tăng cung tiền, hạ lãi suất",
+      "Chính sách tiền tệ thắt chặt: bán trái phiếu trên OMO và tăng tỷ lệ dự trữ bắt buộc (rr) để hút bớt tiền lưu thông",
+      "Chính sách tiền tệ mở rộng: bán trái phiếu trên OMO và nâng lãi suất chiết khấu nhằm thu hẹp tăng trưởng tín dụng",
+      "Chính sách tiền tệ trung tính: nâng tỷ lệ dự trữ bắt buộc lên mức 50% để bảo toàn thanh khoản tiền gửi ngân hàng"
+    ],
+    "answer": 0,
+    "explanation": "Chống suy thoái & thất nghiệp → dùng CSTT mở rộng (nới lỏng): NHTW mua chứng khoán trên OMO, giảm rr hoặc hạ lãi suất chiết khấu → cung tiền tăng → lãi suất cân bằng giảm → khuyến khích đầu tư và tiêu dùng, kích thích sản lượng Y và việc làm.",
+    "keywords": [
+      "CSTT mở rộng",
+      "chống suy thoái",
+      "mua OMO",
+      "giảm rr"
+    ]
+  },
+  {
+    "id": "ch4_q32",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Trung bình",
+    "question": "Để kiềm chế nền kinh tế tăng trưởng quá nóng và lạm phát tăng cao, tổ hợp biện pháp nào sau đây thể hiện đúng Chính sách tiền tệ thắt chặt?",
+    "options": [
+      "Mua chứng khoán trên OMO và hạ tỷ lệ dự trữ bắt buộc (rr) để mở rộng cung tiền",
+      "Hạ lãi suất tái cấp vốn và mở rộng hạn mức cho vay chiết khấu cho các NHTM",
+      "Bán chứng khoán trên OMO hoặc tăng tỷ lệ dự trữ bắt buộc (rr) để giảm cung tiền",
+      "Mua ngoại tệ dự trữ không trung hòa nhằm bơm thêm lượng nội tệ vào lưu thông"
+    ],
+    "answer": 2,
+    "explanation": "Chống lạm phát quá nóng → dùng CSTT thắt chặt: bán chứng khoán trên OMO (hút MB về), tăng tỷ lệ dự trữ bắt buộc rr (giảm số nhân tiền) hoặc tăng lãi suất điều hành để giảm cung tiền, nâng mặt bằng lãi suất và hạ nhiệt tổng cầu.",
+    "keywords": [
+      "CSTT thắt chặt",
+      "chống lạm phát",
+      "bán OMO",
+      "tăng rr"
+    ]
+  },
+  {
+    "id": "ch4_s31",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6 Chính sách Tiền tệ: Công cụ & Mục tiêu",
+    "difficulty": "Cơ bản",
+    "question": "Ba mục tiêu chính của Chính sách Tiền tệ được nêu trong chương Ngân hàng Trung ương là gì?",
+    "options": [
+      "Tối đa hóa lợi nhuận NHTM, tăng mạnh thuế thu nhập và bảo hộ toàn bộ nhập khẩu",
+      "Ổn định tiền tệ, thúc đẩy tăng trưởng kinh tế và tạo công ăn việc làm cao",
+      "Giảm lãi suất về bằng không, cố định mọi giá cổ phiếu và xóa bỏ tiền gửi tiết kiệm",
+      "Cân bằng ngân sách địa phương, phát hành cổ phần ưu đãi và mở rộng dự trữ vàng"
     ],
     "answer": 1,
-    "explanation": "Với tư cách Người cho vay cuối cùng, NHTW cho vay thanh khoản đối với các tổ chức tín dụng gặp khó khăn thanh khoản tạm thời, qua đó chặn đứng hiệu ứng rút tiền hàng loạt (bank run) và bảo vệ sự ổn định của toàn hệ thống tài chính.",
+    "explanation": "3 mục tiêu CSTT: ổn định tiền tệ, tăng trưởng kinh tế, công ăn việc làm cao.",
+    "keywords": []
+  },
+  {
+    "id": "tb4_17",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Cơ bản",
+    "question": "Khi nền kinh tế đang tăng trưởng quá nóng và lạm phát tăng cao, NHTW thực hiện Chính sách Tiền tệ THẮT CHẶT bằng tổ hợp công cụ chuẩn nào?",
+    "options": [
+      "Bán giấy tờ có giá trên OMO, TĂNG tỷ lệ dự trữ bắt buộc và TĂNG lãi suất tái chiết khấu / điều hành",
+      "Mua giấy tờ có giá trên OMO, GIẢM tỷ lệ dự trữ bắt buộc và GIẢM lãi suất tái chiết khấu / điều hành",
+      "Phát hành bổ sung tiền mặt trực tiếp để tài trợ thâm hụt ngân sách nhà nước và nới rộng hạn mức tín dụng",
+      "Mua mạnh ngoại tệ dự trữ không trung hòa và ấn định trần lãi suất cho vay thương mại giảm sát mức 0%"
+    ],
+    "answer": 0,
+    "explanation": "CSTT thắt chặt nhằm hút tiền về, giảm cung tiền MS và tăng lãi suất thị trường ➔ Bán OMO + Tăng rr + Tăng lãi suất tái cấp vốn/tái chiết khấu.",
+    "keywords": []
+  },
+  {
+    "id": "tb4_19",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Trung bình",
+    "question": "Tại sao Nghiệp vụ Thị trường mở (OMO) được xem là công cụ linh hoạt và được các NHTW hiện đại sử dụng thường xuyên nhất hằng ngày?",
+    "options": [
+      "NHTW hoàn toàn chủ động quyết định khối lượng (dù rất nhỏ hay rất lớn), tác động nhanh, chính xác và có thể đảo ngược dễ dàng nếu lỡ tay",
+      "Vì OMO không cần đến sự tồn tại của thị trường trái phiếu Chính phủ và có thể triển khai trực tiếp ở các nền kinh tế chưa có thị trường tài chính",
+      "Vì OMO cho phép NHTW ép buộc từng NHTM tăng ngay vốn điều lệ trong ngày và trực tiếp thay đổi tỷ lệ sở hữu cổ đông của ngân hàng thương mại",
+      "Vì OMO tác động trực tiếp vào khâu thu thuế thu nhập doanh nghiệp và chi đầu tư công, thay thế hoàn toàn chức năng của chính sách tài khóa"
+    ],
+    "answer": 0,
+    "explanation": "4 ưu điểm vượt trội của OMO so với thay đổi tỷ lệ dự trữ bắt buộc (quá mạnh, gây sốc thanh khoản): Chủ động — Linh hoạt khối lượng — Nhanh chóng — Dễ đảo ngược.",
+    "keywords": []
+  },
+  {
+    "id": "wb_q14",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Cơ bản",
+    "question": "Khi Ngân hàng Trung ương thực hiện MUA chứng khoán Chính phủ trên Nghiệp vụ Thị trường mở (OMO), tác động trực tiếp đến Tiền cơ sở (MB) và Cung tiền (MS) là gì?",
+    "options": [
+      "Dự trữ hệ thống ngân hàng tăng → Tiền cơ sở MB tăng → Cung tiền MS tăng theo hướng mở rộng",
+      "Dự trữ hệ thống ngân hàng giảm → Tiền cơ sở MB giảm → Cung tiền MS giảm theo hướng thắt chặt",
+      "Tiền cơ sở MB hoàn toàn không đổi nhưng thuế suất thu nhập doanh nghiệp được điều chỉnh tăng",
+      "Chỉ làm biến động tỷ giá hối đoái trên thị trường mà không tác động bảng cân đối của NHTW"
+    ],
+    "answer": 0,
+    "explanation": "Khi NHTW MUA chứng khoán trên OMO, NHTW bơm tiền thanh toán vào tài khoản dự trữ (R) của các ngân hàng thương mại. Dự trữ R tăng lên làm Tiền cơ sở MB (= C + R) tăng theo đúng 1:1, từ đó qua cơ chế số nhân tiền làm Cung tiền MS mở rộng.",
     "keywords": [
-      "người cho vay cuối cùng",
-      "thanh khoản",
-      "khủng hoảng ngân hàng"
+      "OMO",
+      "mua chứng khoán",
+      "tiền cơ sở MB",
+      "cung tiền mở rộng"
+    ]
+  },
+  {
+    "id": "wb_q15",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Cơ bản",
+    "question": "Công cụ nào sau đây KHÔNG thuộc phạm vi điều hành Chính sách Tiền tệ của Ngân hàng Trung ương?",
+    "options": [
+      "Nghiệp vụ thị trường mở (OMO) thông qua mua bán trái phiếu Chính phủ",
+      "Điều chỉnh tăng hoặc giảm tỷ lệ dự trữ bắt buộc (rr) đối với các NHTM",
+      "Thay đổi thuế suất giá trị gia tăng (VAT) và chi tiêu ngân sách công",
+      "Điều chỉnh lãi suất tái chiết khấu và lãi suất tái cấp vốn điều hành"
+    ],
+    "answer": 2,
+    "explanation": "Thay đổi thuế suất và chi tiêu ngân sách nhà nước là công cụ của Chính sách Tài khóa (Fiscal Policy) do Chính phủ và Bộ Tài chính điều hành, KHÔNG phải công cụ của Chính sách Tiền tệ do Ngân hàng Trung ương thực hiện.",
+    "keywords": [
+      "chính sách tài khóa",
+      "chính sách tiền tệ",
+      "thuế",
+      "OMO",
+      "dự trữ bắt buộc"
+    ]
+  },
+  {
+    "id": "wb_q17",
+    "chapter": 4,
+    "clipId": "ch4_07",
+    "section": "4.6. Công cụ, Phân loại & Mục tiêu Chính sách Tiền tệ",
+    "difficulty": "Trung bình",
+    "question": "Khi nền kinh tế đang đối mặt với áp lực lạm phát tăng rất cao, Ngân hàng Trung ương thường áp dụng gói biện pháp Chính sách Tiền tệ THẮT CHẶT nào sau đây?",
+    "options": [
+      "Mua mạnh trái phiếu trên OMO, hạ lãi suất tái chiết khấu và giảm mạnh tỷ lệ dự trữ bắt buộc",
+      "Bán chứng khoán trên OMO để hút tiền về, nâng lãi suất điều hành và tăng tỷ lệ dự trữ bắt buộc",
+      "In thêm lượng lớn tiền mặt lưu thông để cấp vốn trực tiếp cho các doanh nghiệp xuất khẩu lớn",
+      "Hạ tỷ lệ dự trữ bắt buộc xuống mức 0% để các ngân hàng thương mại mở rộng cho vay không giới hạn"
+    ],
+    "answer": 1,
+    "explanation": "Để kiềm chế lạm phát cao, NHTW thực thi Chính sách Tiền tệ thắt chặt nhằm thu hẹp cung tiền và làm nguội tổng cầu: Bán giấy tờ có giá trên OMO (hút dự trữ R về), tăng lãi suất tái chiết khấu/tái cấp vốn và có thể tăng tỷ lệ dự trữ bắt buộc rr.",
+    "keywords": [
+      "chính sách tiền tệ thắt chặt",
+      "chống lạm phát",
+      "bán OMO",
+      "tăng lãi suất"
     ]
   },
   {
     "id": "ch4_q33",
     "chapter": 4,
-    "clipId": "ch4_07",
-    "section": "8. Hệ thống Mục tiêu, 3 Công cụ Gián tiếp vs Trực tiếp & CSTT Mở rộng vs Thắt chặt",
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
     "difficulty": "Trung bình",
     "question": "Trong cơ chế truyền dẫn Chính sách tiền tệ mở rộng qua Kênh giá cổ phiếu (Tobin's q và hiệu ứng của cải), chuỗi tác động làm tăng sản lượng (Y) diễn ra như thế nào?",
     "options": [
@@ -776,8 +1193,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch4_q34",
     "chapter": 4,
-    "clipId": "ch4_07",
-    "section": "8. Hệ thống Mục tiêu, 3 Công cụ Gián tiếp vs Trực tiếp & CSTT Mở rộng vs Thắt chặt",
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Sự khác biệt cơ bản giữa Kênh lãi suất và Kênh tín dụng ngân hàng khi truyền dẫn Chính sách tiền tệ mở rộng ra sản lượng (Y) là gì?",
     "options": [
@@ -795,34 +1212,109 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "wb_q15",
+    "id": "ch4_s08",
     "chapter": 4,
-    "clipId": "ch4_07",
-    "section": "8. Hệ thống Mục tiêu, 3 Công cụ Gián tiếp vs Trực tiếp & CSTT Mở rộng vs Thắt chặt",
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
     "difficulty": "Cơ bản",
-    "source": "Tổng hợp đề thi",
-    "question": "Công cụ nào sau đây KHÔNG thuộc phạm vi điều hành Chính sách Tiền tệ của Ngân hàng Trung ương?",
+    "question": "Theo sơ đồ cơ chế truyền dẫn chính sách tiền tệ mở rộng qua kênh lãi suất truyền thống, chuỗi tác động làm tăng tổng sản lượng (GDP) diễn ra như thế nào?",
     "options": [
-      "Nghiệp vụ thị trường mở (OMO) thông qua mua bán trái phiếu Chính phủ",
-      "Điều chỉnh tăng hoặc giảm tỷ lệ dự trữ bắt buộc (rr) đối với các NHTM",
-      "Thay đổi thuế suất giá trị gia tăng (VAT) và chi tiêu ngân sách công",
-      "Điều chỉnh lãi suất tái chiết khấu và lãi suất tái cấp vốn điều hành"
+      "CSTT mở rộng → lãi suất thực giảm → đầu tư (I), tiêu dùng (C) và xuất khẩu ròng (NE) tăng → tổng sản lượng tăng",
+      "CSTT mở rộng → lãi suất thực tăng mạnh → doanh nghiệp cắt giảm đầu tư (I) và tiêu dùng (C) → tổng sản lượng tăng",
+      "CSTT mở rộng → lãi suất tiền gửi tăng cao → người dân giảm chi tiêu cá nhân để gửi tiết kiệm → tổng sản lượng tăng",
+      "CSTT mở rộng → lãi suất cho vay không đổi → tiêu dùng Chính phủ giảm sâu về mức cân bằng → tổng sản lượng tăng"
+    ],
+    "answer": 0,
+    "explanation": "Theo kênh lãi suất truyền thống trong cơ chế truyền dẫn: CSTT mở rộng làm giảm lãi suất vay và lãi suất thực → khuyến khích gia tăng đầu tư (I), chi tiêu tiêu dùng (C) và xuất khẩu ròng (NE) → tổng sản lượng GDP tăng lên.",
+    "keywords": [
+      "kênh lãi suất",
+      "truyền dẫn CSTT",
+      "GDP",
+      "I + C + NE"
+    ]
+  },
+  {
+    "id": "ch4_s09",
+    "chapter": 4,
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
+    "difficulty": "Vận dụng / Bẫy thi",
+    "question": "Theo quan điểm tín dụng (thông tin bất cân xứng) trong cơ chế truyền dẫn chính sách tiền tệ, CSTT mở rộng giúp ngân hàng tăng cho vay theo chuỗi logic nào?",
+    "options": [
+      "Lãi suất giảm → dòng tiền doanh nghiệp tăng → thông tin bất cân xứng giảm → cho vay tăng → đầu tư và tiêu dùng tăng",
+      "Lãi suất tăng → dòng tiền doanh nghiệp giảm → thông tin bất cân xứng tăng → cho vay tăng → tổng sản lượng tăng",
+      "Lãi suất giảm → giá cổ phiếu giảm → thông tin bất cân xứng tăng mạnh → ngân hàng thu hẹp tín dụng → sản lượng tăng",
+      "Lãi suất không đổi → ngân hàng ngừng thẩm định hồ sơ tín dụng → cho vay tăng tự động → lạm phát giảm về mức 0%"
+    ],
+    "answer": 0,
+    "explanation": "Theo quan điểm tín dụng (kênh thông tin bất cân xứng): CSTT mở rộng → Lãi suất giảm → Dòng tiền tăng → Thông tin bất cân xứng (lựa chọn đối nghịch và rủi ro đạo đức) giảm → Ngân hàng tăng cho vay → Đầu tư và tiêu dùng tăng → Tổng sản lượng gia tăng.",
+    "keywords": [
+      "quan điểm tín dụng",
+      "thông tin bất cân xứng",
+      "dòng tiền"
+    ]
+  },
+  {
+    "id": "tb4_20",
+    "chapter": 4,
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
+    "difficulty": "Trung bình",
+    "question": "Theo kênh truyền dẫn TỶ GIÁ HỐI ĐOÁI trong nền kinh tế mở, khi NHTW thực hiện Chính sách Tiền tệ MỞ RỘNG (cung tiền tăng, lãi suất nội tệ giảm), chuỗi tác động tiếp theo diễn ra như thế nào?",
+    "options": [
+      "Dòng vốn dịch chuyển ra ngoài ➔ Nội tệ giảm giá ➔ Hàng xuất khẩu trở nên rẻ hơn ➔ Xuất khẩu ròng (NX) tăng ➔ Tổng sản lượng (GDP) tăng",
+      "Dòng vốn ngoại ồ ạt chảy vào trong nước ➔ Nội tệ tăng giá mạnh ➔ Hàng xuất khẩu đắt hơn ➔ Xuất khẩu ròng (NX) giảm ➔ Tổng sản lượng giảm",
+      "Lãi suất thực nội tệ tăng vọt trên thị trường liên ngân hàng ➔ Đầu tư tư nhân giảm mạnh ➔ Nhập khẩu tăng ➔ Cán cân thương mại thâm hụt sâu",
+      "Tỷ giá hối đoái được cố định tuyệt đối theo sức mua ngang giá ➔ Giá hàng xuất nhập khẩu giữ nguyên ➔ Xuất khẩu ròng (NX) hoàn toàn không đổi"
+    ],
+    "answer": 0,
+    "explanation": "CSTT mở rộng ➔ i_nội ↓ ➔ tài sản nội tệ kém hấp dẫn hơn ➔ Nội tệ giảm giá (E ↑) ➔ Hàng trong nước rẻ hơn đối với người nước ngoài ➔ Xuất khẩu ròng NX ↑ ➔ Tổng cầu & GDP ↑!",
+    "keywords": []
+  },
+  {
+    "id": "tb4_21",
+    "chapter": 4,
+    "clipId": "ch4_08",
+    "section": "4.6.4. Cơ chế Truyền dẫn Chính sách Tiền tệ",
+    "difficulty": "Trung bình",
+    "question": "Trong cơ chế truyền dẫn qua GIÁ TÀI SẢN, chỉ số q của Tobin (Tobin's q) giải thích chính sách tiền tệ mở rộng kích thích đầu tư bằng cách nào?",
+    "options": [
+      "Lãi suất giảm làm giá cổ phiếu tăng ➔ Giá thị trường doanh nghiệp tăng so với chi phí thay thế vốn (q > 1) ➔ Doanh nghiệp dễ phát hành cổ phiếu mở rộng đầu tư",
+      "Lãi suất giảm khiến giá cổ phiếu lao dốc mạnh ➔ Giá trị vốn hóa doanh nghiệp giảm sâu dưới chi phí thay thế vốn (q < 1) ➔ Nhà đầu tư bán tháo toàn bộ tài sản",
+      "Chỉ số Tobin's q đo lường tỷ lệ dự trữ bắt buộc bằng tiền mặt tại NHTW ➔ Khi q giảm dưới 1, ngân hàng buộc phải cắt giảm hạn mức tín dụng đầu tư dài hạn",
+      "Lãi suất tăng khiến Chính phủ trực tiếp mua cổ phiếu doanh nghiệp phá sản ➔ Chỉ số Tobin's q cố định bằng 0 ➔ Nhu cầu đầu tư tài sản cố định tăng vọt"
+    ],
+    "answer": 0,
+    "explanation": "Tobin's q = Giá trị thị trường của doanh nghiệp / Chi phí thay thế vốn vật chất. CSTT mở rộng ➔ cổ phiếu tăng giá ➔ q ↑ ➔ doanh nghiệp huy động vốn rẻ hơn so với giá mua máy móc mới ➔ Đầu tư I ↑ ➔ GDP ↑!",
+    "keywords": []
+  },
+  {
+    "id": "ch5_q01",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Cơ bản",
+    "question": "Theo định nghĩa của Ngân hàng Thanh toán Quốc tế (BIS, 2018), Công nghệ tài chính (Fintech) được hiểu trọng tâm như thế nào?",
+    "options": [
+      "Là việc các ngân hàng trung ương tự phát hành tiền mã hóa phi tập trung nhằm thay thế hoàn toàn tiền mặt pháp định",
+      "Là hoạt động mua bán cổ phiếu của các tập đoàn công nghệ lớn trên các sàn giao dịch chứng khoán tập trung quốc tế",
+      "Là việc vận dụng công nghệ vào tài chính nhằm cải thiện hiệu quả, giảm chi phí và nâng cao trải nghiệm khách hàng",
+      "Là hệ thống phần mềm kế toán nội bộ bắt buộc triển khai đồng bộ trong cơ quan thuế và kho bạc nhà nước các cấp"
     ],
     "answer": 2,
-    "explanation": "Thay đổi thuế suất và chi tiêu ngân sách nhà nước là công cụ của Chính sách Tài khóa (Fiscal Policy) do Chính phủ và Bộ Tài chính điều hành, KHÔNG phải công cụ của Chính sách Tiền tệ do Ngân hàng Trung ương thực hiện.",
+    "explanation": "Ghi nhớ 3 định nghĩa chuẩn: BIS (2018) nhấn mạnh vận dụng công nghệ vào tài chính để cải thiện hiệu quả, giảm chi phí và nâng trải nghiệm; IMF (2018) nhấn mạnh sự chuyển đổi cách cung cấp dịch vụ tài chính; FSB (2019) nêu mục tiêu giảm gánh nặng tài chính cho người tiêu dùng.",
     "keywords": [
-      "chính sách tài khóa",
-      "chính sách tiền tệ",
-      "thuế",
-      "OMO",
-      "dự trữ bắt buộc"
+      "Fintech",
+      "BIS 2018",
+      "giảm chi phí",
+      "trải nghiệm"
     ]
   },
   {
     "id": "ch5_q02",
     "chapter": 5,
     "clipId": "ch5_00",
-    "section": "1. Chương 5 Fintech: Định nghĩa (BIS, IMF, FSB), 3 Làn sóng Công nghệ & Động lực Bùng nổ (sau 2008)",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
     "difficulty": "Trung bình",
     "question": "Điểm nhấn cốt lõi trong định nghĩa về Fintech của Quỹ Tiền tệ Quốc tế (IMF, 2018) và Ủy ban Ổn định Tài chính (FSB, 2019) lần lượt là gì?",
     "options": [
@@ -840,10 +1332,55 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch5_q04",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Cơ bản",
+    "question": "Theo trình tự thời gian, lịch sử phát triển của Fintech đã trải qua đúng 3 làn sóng công nghệ nào?",
+    "options": [
+      "Trí tuệ nhân tạo (AI) → Chuỗi khối và tiền điện tử → Thanh toán điện tử",
+      "Thanh toán điện tử → Chuỗi khối và tiền điện tử → Trí tuệ nhân tạo (AI)",
+      "Chuỗi khối và tiền điện tử → Thanh toán điện tử → Trí tuệ nhân tạo (AI)",
+      "Thanh toán điện tử → Trí tuệ nhân tạo (AI) → Chuỗi khối và tiền điện tử"
+    ],
+    "answer": 1,
+    "explanation": "Thứ tự chuẩn của 3 làn sóng thay đổi công nghệ: Làn sóng thứ nhất là Thanh toán điện tử; Làn sóng thứ hai là Chuỗi khối (blockchain) và tiền điện tử; Làn sóng thứ ba là Trí tuệ nhân tạo (AI).",
+    "keywords": [
+      "3 làn sóng Fintech",
+      "thanh toán điện tử",
+      "blockchain",
+      "tiền điện tử",
+      "AI"
+    ]
+  },
+  {
+    "id": "ch5_q05",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Trung bình",
+    "question": "Hai nền tảng hạ tầng công nghệ nào đóng vai trò chất xúc tác trực tiếp tạo nên sự bùng nổ của Làn sóng Fintech thứ nhất (Thanh toán điện tử)?",
+    "options": [
+      "Mạng Internet toàn cầu và điện thoại thông minh (smartphone)",
+      "Hệ thống máy tính lượng tử và mạng vệ tinh quỹ đạo tầng thấp",
+      "Sổ cái phân tán Blockchain và công nghệ thực tế ảo tăng cường",
+      "Trí tuệ nhân tạo tạo sinh và robot vật lý tại quầy giao dịch"
+    ],
+    "answer": 0,
+    "explanation": "Làn sóng Fintech đầu tiên (Thanh toán điện tử) bùng nổ rộng rãi trên toàn cầu nhờ sự phổ cập nhanh chóng của mạng Internet và điện thoại thông minh, đưa dịch vụ thanh toán số vào đời sống hằng ngày.",
+    "keywords": [
+      "làn sóng thứ nhất",
+      "Internet",
+      "smartphone",
+      "thanh toán điện tử"
+    ]
+  },
+  {
     "id": "ch5_q06",
     "chapter": 5,
     "clipId": "ch5_00",
-    "section": "1. Chương 5 Fintech: Định nghĩa (BIS, IMF, FSB), 3 Làn sóng Công nghệ & Động lực Bùng nổ (sau 2008)",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
     "difficulty": "Trung bình",
     "question": "Bản chất cốt lõi của công nghệ Blockchain trong làn sóng Fintech thứ hai là gì?",
     "options": [
@@ -865,17 +1402,17 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch5_q07",
     "chapter": 5,
     "clipId": "ch5_00",
-    "section": "1. Chương 5 Fintech: Định nghĩa (BIS, IMF, FSB), 3 Làn sóng Công nghệ & Động lực Bùng nổ (sau 2008)",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Nội dung nào sau đây KHÔNG phải là ứng dụng của công nghệ Blockchain trong lĩnh vực tài chính?",
     "options": [
-      "Triển khai hợp đồng thông minh (Smart Contracts) tự động thực thi khi đủ điều kiện",
+      "Triển khai hợp đồng thông minh (Smart Contracts) tự động khi đủ điều kiện",
       "Ghi nhận và chuyển giao tiền điện tử, tài sản kỹ thuật số an toàn, minh bạch",
-      "Lưu trữ lịch sử giao dịch phân tán chống làm giả, phục vụ kiểm toán và thanh toán",
-      "Ấn định lãi suất điều hành và thực thi chính sách tiền tệ quốc gia"
+      "Bảo mật dữ liệu trong chuỗi cung ứng, y tế và lưu trữ hồ sơ giao dịch",
+      "Ấn định lãi suất điều hành và thực thi chính sách tiền tệ cấp quốc gia"
     ],
     "answer": 3,
-    "explanation": "Bẫy thi kinh điển Chương 5: Ấn định lãi suất điều hành và thực thi chính sách tiền tệ là chức năng độc quyền của Ngân hàng Trung ương (NHTW), tuyệt đối KHÔNG phải là ứng dụng của công nghệ Blockchain.",
+    "explanation": "Ấn định lãi suất điều hành và thực thi chính sách tiền tệ là chức năng của Ngân hàng Trung ương, không phải ứng dụng của công nghệ Blockchain.",
     "keywords": [
       "bẫy Blockchain",
       "lãi suất điều hành",
@@ -883,164 +1420,362 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch5_q31",
-    "chapter": 5,
-    "clipId": "ch5_00",
-    "section": "Tổng hợp Chương 4 & 5 · Rà soát 8 điểm dễ nhầm đi thi",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Tổng hợp kiến thức trọng tâm về NHTW, CSTT và Fintech, nhận định nào sau đây là SAI?",
-    "options": [
-      "Khi công chúng rút tiền gửi ngân hàng ra nắm giữ tiền mặt, tổng lượng tiền cơ sở (MB) hoàn toàn không thay đổi",
-      "Trong công thức số nhân tiền thực tế m1 = (1 + c)/(rr + e + c), chỉ duy nhất tỷ lệ rr do NHTW trực tiếp quy định",
-      "Công nghệ Blockchain đảm nhận chức năng ấn định lãi suất điều hành và nhận tiền gửi tiết kiệm thay cho NHTW",
-      "Trong hệ sinh thái Fintech của Lee & Shin (2018), Startup Fintech giữ vị trí trung tâm, khách hàng là nguồn thu chính"
-    ],
-    "answer": 2,
-    "explanation": "Phát biểu C sai hoàn toàn ở cả hai vế: (1) Ấn định lãi suất điều hành là chức năng của NHTW, không phải ứng dụng của Blockchain; (2) Bản thân NHTW cũng KHÔNG nhận tiền gửi tiết kiệm của dân cư. Ba phát biểu còn lại đều là các quy tắc vàng chuẩn xác.",
-    "keywords": [
-      "tổng hợp bẫy thi",
-      "MB không đổi",
-      "Blockchain",
-      "Lee & Shin"
-    ]
-  },
-  {
-    "id": "ch5_q01",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Cơ bản",
-    "question": "Theo định nghĩa của Ngân hàng Thanh toán Quốc tế (BIS, 2018), Công nghệ tài chính (Fintech) được hiểu trọng tâm như thế nào?",
-    "options": [
-      "Là việc các ngân hàng trung ương tự phát hành tiền mã hóa phi tập trung nhằm thay thế hoàn toàn tiền mặt pháp định",
-      "Là hoạt động mua bán cổ phiếu của các tập đoàn công nghệ lớn trên các sàn giao dịch chứng khoán tập trung quốc tế",
-      "Là việc vận dụng công nghệ vào tài chính nhằm cải thiện hiệu quả, giảm chi phí và nâng cao trải nghiệm khách hàng",
-      "Là hệ thống phần mềm kế toán nội bộ bắt buộc triển khai đồng bộ trong cơ quan thuế và kho bạc nhà nước các cấp"
-    ],
-    "answer": 2,
-    "explanation": "Ghi nhớ 3 định nghĩa chuẩn: BIS (2018) nhấn mạnh vận dụng công nghệ vào tài chính để cải thiện hiệu quả, giảm chi phí và nâng trải nghiệm; IMF (2018) nhấn mạnh sự chuyển đổi cách cung cấp dịch vụ tài chính; FSB (2019) nêu mục tiêu giảm gánh nặng tài chính cho người tiêu dùng.",
-    "keywords": [
-      "Fintech",
-      "BIS 2018",
-      "giảm chi phí",
-      "trải nghiệm"
-    ]
-  },
-  {
-    "id": "ch5_q03",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Cơ bản",
-    "question": "Bộ số liệu nào sau đây phản ánh CHÍNH XÁC đà tăng trưởng bùng nổ của thị trường Fintech tại Việt Nam?",
-    "options": [
-      "Số công ty Fintech tăng từ 50 (2015) lên 120 (2023); người dùng từ 5,2 triệu lên 15,4 triệu; thanh toán số tăng từ 4,5 tỷ USD (2018) lên 10,8 tỷ USD (2024)",
-      "Số công ty Fintech tăng từ 200 (2015) lên 500 (2023); người dùng từ 30,5 triệu lên 70,2 triệu; thanh toán số tăng từ 25,0 tỷ USD (2018) lên 80,5 tỷ USD (2024)",
-      "Số công ty Fintech giữ nguyên mức 100 (2015–2023); người dùng từ 10,2 triệu lên 18,5 triệu; thanh toán số tăng từ 5,0 tỷ USD (2018) lên 12,4 tỷ USD (2024)",
-      "Số công ty Fintech tăng từ 100 (2015) lên 272 (2023); người dùng từ 17,8 triệu lên 36,6 triệu; thanh toán số từ 11,5 tỷ USD (2018) lên 32,2 tỷ USD (2024)"
-    ],
-    "answer": 3,
-    "explanation": "Ghi nhớ 3 cặp số liệu chuẩn về Fintech Việt Nam: (1) Số công ty Fintech: 100 → 272 công ty (2015–2023); (2) Người dùng Fintech: 17,8 triệu → 36,6 triệu người; (3) Giá trị thanh toán số: 11,5 tỷ USD (2018) → 32,2 tỷ USD (2024).",
-    "keywords": [
-      "Fintech Việt Nam",
-      "272 công ty",
-      "36,6 triệu",
-      "32,2 tỷ USD"
-    ]
-  },
-  {
-    "id": "ch5_q04",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Cơ bản",
-    "question": "Theo trình tự thời gian, lịch sử phát triển của Fintech đã trải qua đúng 3 làn sóng công nghệ nào?",
-    "options": [
-      "Trí tuệ nhân tạo (AI) → Blockchain và tiền mã hóa → Thanh toán điện tử",
-      "Thanh toán điện tử → Blockchain và tiền mã hóa → Trí tuệ nhân tạo (AI)",
-      "Blockchain và tiền mã hóa → Thanh toán điện tử → Trí tuệ nhân tạo (AI)",
-      "Thanh toán điện tử → Trí tuệ nhân tạo (AI) → Blockchain và tiền mã hóa"
-    ],
-    "answer": 1,
-    "explanation": "Thứ tự chuẩn của 3 làn sóng Fintech: Làn sóng 1 là Thanh toán điện tử (nhờ Internet & smartphone); Làn sóng 2 là Blockchain và tiền mã hóa; Làn sóng 3 là Trí tuệ nhân tạo (AI).",
-    "keywords": [
-      "3 làn sóng Fintech",
-      "thanh toán điện tử",
-      "Blockchain",
-      "AI"
-    ]
-  },
-  {
-    "id": "ch5_q05",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Trung bình",
-    "question": "Hai nền tảng hạ tầng công nghệ nào đóng vai trò chất xúc tác trực tiếp tạo nên sự bùng nổ của Làn sóng Fintech thứ nhất (Thanh toán điện tử)?",
-    "options": [
-      "Mạng Internet toàn cầu và điện thoại thông minh (smartphone)",
-      "Hệ thống máy tính lượng tử và mạng vệ tinh quỹ đạo tầng thấp",
-      "Sổ cái phân tán Blockchain và công nghệ thực tế ảo tăng cường",
-      "Trí tuệ nhân tạo tạo sinh và robot vật lý tại quầy giao dịch"
-    ],
-    "answer": 0,
-    "explanation": "Làn sóng Fintech đầu tiên (Thanh toán điện tử) bùng nổ rộng rãi trên toàn cầu nhờ sự phổ cập nhanh chóng của mạng Internet và điện thoại thông minh, đưa dịch vụ thanh toán số vào đời sống hằng ngày.",
-    "keywords": [
-      "làn sóng thứ nhất",
-      "Internet",
-      "smartphone",
-      "thanh toán điện tử"
-    ]
-  },
-  {
     "id": "ch5_q08",
     "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
     "difficulty": "Cơ bản",
     "question": "Nhóm nào sau đây liệt kê đúng 6 ứng dụng mũi nhọn của Trí tuệ nhân tạo (AI) trong lĩnh vực tài chính – ngân hàng?",
     "options": [
-      "In ấn tiền giấy pháp định, điều chỉnh tỷ lệ dự trữ bắt buộc (rr), cấp phép thành lập NHTM, kiểm toán ngân sách nhà nước, thu thuế doanh nghiệp và quản lý ngoại hối",
-      "Chấm điểm tín dụng (Credit scoring), phát hiện gian lận, tư vấn tự động (Robo-advisor), định danh điện tử (eKYC), tự động hóa quy trình (RPA), phân tích & cá nhân hóa",
-      "Khai thác đồng Bitcoin (PoW), thiết kế linh kiện máy ATM, sản xuất phôi thẻ chip vật lý, vận chuyển tiền mặt liên tỉnh, xây dựng trụ sở chi nhánh và quảng cáo ngoài trời",
-      "Cho vay ngang hàng trực tuyến, bảo hiểm y tế bắt buộc, phát hành trái phiếu kho bạc Chính phủ, thẩm định giá bất động sản, môi giới nhà đất và nghiệp vụ cho thuê tài chính"
+      "In tiền giấy pháp định, quy định dự trữ bắt buộc, cấp phép NHTM, kiểm toán ngân sách, thu thuế và quản lý ngoại hối",
+      "Chấm điểm tín dụng, phát hiện và phòng chống gian lận, Robo-advisors, eKYC, tự động hóa quy trình, phân tích & cá nhân hóa",
+      "Khai thác tiền điện tử Bitcoin, thiết kế máy ATM, sản xuất phôi thẻ chip, vận chuyển tiền mặt, mở chi nhánh và quảng cáo",
+      "Cho vay ngang hàng trực tuyến, bảo hiểm y tế bắt buộc, phát hành trái phiếu Chính phủ, thẩm định giá đất và thuê tài chính"
     ],
     "answer": 1,
-    "explanation": "6 ứng dụng mũi nhọn của AI trong tài chính: (1) Chấm điểm tín dụng (Credit scoring), (2) Phát hiện gian lận giao dịch, (3) Tư vấn tài chính tự động (Robo-advisor), (4) Định danh điện tử (eKYC), (5) Tự động hóa quy trình (RPA), và (6) Phân tích dữ liệu & cá nhân hóa.",
+    "explanation": "6 lĩnh vực ứng dụng AI chính trong FinTech gồm: (1) Chấm điểm tín dụng (Credit Scoring), (2) Phát hiện và phòng chống gian lận (Fraud Detection), (3) Tư vấn tài chính tự động (Robo-advisors), (4) Xác thực khách hàng điện tử (eKYC), (5) Tự động hóa quy trình (Process Automation), và (6) Phân tích dữ liệu và cá nhân hóa.",
     "keywords": [
       "6 ứng dụng AI",
-      "Credit scoring",
-      "Robo-advisor",
+      "Credit Scoring",
+      "Robo-advisors",
       "eKYC",
-      "RPA"
+      "Process Automation"
     ]
+  },
+  {
+    "id": "ch5_q09",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Trung bình",
+    "question": "Trong 6 ứng dụng AI trong tài chính, công nghệ giúp xác minh danh tính khách hàng mở tài khoản trực tuyến từ xa và công nghệ tự động gợi ý danh mục đầu tư lần lượt là gì?",
+    "options": [
+      "Xác thực khách hàng điện tử (eKYC) và Tư vấn tài chính tự động (Robo-advisors)",
+      "Tự động hóa quy trình (Process Automation) và Chấm điểm tín dụng (Credit Scoring)",
+      "Phát hiện gian lận (Fraud Detection) và Xác thực khách hàng điện tử (eKYC)",
+      "Chấm điểm tín dụng (Credit Scoring) và Tự động hóa quy trình (Process Automation)"
+    ],
+    "answer": 0,
+    "explanation": "Xác thực khách hàng điện tử (eKYC) giúp định danh khách hàng trực tuyến, còn Tư vấn tài chính tự động (Robo-advisors) hỗ trợ gợi ý danh mục đầu tư tự động.",
+    "keywords": [
+      "eKYC",
+      "Robo-advisor",
+      "ứng dụng AI"
+    ]
+  },
+  {
+    "id": "ch5_s01",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Cơ bản",
+    "question": "Theo FORBES Việt Nam, khái niệm Công nghệ tài chính (Fintech) được nhấn mạnh ở khía cạnh nào sau đây?",
+    "options": [
+      "Việc các ngân hàng trung ương phát hành đồng tiền kỹ thuật số độc quyền thay thế hoàn toàn hệ thống tiền mặt truyền thống",
+      "Việc ứng dụng công nghệ giúp khách hàng tiếp cận và sử dụng dịch vụ tài chính đơn giản, dễ dàng với chi phí thấp hơn trước",
+      "Hoạt động thành lập các quỹ đầu tư mạo hiểm chuyên rót vốn vào doanh nghiệp sản xuất phần cứng máy chủ và mạng viễn thông",
+      "Hệ thống văn bản pháp quy quy định tiêu chuẩn an toàn vốn tối thiểu và tỷ lệ dự trữ bắt buộc đối với mọi ngân hàng cổ phần"
+    ],
+    "answer": 1,
+    "explanation": "Theo FORBES Việt Nam: Fintech là việc ứng dụng công nghệ giúp khách hàng tiếp cận và sử dụng dịch vụ tài chính một cách đơn giản dễ dàng, với chi phí thấp hơn cách làm truyền thống trước đây.",
+    "keywords": [
+      "FORBES Việt Nam",
+      "định nghĩa Fintech",
+      "chi phí thấp"
+    ]
+  },
+  {
+    "id": "ch5_s02",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Trung bình",
+    "question": "Làn sóng thứ nhất của Fintech (Thanh toán điện tử trên nền tảng Internet và smartphone) mang lại nhóm lợi ích nào sau đây?",
+    "options": [
+      "Loại bỏ hoàn toàn giao dịch thương mại quốc tế và giới hạn khách hàng làm việc cố định tại văn phòng",
+      "Thay thế toàn bộ hệ thống sổ cái phân tán Blockchain bằng quy trình đối soát chứng từ giấy thủ công tại quầy",
+      "Gia tăng lượng khách hàng, hướng tới dịch vụ tài chính hiện đại, thuận lợi thương mại quốc tế và làm việc từ xa",
+      "Chấm dứt mọi hình thức thanh toán trực tuyến để đưa nền kinh tế quay lại thanh toán thuần túy bằng tiền mặt"
+    ],
+    "answer": 2,
+    "explanation": "4 lợi ích của Làn sóng thứ nhất (Thanh toán điện tử): (1) Gia tăng lượng khách hàng, (2) Hướng tới dịch vụ tài chính hiện đại, (3) Tạo thuận lợi trong thương mại quốc tế, và (4) Mở ra cơ hội làm việc từ xa.",
+    "keywords": [
+      "làn sóng thứ nhất",
+      "lợi ích thanh toán điện tử",
+      "thương mại quốc tế",
+      "làm việc từ xa"
+    ]
+  },
+  {
+    "id": "ch5_s03",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Trung bình",
+    "question": "Theo nội dung về Làn sóng thứ hai (Chuỗi khối và tiền điện tử), các công ty Fintech trong lĩnh vực này cung cấp những dịch vụ đa dạng nào?",
+    "options": [
+      "In ấn tiền giấy truyền thống, phát hành trái phiếu kho bạc nhà nước, quản lý dự trữ ngoại hối và thu thuế thu nhập",
+      "Cung cấp dịch vụ bảo hiểm nhân thọ truyền thống, cho thuê tài chính máy móc công nghiệp và môi giới bất động sản",
+      "Chỉ cung cấp duy nhất phần mềm kế toán nội bộ cho cơ quan thuế và kho bạc mà không phục vụ giao dịch cá nhân",
+      "Nền tảng giao dịch tiền điện tử, dịch vụ ví điện tử, chuyển tiền điện tử, tiền định danh và cho vay ngang hàng (P2P)"
+    ],
+    "answer": 3,
+    "explanation": "Các công ty Fintech trong lĩnh vực Blockchain và tiền điện tử cung cấp: nền tảng giao dịch tiền điện tử, dịch vụ ví điện tử, chuyển tiền điện tử, tiền định danh và cho vay ngang hàng (P2P).",
+    "keywords": [
+      "tiền điện tử",
+      "ví điện tử",
+      "chuyển tiền điện tử",
+      "tiền định danh",
+      "P2P"
+    ]
+  },
+  {
+    "id": "ch5_s04",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Cơ bản",
+    "question": "Trong Làn sóng Fintech thứ ba (Trí tuệ nhân tạo), trọng tâm của Trí tuệ nhân tạo trong lĩnh vực tài chính là gì?",
+    "options": [
+      "Thay thế mạng Internet toàn cầu bằng hệ thống điện báo truyền thống để ghi chép giao dịch ngân hàng hằng ngày",
+      "Tập trung vào các thiết bị có thể diễn giải, hiểu các nhiệm vụ và thực hiện hành động để hoàn thành nhiệm vụ tài chính",
+      "Chỉ lưu trữ dữ liệu tài sản kỹ thuật số trong các ổ cứng ngoại tuyến mà không xử lý hay phân tích thông tin",
+      "Thiết kế các biểu mẫu hợp đồng vay vốn bằng giấy tại quầy giao dịch nhằm hạn chế hoàn toàn tự động hóa"
+    ],
+    "answer": 1,
+    "explanation": "Trí tuệ nhân tạo trong lĩnh vực tài chính tập trung vào các thiết bị có thể diễn giải và hiểu các nhiệm vụ cũng như thực hiện hành động để hoàn thành các nhiệm vụ tài chính đó.",
+    "keywords": [
+      "làn sóng thứ ba",
+      "trí tuệ nhân tạo",
+      "nhiệm vụ tài chính"
+    ]
+  },
+  {
+    "id": "ch5_s05",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Trung bình",
+    "question": "Nhóm nào sau đây liệt kê ĐẦY ĐỦ 5 động lực chính thúc đẩy sự phát triển của Fintech?",
+    "options": [
+      "Tăng thuế suất doanh nghiệp; Giảm sử dụng smartphone; Hạn chế chuyển đổi số; Ngừng cấp phép startup; Tách rời ngân hàng truyền thống",
+      "Mở rộng chi nhánh vật lý; Quay lại giao dịch tiền mặt; Tăng phí chuyển tiền liên ngân hàng; Cắt giảm hạ tầng mạng; Đóng cửa thương mại điện tử",
+      "Thay đổi hành vi NTD; Doanh nghiệp chuyển đổi số; Cạnh tranh từ startup Fintech; Hỗ trợ của chính phủ/pháp lý; Hợp tác với TCTC truyền thống",
+      "Kiểm soát chặt tỷ giá cố định; Tăng tỷ lệ dự trữ bắt buộc; Giới hạn giờ mở cửa giao dịch; Loại bỏ công nghệ AI; Hạn chế hợp tác quốc tế"
+    ],
+    "answer": 2,
+    "explanation": "5 động lực chính của sự phát triển Fintech (mục 5.1.3): (1) Thay đổi hành vi người tiêu dùng; (2) Doanh nghiệp chuyển đổi số trong vận hành; (3) Cạnh tranh từ các công ty khởi nghiệp Fintech; (4) Hỗ trợ từ chính phủ và quy định pháp lý; (5) Hợp tác giữa công ty Fintech và tổ chức tài chính truyền thống.",
+    "keywords": [
+      "5 động lực Fintech",
+      "chuyển đổi số",
+      "hành vi người tiêu dùng",
+      "hợp tác"
+    ]
+  },
+  {
+    "id": "ch5_s20",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1 Tổng quan Fintech: Định nghĩa, Làn sóng & Động lực",
+    "difficulty": "Trung bình",
+    "question": "Điểm chung cốt lõi trong định nghĩa về Fintech của cả BIS (2018), IMF (2018), FSB (2019) và Forbes Việt Nam là gì?",
+    "options": [
+      "Loại bỏ hoàn toàn mọi quy định pháp luật và thay thế mọi ngân hàng bằng sàn tiền mã hóa tư nhân",
+      "Ứng dụng công nghệ vào tài chính để đổi mới dịch vụ, tăng hiệu quả, giảm chi phí và nâng trải nghiệm khách hàng",
+      "Tập trung duy nhất vào việc sản xuất phần cứng máy tính và in tiền mặt bảo mật cao hơn",
+      "Thu hẹp phạm vi tiếp cận tài chính để chỉ phục vụ riêng nhóm doanh nghiệp có vốn hóa rất lớn"
+    ],
+    "answer": 1,
+    "explanation": "Cả 4 định nghĩa đều xoay quanh: ứng dụng công nghệ tiên tiến vào tài chính → mô hình/sản phẩm mới, hiệu quả hơn, chi phí thấp hơn, mở rộng tiếp cận và tăng trải nghiệm.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_02",
+    "chapter": 5,
+    "clipId": "ch5_00",
+    "section": "5.1. Khái niệm Fintech (BIS, IMF, FSB, Forbes VN), 3 Làn sóng & 5 Động lực",
+    "difficulty": "Cơ bản",
+    "question": "Theo định nghĩa của Ngân hàng Thanh toán Quốc tế — BIS (2018), mục tiêu cốt lõi của việc vận dụng công nghệ trong Fintech là gì?",
+    "options": [
+      "Cải thiện hiệu quả hoạt động, giảm chi phí và tạo ra trải nghiệm tốt hơn cho người dùng",
+      "Thay thế hoàn toàn đồng tiền pháp định và xóa bỏ độc quyền phát hành tiền của quốc gia",
+      "Loại bỏ toàn bộ các quy định giám sát an toàn vốn và thanh khoản đối với ngân hàng số",
+      "Thiết kế hệ thống thanh toán khép kín phục vụ riêng cho các tập đoàn đa quốc gia lớn"
+    ],
+    "answer": 0,
+    "explanation": "BIS (2018) nhấn mạnh 3 đích đến của Fintech: Cải thiện hiệu quả hoạt động — Giảm chi phí — Nâng cao trải nghiệm người dùng.",
+    "keywords": []
+  },
+  {
+    "id": "ch5_q12",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Trung bình",
+    "question": "Trên thị trường tín dụng, mô hình P2P Lending cạnh tranh trực tiếp và giành một phần thị phần rõ rệt nhất của nhóm tổ chức nào?",
+    "options": [
+      "Hệ thống Ngân hàng Trung ương",
+      "Các công ty bảo hiểm nhân thọ",
+      "Các tổ chức tài chính vi mô",
+      "Sở giao dịch chứng khoán quốc gia"
+    ],
+    "answer": 2,
+    "explanation": "Cần nhớ đúng cặp cạnh tranh trong 6 mô hình Fintech: P2P Lending phục vụ các khoản vay nhỏ, nhanh, trực tuyến nên cạnh tranh trực tiếp lấy thị phần của các tổ chức tài chính vi mô; trong khi Fintech thanh toán lấy một phần thị phần thanh toán của NHTM.",
+    "keywords": [
+      "P2P Lending",
+      "tổ chức tài chính vi mô",
+      "cạnh tranh"
+    ]
+  },
+  {
+    "id": "ch5_s06",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Trung bình",
+    "question": "Nội dung nào sau đây phản ánh ĐÚNG tầm quan trọng của Fintech đối với người tiêu dùng và tổ chức tài chính truyền thống?",
+    "options": [
+      "Làm chậm tốc độ xử lý giao dịch so với truyền thống và thu hẹp khả năng tiếp cận dịch vụ của khách hàng mới",
+      "Giữ nguyên tư duy vận hành cũ tại quầy của ngân hàng và ngăn cản hình thành các mô hình kinh doanh mới",
+      "Chỉ phục vụ nhu cầu đồng nhất một kiểu cho mọi khách hàng mà không hỗ trợ cá nhân hóa hay đổi mới dịch vụ",
+      "Mang lại tiện lợi, tốc độ vượt trội, cá nhân hóa trải nghiệm, thay đổi hành vi NTD và tư duy vận hành TCTC truyền thống"
+    ],
+    "answer": 3,
+    "explanation": "Tầm quan trọng của Fintech (mục 5.1.4): mở rộng tiếp cận nhóm chưa được phục vụ; mang lại tiện lợi và tốc độ vượt trội; cá nhân hóa trải nghiệm khách hàng; thay đổi cách cung cấp, tư duy và vận hành TCTC truyền thống; thay đổi hành vi người tiêu dùng; tạo cơ hội phát triển mô hình kinh doanh mới.",
+    "keywords": [
+      "tầm quan trọng Fintech",
+      "tốc độ xử lý",
+      "cá nhân hóa",
+      "mô hình kinh doanh mới"
+    ]
+  },
+  {
+    "id": "ch5_s07",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Cơ bản",
+    "question": "4 thách thức chủ yếu được tạo nên từ sự phát triển của Fintech bao gồm những yếu tố nào?",
+    "options": [
+      "Thiếu nguồn cung tiền mặt giấy; Chi phí xây trụ sở chi nhánh quá cao; Tốc độ xử lý quá chậm; Thiếu công cụ quảng cáo truyền hình",
+      "Bảo mật và quản lý rủi ro; Chính sách pháp luật phải thay đổi; Cạnh tranh và đổi mới liên tục; Sự chấp nhận của người tiêu dùng",
+      "Tỷ lệ dự trữ bắt buộc biến động; Thiếu phôi thẻ ATM vật lý; Giảm số lượng doanh nghiệp khởi nghiệp; Nhu cầu mua sắm trực tiếp tăng",
+      "Quy trình thủ công quá phức tạp; Không có cạnh tranh trên thị trường; Luật pháp bất biến hoàn toàn; Dư thừa nhân sự giao dịch quầy"
+    ],
+    "answer": 1,
+    "explanation": "4 thách thức tạo nên từ Fintech (mục 5.1.4): (1) Bảo mật và quản lý rủi ro; (2) Chính sách pháp luật phải thay đổi; (3) Sự cạnh tranh và đổi mới liên tục; (4) Sự chấp nhận của người tiêu dùng.",
+    "keywords": [
+      "4 thách thức Fintech",
+      "bảo mật",
+      "chính sách pháp luật",
+      "sự chấp nhận"
+    ]
+  },
+  {
+    "id": "ch5_s08",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Trung bình",
+    "question": "Trong tác động của Fintech đến tài chính truyền thống, vì sao các cơ quan quản lý phải thay đổi các quy định quản lý?",
+    "options": [
+      "Để cấm hoàn toàn các tổ chức tài chính truyền thống hợp tác công nghệ với công ty khởi nghiệp Fintech",
+      "Nhằm buộc toàn bộ khách hàng chuyển từ thanh toán điện tử và cho vay trực tuyến quay về giao dịch tiền mặt",
+      "Do sự phát triển của blockchain, trí tuệ nhân tạo và yêu cầu ban hành quy định về quyền riêng tư cá nhân",
+      "Để bảo đảm các ngân hàng truyền thống không cần thích ứng hay thay đổi phương thức cung cấp dịch vụ tài chính"
+    ],
+    "answer": 2,
+    "explanation": "Mục 5.1.5 nêu 3 tác động đến tài chính truyền thống: (1) Buộc TCTC truyền thống thích ứng (ngân hàng mất thị phần vào công ty thanh toán điện tử, TC tài chính vi mô mất thị phần vào P2P lending); (2) Hợp tác với công ty Fintech; (3) Cơ quan quản lý thay đổi quy định phù hợp với sự phát triển của blockchain, AI và quyền riêng tư cá nhân.",
+    "keywords": [
+      "tác động Fintech",
+      "cơ quan quản lý",
+      "blockchain",
+      "trí tuệ nhân tạo",
+      "quyền riêng tư"
+    ]
+  },
+  {
+    "id": "ch5_s09",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Trung bình",
+    "question": "Nhóm nào sau đây phản ánh ĐÚNG các vai trò của Fintech trong nền kinh tế số?",
+    "options": [
+      "Hạn chế thanh toán không dùng tiền mặt, làm chậm lưu thông hàng hóa và tăng sai sót trong xử lý tài chính",
+      "Ngăn cản sự hình thành công ty khởi nghiệp mới và buộc doanh nghiệp quản lý tài chính hoàn toàn thủ công",
+      "Thu hẹp hoạt động thương mại điện tử và giảm hiệu suất lao động do phụ thuộc vào hồ sơ chứng từ giấy",
+      "Thúc đẩy thanh toán không dùng tiền mặt, tài chính toàn diện, startup, thương mại điện tử và giảm sai sót"
+    ],
+    "answer": 3,
+    "explanation": "6 vai trò của Fintech trong nền kinh tế số (mục 5.1.6): (1) Thúc đẩy thanh toán không dùng tiền mặt, tăng tốc độ lưu thông hàng hóa; (2) Thúc đẩy tài chính toàn diện; (3) Thúc đẩy sự phát triển của công ty khởi nghiệp; (4) Giảm thiểu sai sót và tăng hiệu suất lao động; (5) Thúc đẩy thương mại điện tử; (6) Giúp doanh nghiệp tối ưu hóa quy trình tài chính tự động và hiệu quả.",
+    "keywords": [
+      "vai trò Fintech",
+      "kinh tế số",
+      "thanh toán không dùng tiền mặt",
+      "thương mại điện tử"
+    ]
+  },
+  {
+    "id": "ch5_s21",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1 Tầm quan trọng, Thách thức & Vai trò Fintech",
+    "difficulty": "Trung bình",
+    "question": "Fintech tác động như thế nào đến thị phần của các tổ chức tài chính truyền thống?",
+    "options": [
+      "Ngân hàng mất một phần thị phần vào thanh toán điện tử; tài chính vi mô mất thị phần vào cho vay ngang hàng",
+      "Ngân hàng tăng độc quyền hoàn toàn thanh toán lẻ và loại bỏ hết các công ty thanh toán điện tử",
+      "Công ty bảo hiểm truyền thống chiếm trọn thị phần công nghệ tuân thủ mà không cần hợp tác với ai",
+      "Fintech hoàn toàn không cạnh tranh mà chỉ làm tăng chi phí vận hành của các tổ chức truyền thống"
+    ],
+    "answer": 0,
+    "explanation": "Tác động trực tiếp: ngân hàng mất một phần thị phần cho thanh toán điện tử; công ty tài chính vi mô mất thị phần cho P2P lending, thúc đẩy hợp tác và cập nhật quy định.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_15",
+    "chapter": 5,
+    "clipId": "ch5_01",
+    "section": "5.1. Tầm quan trọng, 4 Thách thức, Tác động TC truyền thống & 6 Vai trò KT số",
+    "difficulty": "Cơ bản",
+    "question": "Tác động tích cực lớn nhất của Fintech đối với 'Tài chính toàn diện' (Financial Inclusion) trong nền kinh tế số là gì?",
+    "options": [
+      "Mở rộng phạm vi tiếp cận các dịch vụ tài chính đến những nhóm người chưa được phục vụ hoặc khó tiếp cận dịch vụ truyền thống",
+      "Chỉ tập trung cung cấp dịch vụ quản lý tài sản đặc quyền dành riêng cho nhóm khách hàng có quy mô tài sản ròng rất lớn",
+      "Gia tăng chi phí đầu tư xây dựng mạng lưới chi nhánh giao dịch vật lý và tuyển dụng nhân sự trực tiếp tại quầy ngân hàng",
+      "Thu hẹp hoạt động thanh toán không dùng tiền mặt và làm giảm tốc độ lưu thông hàng hóa trong nền kinh tế số hiện đại"
+    ],
+    "answer": 0,
+    "explanation": "Fintech giúp mở rộng phạm vi tiếp cận dịch vụ tài chính đến những nhóm người chưa được phục vụ hoặc khó tiếp cận dịch vụ truyền thống, qua đó thúc đẩy tài chính toàn diện phát triển.",
+    "keywords": []
   },
   {
     "id": "ch5_q10",
     "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
     "difficulty": "Cơ bản",
-    "question": "Theo Nghị định 94/2025/NĐ-CP của Chính phủ về cơ chế thử nghiệm có kiểm soát, giải pháp cho vay ngang hàng (P2P Lending) được định nghĩa như thế nào?",
+    "question": "Theo khoản 3 Điều 3 Nghị định 94/2025/NĐ-CP, giải pháp cho vay ngang hàng (P2P Lending) được giải thích như thế nào?",
     "options": [
-      "Hoạt động ngân hàng trực tiếp nhận tiền gửi tiết kiệm của công chúng rồi tự phân bổ cho doanh nghiệp lớn vay lại",
-      "Quỹ đầu tư mạo hiểm do nhà nước thành lập nhằm góp vốn mua cổ phần chi phối các doanh nghiệp khởi nghiệp công nghệ",
-      "Giải pháp công nghệ thông tin kết nối thông tin và hỗ trợ giao kết hợp đồng trên nền tảng số giữa bên vay và bên cho vay",
+      "Hoạt động ngân hàng trực tiếp nhận tiền gửi tiết kiệm của công chúng rồi tự phân bổ cho doanh nghiệp vay lại",
+      "Quỹ đầu tư mạo hiểm do nhà nước thành lập nhằm góp vốn mua cổ phần chi phối các doanh nghiệp khởi nghiệp số",
+      "Giải pháp CNTT do công ty P2P Lending cung cấp để kết nối thông tin, hỗ trợ giao kết hợp đồng số giữa bên vay và cho vay",
       "Hệ thống thanh toán bù trừ liên ngân hàng theo thời gian thực do Ngân hàng Trung ương trực tiếp xây dựng và vận hành"
     ],
     "answer": 2,
-    "explanation": "Theo Nghị định 94/2025/NĐ-CP về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng, giải pháp P2P Lending là giải pháp ứng dụng CNTT nhằm kết nối thông tin và hỗ trợ giao kết hợp đồng trên nền tảng số giữa bên vay và bên cho vay.",
+    "explanation": "Theo khoản 3 Điều 3 Nghị định 94/2025/NĐ-CP: giải pháp cho vay ngang hàng (P2P Lending) là giải pháp ứng dụng công nghệ thông tin do công ty cho vay ngang hàng cung cấp để kết nối thông tin, hỗ trợ giao kết hợp đồng trên nền tảng số giữa khách hàng là bên đi vay và bên cho vay.",
     "keywords": [
       "P2P Lending",
-      "Nghị định 94/2025",
-      "nền tảng số"
+      "Khoản 3 Điều 3",
+      "Nghị định 94/2025/NĐ-CP"
     ]
   },
   {
     "id": "ch5_q11",
     "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Quy định ràng buộc quan trọng nhất về mặt bản chất để phân biệt nền tảng Cho vay ngang hàng (P2P Lending) với Ngân hàng Thương mại là gì?",
     "options": [
@@ -1058,99 +1793,32 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch5_q12",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Trung bình",
-    "question": "Trên thị trường tín dụng, mô hình P2P Lending cạnh tranh trực tiếp và giành một phần thị phần rõ rệt nhất của nhóm tổ chức nào?",
-    "options": [
-      "Hệ thống Ngân hàng Trung ương",
-      "Các công ty bảo hiểm nhân thọ",
-      "Sở giao dịch chứng khoán quốc gia",
-      "Các tổ chức tài chính vi mô"
-    ],
-    "answer": 3,
-    "explanation": "Cần nhớ đúng cặp cạnh tranh trong 6 mô hình Fintech: P2P Lending phục vụ các khoản vay nhỏ, nhanh, trực tuyến nên cạnh tranh trực tiếp lấy thị phần của các tổ chức tài chính vi mô; trong khi Fintech thanh toán lấy một phần thị phần thanh toán của NHTM.",
-    "keywords": [
-      "P2P Lending",
-      "tổ chức tài chính vi mô",
-      "cạnh tranh"
-    ]
-  },
-  {
     "id": "ch5_q13",
     "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
     "difficulty": "Cơ bản",
-    "question": "Trong 6 mô hình kinh doanh Fintech, phân khúc nào hiện có quy mô LỚN NHẤT với các đại diện quen thuộc như MoMo, ZaloPay, VNPay?",
+    "question": "Trong mô hình Thanh toán của Fintech, những giải pháp tiêu biểu nào được triển khai để tiết kiệm chi phí và thời gian cho người dùng lẫn doanh nghiệp?",
     "options": [
-      "Mô hình Thanh toán (ví điện tử, thanh toán không tiếp xúc), lấy một phần thị phần thanh toán của NHTM",
-      "Mô hình Regtech (công nghệ tuân thủ pháp lý), tự động hóa kiểm tra KYC và báo cáo giám sát ngân hàng",
-      "Mô hình Insurtech (bảo hiểm công nghệ), số hóa hợp đồng và định giá rủi ro bồi thường bằng thuật toán",
-      "Mô hình Gọi vốn cộng đồng (Crowdfunding), kết nối nhà đầu tư cá nhân rót vốn trực tuyến cho startup"
+      "Ví điện tử (MoMo, ZaloPay, VNPay), dịch vụ ngân hàng số (Digital Banking) và thanh toán không tiếp xúc",
+      "Hệ thống phần mềm tự động hóa quy trình kiểm tra tuân thủ pháp luật, định danh KYC và chống rửa tiền AML",
+      "Ứng dụng công nghệ bảo hiểm số cho phép khách hàng mua hợp đồng bảo hiểm và giải quyết bồi thường trực tuyến",
+      "Nền tảng huy động vốn cộng đồng giúp mọi nhà đầu tư không chuyên rót vốn trực tuyến vào các doanh nghiệp mới"
     ],
     "answer": 0,
-    "explanation": "Thanh toán là phân khúc lớn nhất và phổ biến nhất của Fintech hiện nay, tiêu biểu tại Việt Nam là MoMo, ZaloPay, VNPay và các giải pháp thanh toán không tiếp xúc, lấy đi một phần thị phần thanh toán của ngân hàng truyền thống.",
+    "explanation": "Mô hình Thanh toán gồm ví điện tử (MoMo, ZaloPay, VNPay...), dịch vụ ngân hàng số Digital Banking và các giải pháp thanh toán không tiếp xúc (contactless payment), giúp xử lý giao dịch hiệu quả, tiết kiệm chi phí và thời gian cho cả người dùng và doanh nghiệp.",
     "keywords": [
       "Fintech thanh toán",
-      "lớn nhất",
-      "MoMo",
-      "ZaloPay",
-      "VNPay"
-    ]
-  },
-  {
-    "id": "ch5_q29",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "Tổng hợp Chương 4 & 5 · Khả năng tạo tiền: NHTM vs P2P Lending",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "So sánh khả năng tạo tiền gửi (nhân cung tiền) giữa hệ thống Ngân hàng Thương mại (NHTM) và nền tảng Cho vay ngang hàng (P2P Lending), kết luận nào sau đây là ĐÚNG?",
-    "options": [
-      "Nền tảng P2P Lending tạo ra lượng tiền gửi lớn gấp đôi hệ thống NHTM vì không bị ràng buộc trích lập dự trữ bắt buộc tại NHTW",
-      "Cả hệ thống NHTM và nền tảng P2P Lending đều nhân rộng cung tiền thông qua việc nhận tiền gửi không kỳ hạn và cho vay qua tài khoản",
-      "Cả hệ thống NHTM và nền tảng P2P Lending đều không có khả năng tạo tiền gửi vì chỉ duy nhất NHTW mới phát hành được tiền tệ",
-      "Chỉ hệ thống NHTM nhận tiền gửi và tạo tiền theo số nhân; P2P Lending không nhận tiền gửi nên chỉ kết nối luân chuyển vốn sẵn có"
-    ],
-    "answer": 3,
-    "explanation": "Kết nối kiến thức Chương 4 & Chương 5: Quá trình tạo tiền gửi (ΔD = (1/rr)×ΔR, m1) bắt nguồn từ cơ chế NHTM nhận tiền gửi, trích dự trữ một phần và cho vay phần còn lại qua hệ thống tài khoản. Nền tảng P2P Lending (theo NĐ 94/2025) KHÔNG nhận tiền gửi nên chỉ trung gian công nghệ kết nối vốn trực tiếp giữa bên cho vay và bên vay.",
-    "keywords": [
-      "tạo tiền gửi",
-      "NHTM",
-      "P2P Lending",
-      "liên chương"
-    ]
-  },
-  {
-    "id": "wb_q19",
-    "chapter": 5,
-    "clipId": "ch5_01",
-    "section": "2. 6 Mô hình Fintech (P1): P2P Lending (Nghị định 94/2025/NĐ-CP Sandbox), Thanh toán & Tài chính cá nhân",
-    "difficulty": "Trung bình",
-    "source": "Tổng hợp đề thi",
-    "question": "Mục đích cốt lõi của Cơ chế thử nghiệm có kiểm soát (Regulatory Sandbox) do cơ quan quản lý tài chính ban hành đối với các sản phẩm Fintech mới là gì?",
-    "options": [
-      "Ban hành lệnh cấm tuyệt đối mọi doanh nghiệp công nghệ tư nhân tham gia cung ứng dịch vụ trong lĩnh vực tài chính – ngân hàng",
-      "Thử nghiệm mô hình Fintech mới trong phạm vi và thời gian có kiểm soát để thúc đẩy sáng tạo, bảo vệ khách hàng, hoàn thiện luật",
-      "Miễn trừ vĩnh viễn mọi nghĩa vụ bảo mật dữ liệu cá nhân, phòng chống rửa tiền và báo cáo giám sát đối với các startup Fintech",
-      "Sử dụng nguồn vốn ngân sách nhà nước đứng ra bù lỗ 100% thiệt hại tài chính nếu các startup Fintech thử nghiệm kinh doanh thất bại"
-    ],
-    "answer": 1,
-    "explanation": "Regulatory Sandbox tạo ra 'không gian thí điểm an toàn' với giới hạn về quy mô giao dịch, số lượng khách hàng và thời gian thử nghiệm dưới sự giám sát của NHTW, giúp các mô hình mới (như P2P Lending, Open API, chấm điểm tín dụng...) được kiểm chứng thực tế trước khi ban hành khung pháp lý chính thức.",
-    "keywords": [
-      "regulatory sandbox",
-      "cơ chế thử nghiệm",
-      "quản lý Fintech",
-      "đổi mới sáng tạo"
+      "Ví điện tử",
+      "Digital Banking",
+      "contactless payment"
     ]
   },
   {
     "id": "ch5_q14",
     "chapter": 5,
     "clipId": "ch5_02",
-    "section": "3. 6 Mô hình Fintech (P2): Crowdfunding, InsurTech, RegTech & Bài tập Đọc Ngân sách/Tỷ trọng",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
     "difficulty": "Cơ bản",
     "question": "Mô hình Fintech về Tài chính cá nhân chủ yếu ứng dụng bộ công nghệ nào để hỗ trợ khách hàng lập ngân sách chi tiêu và gợi ý danh mục đầu tư?",
     "options": [
@@ -1169,10 +1837,179 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch5_q17",
+    "id": "ch5_s10",
     "chapter": 5,
     "clipId": "ch5_02",
-    "section": "3. 6 Mô hình Fintech (P2): Crowdfunding, InsurTech, RegTech & Bài tập Đọc Ngân sách/Tỷ trọng",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
+    "difficulty": "Cơ bản",
+    "question": "6 mô hình kinh doanh sáng tạo tiêu biểu của Fintech được phân loại theo đúng danh sách nào sau đây?",
+    "options": [
+      "Ngân hàng phát hành tiền; Sở giao dịch hàng hóa; Bảo hiểm y tế bắt buộc; Kiểm toán nhà nước; Quỹ hưu trí; Thu thuế",
+      "P2P lending; Tài chính cá nhân; Thanh toán; Đầu tư; Kỹ thuật bảo hiểm số (Insurtech); Công nghệ tuân thủ (Regtech)",
+      "Cho vay thế chấp sổ đỏ; Chiết khấu thương phiếu; Bao thanh toán quốc tế; Lưu ký chứng khoán; Môi giới nhà đất; Đấu giá",
+      "Khai thác khoáng sản số; Sản xuất điện thoại thông minh; Cung cấp cáp quang; Thiết kế mạch bán dẫn; Lập trình; Quảng cáo"
+    ],
+    "answer": 1,
+    "explanation": "Mục 5.2 liệt kê đúng 6 mô hình kinh doanh sáng tạo của Fintech: (1) Cho vay ngang hàng (P2P lending), (2) Tài chính cá nhân, (3) Thanh toán, (4) Đầu tư, (5) Kỹ thuật bảo hiểm số (Insurtech), (6) Công nghệ tuân thủ (Regtech).",
+    "keywords": [
+      "6 mô hình Fintech",
+      "P2P lending",
+      "Insurtech",
+      "Regtech"
+    ]
+  },
+  {
+    "id": "ch5_s11",
+    "chapter": 5,
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
+    "difficulty": "Trung bình",
+    "question": "Trong mô hình Tài chính cá nhân của Fintech, dữ liệu lớn (Big Data) và các ứng dụng công nghệ được sử dụng trực tiếp để hỗ trợ khách hàng thực hiện hoạt động nào?",
+    "options": [
+      "In ấn tiền giấy pháp định ngay tại nhà và tự phát hành chứng chỉ tiền gửi liên ngân hàng",
+      "Thẩm định và phê duyệt chính sách tiền tệ quốc gia thay thế vai trò điều hành của ngân hàng trung ương",
+      "Lập ngân sách cá nhân chi tiết, phân tích xu hướng thị trường, dự đoán rủi ro và tối ưu danh mục đầu tư",
+      "Giải quyết bồi thường tai nạn giao thông trực tuyến và lưu trữ hợp đồng bảo hiểm trên chuỗi khối"
+    ],
+    "answer": 2,
+    "explanation": "Mô hình Tài chính cá nhân cung cấp giải pháp lập ngân sách tổng thể chi tiết, ứng dụng di động quản lý tài sản; sử dụng thuật toán, AI và Big Data để phân tích xu hướng thị trường, dự đoán rủi ro, tối ưu hóa danh mục đầu tư cùng Robo-advisor hỗ trợ tư vấn.",
+    "keywords": [
+      "Tài chính cá nhân",
+      "lập ngân sách",
+      "Big Data",
+      "tối ưu danh mục"
+    ]
+  },
+  {
+    "id": "ch5_s12",
+    "chapter": 5,
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
+    "difficulty": "Cơ bản",
+    "question": "Trong mô hình Thanh toán Fintech, giải pháp nào KHÔNG thuộc nhóm công cụ thanh toán hiện đại giúp tiết kiệm chi phí và thời gian cho người dùng lẫn doanh nghiệp?",
+    "options": [
+      "Ví điện tử như MoMo, ZaloPay, VNPay",
+      "Dịch vụ ngân hàng số (Digital Banking)",
+      "Thanh toán không tiếp xúc (contactless)",
+      "Chuyển tiền mặt niêm phong qua bưu điện"
+    ],
+    "answer": 3,
+    "explanation": "Mô hình Thanh toán gồm ví điện tử (MoMo, ZaloPay, VNPay...), dịch vụ ngân hàng số Digital Banking và các giải pháp thanh toán không tiếp xúc (contactless payment). Chuyển tiền mặt qua bưu điện là phương thức truyền thống, không phải giải pháp Fintech.",
+    "keywords": [
+      "Thanh toán Fintech",
+      "Digital Banking",
+      "contactless payment"
+    ]
+  },
+  {
+    "id": "ch5_s22",
+    "chapter": 5,
+    "clipId": "ch5_02",
+    "section": "5.2 Các Mô hình Kinh doanh Fintech (P1)",
+    "difficulty": "Trung bình",
+    "question": "Theo khoản 3 Điều 3 Nghị định 94/2025/NĐ-CP, giải pháp cho vay ngang hàng (P2P Lending) có bản chất là gì?",
+    "options": [
+      "Tổ chức tài chính nhận tiền gửi tiết kiệm dài hạn từ dân cư rồi tự phát hành tiền pháp định cho vay",
+      "Ứng dụng CNTT kết nối thông tin, hỗ trợ giao kết hợp đồng trên nền tảng số giữa bên đi vay và bên cho vay",
+      "Sàn giao dịch chứng khoán chuyên niêm yết trái phiếu chính phủ và chấp phiếu ngân hàng có bảo đảm",
+      "Phần mềm quản lý thuế doanh nghiệp tự động do cơ quan lập pháp trực tiếp vận hành thay ngân hàng"
+    ],
+    "answer": 1,
+    "explanation": "Đúng trích dẫn NĐ 94/2025/NĐ-CP: kết nối thông tin, hỗ trợ giao kết hợp đồng trên nền tảng số giữa bên đi vay và bên cho vay.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_05",
+    "chapter": 5,
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
+    "difficulty": "Trung bình",
+    "question": "Điểm khác biệt bản chất nhất giữa Công ty Cho vay ngang hàng (P2P Lending) hợp pháp và Ngân hàng Thương mại là gì?",
+    "options": [
+      "Nền tảng P2P Lending chỉ ứng dụng CNTT kết nối thông tin và hỗ trợ giao kết hợp đồng số giữa bên đi vay và bên cho vay",
+      "Nền tảng P2P Lending trực tiếp huy động tiền gửi tiết kiệm của người dân và tự đứng ra cho vay bằng vốn huy động được",
+      "Nền tảng P2P Lending thực hiện chức năng phát hành tiền mặt và quy định tỷ lệ dự trữ bắt buộc cho các ngân hàng khác",
+      "Ngân hàng Thương mại chỉ được giao kết hợp đồng vay bằng giấy tại quầy, không được cung cấp dịch vụ tài chính số"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 3 Điều 3 Nghị định 94/2025/NĐ-CP, P2P Lending là giải pháp ứng dụng công nghệ thông tin để kết nối thông tin, hỗ trợ giao kết hợp đồng trên nền tảng số giữa bên đi vay và bên cho vay.",
+    "keywords": [
+      "P2P Lending",
+      "Khoản 3 Điều 3 NĐ 94/2025",
+      "kết nối thông tin"
+    ]
+  },
+  {
+    "id": "tb5_06",
+    "chapter": 5,
+    "clipId": "ch5_02",
+    "section": "5.2. Mô hình P2P Lending (NĐ 94/2025/NĐ-CP), Tài chính cá nhân & Thanh toán",
+    "difficulty": "Cơ bản",
+    "question": "Trong nhóm mô hình Fintech về Tài chính cá nhân (Personal Finance / WealthTech), công cụ 'Robo-advisor' thực hiện chức năng gì?",
+    "options": [
+      "Hỗ trợ tư vấn đầu tư tự động dựa trên thuật toán, AI và dữ liệu lớn để phân tích rủi ro, tối ưu danh mục tài sản",
+      "Tự động kiểm đếm, phân loại và phát hành bổ sung tiền mặt pháp định tại quầy giao dịch thay cho hệ thống kho quỹ",
+      "Trực tiếp thanh tra, kiểm toán báo cáo quyết toán thuế thu nhập và thu ngân sách nhà nước thay cơ quan thuế các cấp",
+      "Thay thế hoàn toàn chức năng niêm yết và khớp lệnh tập trung của các sở giao dịch chứng khoán trên toàn quốc"
+    ],
+    "answer": 0,
+    "explanation": "Trong mô hình Tài chính cá nhân, công ty Fintech sử dụng thuật toán, AI, Big Data và Robo-advisor để tự động hóa quy trình, đánh giá rủi ro, tối ưu hóa danh mục và hỗ trợ tư vấn đầu tư.",
+    "keywords": [
+      "Tài chính cá nhân",
+      "Robo-advisor",
+      "AI",
+      "Big Data"
+    ]
+  },
+  {
+    "id": "ch5_q15",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Trung bình",
+    "question": "Ý nghĩa nổi bật của mô hình Gọi vốn cộng đồng (Crowdfunding) trong hệ sinh thái đầu tư Fintech là gì?",
+    "options": [
+      "Chỉ dành riêng cho các quỹ đầu tư tổ chức và định chế tài chính có quy mô vốn hàng tỷ USD tham gia góp vốn",
+      "Cho phép mọi người, không chỉ nhà đầu tư chuyên nghiệp, đầu tư vốn vào các doanh nghiệp mới trên nền tảng số",
+      "Thay thế hoàn toàn nghiệp vụ đấu thầu phát hành trái phiếu kho bạc của Chính phủ trên thị trường tài chính",
+      "Cam kết chi trả mức lãi suất cố định cao hơn ngân hàng thương mại mà hoàn toàn không có rủi ro mất vốn"
+    ],
+    "answer": 1,
+    "explanation": "Crowdfunding (huy động vốn cộng đồng) phá vỡ rào cản quy mô vốn, cho phép đông đảo nhà đầu tư cá nhân/không chuyên góp các khoản vốn nhỏ vào dự án hoặc startup tiềm năng thông qua nền tảng trực tuyến.",
+    "keywords": [
+      "Crowdfunding",
+      "gọi vốn cộng đồng",
+      "startup",
+      "nhà đầu tư không chuyên"
+    ]
+  },
+  {
+    "id": "ch5_q16",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Cơ bản",
+    "question": "Phát biểu nào sau đây mô tả ĐÚNG nhất đặc điểm và cách thức hoạt động của mô hình Insurtech?",
+    "options": [
+      "Chỉ cho phép khách hàng ký hợp đồng bảo hiểm tại văn phòng, không hỗ trợ tiếp nhận bồi thường trực tuyến",
+      "Loại bỏ hoàn toàn vai trò của công nghệ số để quay về quy trình thẩm định hồ sơ bảo hiểm thủ công trên giấy",
+      "Chuyên ứng dụng thuật toán học máy để xử lý hồ sơ định danh và lập báo cáo chống rửa tiền (AML) định kỳ",
+      "Cho phép mua và bồi thường trực tuyến, dùng AI đánh giá rủi ro, Blockchain tăng minh bạch và mở rộng khách hàng"
+    ],
+    "answer": 3,
+    "explanation": "Điểm khác biệt của Insurtech so với bảo hiểm truyền thống: mua bảo hiểm và giải quyết bồi thường trực tuyến; dùng AI đánh giá hành vi, đánh giá rủi ro, xử lý bồi thường và CSKH; dùng blockchain tăng bảo mật và minh bạch; mở rộng phân khúc khách hàng khó tiếp cận.",
+    "keywords": [
+      "Insurtech",
+      "bảo hiểm",
+      "AI định giá rủi ro",
+      "Blockchain minh bạch"
+    ]
+  },
+  {
+    "id": "ch5_q17",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
     "difficulty": "Cơ bản",
     "question": "Mô hình Regtech (Regulation Technology) sử dụng AI và học máy nhằm giải quyết bài toán cốt lõi nào cho các tổ chức tài chính?",
     "options": [
@@ -1193,15 +2030,15 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch5_q18",
     "chapter": 5,
-    "clipId": "ch5_02",
-    "section": "3. 6 Mô hình Fintech (P2): Crowdfunding, InsurTech, RegTech & Bài tập Đọc Ngân sách/Tỷ trọng",
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Một ngân hàng triển khai hệ thống ứng dụng học máy để liên tục quét các luồng chuyển tiền bất thường có dấu hiệu rửa tiền (AML), đối chiếu danh sách trừng phạt quốc tế và tự động xuất báo cáo tuân thủ định kỳ gửi cơ quan giám sát. Hệ thống này thuộc mô hình Fintech nào?",
     "options": [
-      "Insurtech",
-      "P2P Lending",
-      "Regtech",
-      "Crowdfunding"
+      "Insurtech (Bảo hiểm số)",
+      "P2P Lending (Vay ngang hàng)",
+      "Regtech (Công nghệ tuân thủ)",
+      "Crowdfunding (Gọi vốn cộng đồng)"
     ],
     "answer": 2,
     "explanation": "Từ khóa nhận diện ngay lập tức: 'rửa tiền (AML)', 'báo cáo tuân thủ gửi cơ quan giám sát' → chắc chắn là mô hình Regtech (Regulation + Technology).",
@@ -1212,32 +2049,131 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch5_q15",
+    "id": "ch5_q19",
     "chapter": 5,
     "clipId": "ch5_03",
-    "section": "4. Hệ sinh thái Fintech 5 Trụ cột (Lee & Shin 2018): Cạnh tranh vs Hợp tác với Ngân hàng",
-    "difficulty": "Trung bình",
-    "question": "Ý nghĩa nổi bật của mô hình Gọi vốn cộng đồng (Crowdfunding) trong hệ sinh thái đầu tư Fintech là gì?",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Vận dụng / Bẫy thi",
+    "question": "Một ứng dụng di động cho phép chủ xe chụp ảnh hiện trường va chạm để AI tự động đánh giá mức độ hư hỏng, đối chiếu điều khoản hợp đồng lưu trên blockchain và giải ngân bồi thường trực tuyến trong vài phút. Đây là đại diện tiêu biểu của mô hình nào?",
     "options": [
-      "Chỉ dành riêng cho các quỹ đầu tư tổ chức và định chế tài chính có vốn điều lệ hàng tỷ USD tham gia góp vốn",
-      "Mở cơ hội cho cả nhà đầu tư không chuyên rót các khoản vốn nhỏ vào các startup tiềm năng thông qua nền tảng số",
-      "Thay thế hoàn toàn nghiệp vụ đấu thầu phát hành trái phiếu kho bạc của Chính phủ trên thị trường tài chính",
-      "Cam kết chi trả mức lãi suất cố định cao hơn hẳn ngân hàng thương mại mà hoàn toàn không có rủi ro mất vốn"
+      "Mô hình Tài chính cá nhân (WealthTech)",
+      "Mô hình Bảo hiểm công nghệ (Insurtech)",
+      "Mô hình Thanh toán không tiếp xúc",
+      "Mô hình Công nghệ tuân thủ (Regtech)"
     ],
     "answer": 1,
-    "explanation": "Crowdfunding (huy động vốn cộng đồng) phá vỡ rào cản quy mô vốn, cho phép đông đảo nhà đầu tư cá nhân/không chuyên góp các khoản vốn nhỏ vào dự án hoặc startup tiềm năng thông qua nền tảng trực tuyến.",
+    "explanation": "Các dấu hiệu 'đánh giá rủi ro/thiệt hại bằng AI', 'hợp đồng minh bạch trên blockchain' và 'bồi thường bảo hiểm trực tuyến' là đặc trưng chuẩn mực của mô hình Insurtech.",
+    "keywords": [
+      "tình huống Insurtech",
+      "bồi thường trực tuyến",
+      "AI"
+    ]
+  },
+  {
+    "id": "ch5_s13",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Cơ bản",
+    "question": "Phát biểu nào sau đây ghép ĐÚNG bản chất của mô hình Đầu tư (Crowdfunding) và mô hình Bảo hiểm số (Insurtech)?",
+    "options": [
+      "Đầu tư chỉ huy động vốn từ ngân hàng trung ương; Insurtech chỉ xử lý hồ sơ bồi thường bảo hiểm bằng giấy tại văn phòng",
+      "Đầu tư giúp doanh nghiệp huy động vốn cộng đồng dễ dàng; Insurtech thực hiện online toàn bộ chuỗi hoạt động bảo hiểm",
+      "Đầu tư thay thế hoàn toàn chức năng giám sát rửa tiền; Insurtech chuyên cung cấp dịch vụ ví điện tử và chuyển tiền nhanh",
+      "Đầu tư chỉ cho phép chuyên gia tài chính tham gia góp vốn; Insurtech không ứng dụng trí tuệ nhân tạo hay blockchain"
+    ],
+    "answer": 1,
+    "explanation": "Mô hình Đầu tư sử dụng crowdfunding giúp doanh nghiệp dễ huy động vốn phát triển dự án và cho phép cả người không chuyên đầu tư. Insurtech (Insurance + Technology) thực hiện các hoạt động trong chuỗi bảo hiểm online từ công đoạn đầu tiên đến giai đoạn sau cùng.",
     "keywords": [
       "Crowdfunding",
-      "gọi vốn cộng đồng",
-      "startup",
-      "nhà đầu tư không chuyên"
+      "Insurtech",
+      "chuỗi bảo hiểm online"
+    ]
+  },
+  {
+    "id": "ch5_s14",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Trung bình",
+    "question": "Bên cạnh tự động hóa KYC và chống rửa tiền (AML), Regtech còn cung cấp những chức năng quan trọng nào cho tổ chức tài chính?",
+    "options": [
+      "Huy động vốn cộng đồng từ các nhà đầu tư cá nhân nhỏ lẻ và chia nhỏ quyền sở hữu tài sản bất động sản trên chuỗi khối",
+      "Phát hành trực tiếp tiền điện tử riêng cho từng doanh nghiệp và cung cấp ví kỹ thuật số giao dịch không qua kiểm soát",
+      "Tạo và nộp báo cáo theo quy định chính xác, kịp thời cùng hệ thống giám sát giao dịch, kiểm tra tuân thủ và đánh giá rủi ro",
+      "Thiết kế giao diện ứng dụng lập ngân sách chi tiêu hộ gia đình và gợi ý danh mục cổ phiếu cá nhân qua Robo-advisor"
+    ],
+    "answer": 2,
+    "explanation": "Regtech sử dụng AI, ML để tự động hóa tuân thủ (KYC, AML), cung cấp dịch vụ tạo và nộp báo cáo theo quy định chính xác và kịp thời, đồng thời cung cấp hệ thống giám sát giao dịch, kiểm tra tuân thủ và đánh giá rủi ro.",
+    "keywords": [
+      "Regtech",
+      "báo cáo quy định",
+      "giám sát giao dịch",
+      "đánh giá rủi ro"
+    ]
+  },
+  {
+    "id": "tb5_07",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Cơ bản",
+    "question": "So với bảo hiểm truyền thống, điểm đột phá cốt lõi của mô hình InsurTech (Bảo hiểm số) là gì?",
+    "options": [
+      "Thực hiện online toàn chuỗi bảo hiểm, dùng AI đánh giá rủi ro, Blockchain minh bạch giao dịch và mở rộng khách hàng",
+      "Miễn trừ hoàn toàn nghĩa vụ đóng phí bảo hiểm cho khách hàng nhờ nguồn ngân sách nhà nước chi trả thay toàn bộ",
+      "Bỏ qua khâu đánh giá rủi ro và hành vi khách hàng để cấp hợp đồng bảo hiểm đồng loạt với cùng một mức phí duy nhất",
+      "Duy trì quy trình ký kết hợp đồng giấy và nộp hồ sơ yêu cầu bồi thường trực tiếp tại quầy giao dịch truyền thống"
+    ],
+    "answer": 0,
+    "explanation": "Insurtech (Insurance + Technology) số hóa các hoạt động trong chuỗi bảo hiểm từ đầu đến cuối, dùng AI và Blockchain để nâng cao hiệu quả và mở rộng phân khúc khách hàng.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_08",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Trung bình",
+    "question": "Một ngân hàng triển khai hệ thống phần mềm AI tự động rà soát giao dịch đáng ngờ chống rửa tiền (AML), tự động xác minh KYC và xuất báo cáo tuân thủ định kỳ theo quy định. Đây là ứng dụng của mô hình nào?",
+    "options": [
+      "InsurTech (Công nghệ bảo hiểm số)",
+      "RegTech (Công nghệ tuân thủ pháp lý)",
+      "Crowdfunding (Gọi vốn cộng đồng)",
+      "P2P Lending (Cho vay ngang hàng)"
+    ],
+    "answer": 1,
+    "explanation": "Regtech hỗ trợ các tổ chức quản lý việc tuân thủ quy định pháp luật thông qua tự động hóa KYC, AML, giám sát giao dịch và nộp báo cáo chính xác, kịp thời.",
+    "keywords": []
+  },
+  {
+    "id": "wb_q18",
+    "chapter": 5,
+    "clipId": "ch5_03",
+    "section": "5.2. Mô hình Đầu tư (Crowdfunding), Bảo hiểm số (Insurtech) & Tuân thủ (Regtech)",
+    "difficulty": "Cơ bản",
+    "question": "Trong hệ sinh thái Fintech hiện đại, nhóm giải pháp 'RegTech' (Regulatory Technology) được các ngân hàng và công ty tài chính triển khai chủ yếu để làm gì?",
+    "options": [
+      "Tự động hóa tuân thủ pháp lý như xác minh khách hàng (KYC), chống rửa tiền (AML) và lập báo cáo",
+      "Thay thế hoàn toàn đặc quyền phát hành tiền pháp định và điều hành chính sách tiền tệ quốc gia",
+      "Tự động khởi tạo và phân phối các tài sản kỹ thuật số không có cơ sở pháp lý cho nhu cầu đầu cơ",
+      "Thiết kế kiến trúc chi nhánh giao dịch vật lý và tối ưu dây chuyền sản xuất thẻ thanh toán nhựa"
+    ],
+    "answer": 0,
+    "explanation": "Regtech (Regulatory Technology) ứng dụng AI và học máy (ML) để tự động hóa quy trình tuân thủ, xác minh danh tính khách hàng (KYC), chống rửa tiền (AML), giám sát giao dịch và nộp báo cáo theo quy định.",
+    "keywords": [
+      "RegTech",
+      "tuân thủ",
+      "eKYC",
+      "AML",
+      "chống rửa tiền"
     ]
   },
   {
     "id": "ch5_q20",
     "chapter": 5,
-    "clipId": "ch5_03",
-    "section": "4. Hệ sinh thái Fintech 5 Trụ cột (Lee & Shin 2018): Cạnh tranh vs Hợp tác với Ngân hàng",
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Cơ bản",
     "question": "Theo mô hình kinh điển của Lee & Shin (2018), hệ sinh thái Fintech gồm đúng 5 thành phần nào?",
     "options": [
@@ -1257,8 +2193,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch5_q21",
     "chapter": 5,
-    "clipId": "ch5_03",
-    "section": "4. Hệ sinh thái Fintech 5 Trụ cột (Lee & Shin 2018): Cạnh tranh vs Hợp tác với Ngân hàng",
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Cơ bản",
     "question": "Trong mô hình hệ sinh thái Fintech 5 thành phần của Lee & Shin (2018), thành phần nào đứng ở vị trí TRUNG TÂM tạo ra động lực đổi mới sáng tạo?",
     "options": [
@@ -1278,30 +2214,29 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch5_q22",
     "chapter": 5,
-    "clipId": "ch5_03",
-    "section": "4. Hệ sinh thái Fintech 5 Trụ cột (Lee & Shin 2018): Cạnh tranh vs Hợp tác với Ngân hàng",
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Trung bình",
-    "question": "Trong hệ sinh thái Fintech theo Lee & Shin (2018), thành phần nào là NGUỒN DOANH THU CHỦ YẾU của toàn ngành và nhóm khách hàng tiêu biểu nào chiếm tỷ trọng lớn nhất?",
+    "question": "Trong 5 thành phần của hệ sinh thái Fintech theo Lee & Shin (2018), thành phần nào là người sử dụng dịch vụ và tạo ra nguồn doanh thu chủ yếu cho các công ty Fintech?",
     "options": [
-      "Cơ quan quản lý nhà nước, thông qua các gói trợ cấp tài khóa định kỳ hằng năm",
-      "Khách hàng tài chính, đặc biệt là thế hệ Millennials trong độ tuổi từ 18 đến 34",
-      "Các nhà phát triển công nghệ, thông qua thu phí bản quyền phần mềm lõi ngân hàng",
-      "Khách hàng hưu trí trên 65 tuổi có thói quen giao dịch tiền mặt trực tiếp tại quầy"
+      "Các cơ quan quản lý nhà nước và lập pháp",
+      "Khách hàng sử dụng dịch vụ của Fintech",
+      "Các nhà phát triển hạ tầng công nghệ số",
+      "Các tổ chức tài chính truyền thống lâu năm"
     ],
     "answer": 1,
-    "explanation": "Khách hàng tài chính là NGUỒN DOANH THU CHÍNH của ngành Fintech; trong đó thế hệ trẻ Millennials (18–34 tuổi) am hiểu công nghệ và sẵn sàng đón nhận dịch vụ tài chính số là phân khúc khách hàng quan trọng nhất.",
+    "explanation": "Trong mô hình Lee & Shin (2018), Khách hàng là những người sử dụng dịch vụ của các công ty Fintech và tạo nguồn doanh thu chủ yếu cho công ty Fintech.",
     "keywords": [
+      "Lee & Shin 2018",
       "khách hàng",
-      "nguồn doanh thu chính",
-      "Millennials",
-      "18–34 tuổi"
+      "nguồn doanh thu chủ yếu"
     ]
   },
   {
     "id": "ch5_q24",
     "chapter": 5,
-    "clipId": "ch5_03",
-    "section": "4. Hệ sinh thái Fintech 5 Trụ cột (Lee & Shin 2018): Cạnh tranh vs Hợp tác với Ngân hàng",
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Trung bình",
     "question": "Trong thực tế vận hành hệ sinh thái tài chính hiện đại, chiến lược phổ biến của các ngân hàng truyền thống đối với các công ty Fintech là gì?",
     "options": [
@@ -1319,225 +2254,229 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch5_q09",
-    "chapter": 5,
-    "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
-    "difficulty": "Trung bình",
-    "question": "Trong 6 ứng dụng AI trong tài chính, công nghệ giúp xác minh danh tính khách hàng mở tài khoản trực tuyến từ xa và công nghệ tự động gợi ý danh mục đầu tư lần lượt là gì?",
-    "options": [
-      "Định danh điện tử (eKYC) và Tư vấn tài chính tự động (Robo-advisor)",
-      "Tự động hóa quy trình (RPA) và Chấm điểm tín dụng (Credit scoring)",
-      "Phát hiện gian lận giao dịch (Fraud) và Định danh điện tử (eKYC)",
-      "Chấm điểm tín dụng (Credit scoring) và Tự động hóa quy trình (RPA)"
-    ],
-    "answer": 0,
-    "explanation": "eKYC (electronic Know Your Customer) dùng AI nhận diện khuôn mặt, đối chiếu giấy tờ để định danh khách hàng từ xa; còn Robo-advisor dùng thuật toán phân tích khẩu vị rủi ro và mục tiêu tài chính để tư vấn danh mục đầu tư tự động.",
-    "keywords": [
-      "eKYC",
-      "Robo-advisor",
-      "ứng dụng AI"
-    ]
-  },
-  {
-    "id": "ch5_q16",
-    "chapter": 5,
-    "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
-    "difficulty": "Cơ bản",
-    "question": "Phát biểu nào sau đây mô tả ĐÚNG nhất đặc điểm và cách thức hoạt động của mô hình Insurtech?",
-    "options": [
-      "Chỉ cho phép khách hàng ký hợp đồng bảo hiểm trực tiếp tại văn phòng, tuyệt đối không hỗ trợ tiếp nhận và chi trả bồi thường trực tuyến",
-      "Luôn cạnh tranh đối đầu gay gắt nhằm loại bỏ hoàn toàn các doanh nghiệp bảo hiểm truyền thống ra khỏi hệ sinh thái tài chính hiện đại",
-      "Chuyên ứng dụng thuật toán học máy để xử lý hồ sơ định danh và lập báo cáo phòng chống rửa tiền (AML) cho cơ quan thanh tra ngân hàng",
-      "Cho phép mua bảo hiểm, bồi thường online, dùng AI định giá rủi ro, Blockchain minh bạch và hợp tác công ty bảo hiểm truyền thống"
-    ],
-    "answer": 3,
-    "explanation": "Insurtech kết hợp Bảo hiểm + Công nghệ: số hóa khâu mua bảo hiểm và bồi thường online, ứng dụng AI để định giá rủi ro sát thực tế, dùng Blockchain tăng tính minh bạch hợp đồng và trong thực tế thường hợp tác chặt chẽ với các công ty bảo hiểm truyền thống.",
-    "keywords": [
-      "Insurtech",
-      "bảo hiểm",
-      "AI định giá rủi ro",
-      "Blockchain minh bạch"
-    ]
-  },
-  {
-    "id": "ch5_q19",
-    "chapter": 5,
-    "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Một ứng dụng di động cho phép chủ xe chụp ảnh hiện trường va chạm để AI tự động đánh giá mức độ hư hỏng, đối chiếu điều khoản hợp đồng lưu trên blockchain và giải ngân bồi thường trực tuyến trong vài phút. Đây là đại diện tiêu biểu của mô hình nào?",
-    "options": [
-      "Mô hình Tài chính cá nhân (WealthTech)",
-      "Mô hình Bảo hiểm công nghệ (Insurtech)",
-      "Mô hình Thanh toán không tiếp xúc",
-      "Mô hình Công nghệ tuân thủ (Regtech)"
-    ],
-    "answer": 1,
-    "explanation": "Các dấu hiệu 'đánh giá rủi ro/thiệt hại bằng AI', 'hợp đồng minh bạch trên blockchain' và 'bồi thường bảo hiểm trực tuyến' là đặc trưng chuẩn mực của mô hình Insurtech.",
-    "keywords": [
-      "tình huống Insurtech",
-      "bồi thường trực tuyến",
-      "AI"
-    ]
-  },
-  {
-    "id": "ch5_q23",
-    "chapter": 5,
-    "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
-    "difficulty": "Trung bình",
-    "question": "Yếu tố hỗ trợ nào từ phía Cơ quan quản lý nhà nước được đánh giá là ĐẶC BIỆT QUAN TRỌNG giúp thúc đẩy đổi mới Fintech nhưng vẫn kiểm soát tốt rủi ro?",
-    "options": [
-      "Cấm toàn bộ hoạt động của startup Fintech trong 5 năm đầu để bảo vệ ngân hàng cũ",
-      "Miễn toàn bộ yêu cầu bảo mật dữ liệu và phòng chống rửa tiền cho Fintech",
-      "Ban hành tiêu chuẩn và triển khai Cơ chế thử nghiệm có kiểm soát (Regulatory Sandbox)",
-      "Quốc hữu hóa mọi công ty Fintech ngay khi đạt trên 1 triệu người dùng"
-    ],
-    "answer": 2,
-    "explanation": "Regulatory Sandbox (Cơ chế thử nghiệm có kiểm soát) cho phép các giải pháp Fintech mới (như P2P Lending theo NĐ 94/2025) được thử nghiệm trong phạm vi, thời gian và sự giám sát chặt chẽ của cơ quan quản lý trước khi nhân rộng đại trà.",
-    "keywords": [
-      "Regulatory Sandbox",
-      "cơ quan quản lý",
-      "thử nghiệm có kiểm soát"
-    ]
-  },
-  {
     "id": "ch5_q25",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Cơ bản",
-    "question": "Theo báo cáo của Ngân hàng Thế giới (World Bank, 2022), 5 nhóm rủi ro lớn cần kiểm soát trong quản trị rủi ro Fintech gồm những nhóm nào?",
+    "question": "Trong quản trị rủi ro công nghệ tài chính, 5 nhóm rủi ro lớn của ngành Fintech bao gồm những nhóm nào?",
     "options": [
-      "Rủi ro biến động tỷ giá; Rủi ro biến động lãi suất; Rủi ro lạm phát phi mã; Rủi ro thiên tai khí hậu; Rủi ro xung đột địa chính trị",
-      "Rủi ro gián đoạn nguồn điện; Rủi ro đứt tuyến cáp quang; Rủi ro thiếu hụt nhân sự IT; Rủi ro thiếu vốn lưu động; Rủi ro hàng tồn kho",
-      "Rủi ro vỡ nợ tín dụng; Rủi ro thiếu hụt thanh khoản; Rủi ro biến động thị trường; Rủi ro trạng thái ngoại hối; Rủi ro phá sản doanh nghiệp",
-      "An ninh mạng; Gian lận và lừa đảo; Ổn định hệ thống tài chính; Quyền riêng tư và bảo vệ dữ liệu; Cạnh tranh không lành mạnh"
+      "Rủi ro biến động tỷ giá; Rủi ro biến động lãi suất; Rủi ro lạm phát phi mã; Rủi ro thiên tai khí hậu; Rủi ro địa chính trị",
+      "Rủi ro gián đoạn nguồn điện; Rủi ro đứt tuyến cáp quang; Rủi ro thiếu nhân sự IT; Rủi ro vốn lưu động; Rủi ro tồn kho",
+      "Rủi ro vỡ nợ tín dụng; Rủi ro thiếu hụt thanh khoản; Rủi ro biến động thị trường; Rủi ro ngoại hối; Rủi ro phá sản",
+      "An ninh mạng; Gian lận và lừa đảo; Tính ổn định hệ thống tài chính; Quyền riêng tư và bảo vệ dữ liệu; Cạnh tranh không lành mạnh"
     ],
     "answer": 3,
-    "explanation": "Ghi nhớ trọn bộ 5 nhóm rủi ro Fintech của World Bank (2022): (1) An ninh mạng, (2) Gian lận và lừa đảo, (3) Ổn định hệ thống tài chính, (4) Quyền riêng tư và bảo vệ dữ liệu cá nhân, (5) Cạnh tranh không lành mạnh.",
+    "explanation": "5 rủi ro trong quản trị rủi ro Fintech gồm: (1) An ninh mạng, (2) Gian lận và lừa đảo, (3) Tính ổn định của hệ thống tài chính, (4) Quyền riêng tư và bảo vệ dữ liệu, (5) Cạnh tranh không lành mạnh.",
     "keywords": [
-      "World Bank 2022",
-      "5 nhóm rủi ro Fintech",
-      "quản trị rủi ro"
+      "5 rủi ro Fintech",
+      "an ninh mạng",
+      "gian lận",
+      "quyền riêng tư"
     ]
   },
   {
     "id": "ch5_q26",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Trung bình",
-    "question": "Hành vi kẻ gian gửi email hoặc tạo trang web giả mạo ngân hàng/ví điện tử để đánh lừa khách hàng nhập mật khẩu và cung cấp mã OTP thuộc nhóm rủi ro nào theo phân loại của World Bank (2022)?",
+    "question": "Hành vi kẻ gian dùng trang web giả mạo, email lừa đảo và các hình thức tấn công trực tuyến khiến khách hàng mất tài sản và thông tin cá nhân thuộc nhóm rủi ro nào?",
     "options": [
       "Rủi ro cạnh tranh không lành mạnh",
-      "Rủi ro gian lận và lừa đảo",
+      "Rủi ro về gian lận và lừa đảo",
       "Rủi ro ổn định hệ thống tài chính",
-      "Rủi ro biến động tỷ giá hối đoái"
+      "Rủi ro quyền riêng tư dữ liệu"
     ],
     "answer": 1,
-    "explanation": "Trong 5 nhóm rủi ro World Bank (2022), các thủ đoạn giả mạo email, trang web (phishing) để dụ khách hàng tiết lộ mã OTP chiếm đoạt tiền là biểu hiện điển hình của nhóm Rủi ro gian lận và lừa đảo.",
+    "explanation": "Theo mục 5.4.2, khách hàng Fintech có thể trở thành nạn nhân của trang web giả mạo, email lừa đảo và các hình thức tấn công trực tuyến khác, dẫn đến mất mát tài sản và thông tin cá nhân — đây là Rủi ro về gian lận và lừa đảo.",
     "keywords": [
-      "lừa đảo OTP",
-      "gian lận",
-      "World Bank 2022"
+      "trang web giả mạo",
+      "email lừa đảo",
+      "gian lận và lừa đảo"
     ]
   },
   {
     "id": "ch5_q27",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Theo World Bank (2022), nguyên nhân cốt lõi làm phát sinh 'Rủi ro cạnh tranh không lành mạnh' trong thị trường Fintech là gì?",
+    "question": "Theo nội dung quản trị rủi ro Fintech, nguyên nhân nào dẫn đến 'Rủi ro về cạnh tranh không lành mạnh' giữa một số công ty Fintech và tổ chức tài chính truyền thống?",
     "options": [
-      "Do các ngân hàng thương mại truyền thống bị pháp luật hạn chế tuyển dụng đội ngũ kỹ sư công nghệ thông tin chất lượng cao",
-      "Do nhóm khách hàng thế hệ trẻ chỉ được phép đăng ký mở duy nhất một tài khoản giao dịch tại một công ty Fintech độc quyền",
-      "Do sự khác biệt, chênh lệch về khung quy định pháp lý và mức độ giám sát giữa công ty Fintech với ngân hàng truyền thống",
-      "Do toàn bộ các công ty Fintech đang hoạt động đều được nhà nước miễn trừ vĩnh viễn mọi nghĩa vụ thuế thu nhập doanh nghiệp"
+      "Do các tổ chức tài chính truyền thống bị cấm hoàn toàn việc tuyển dụng kỹ sư công nghệ thông tin",
+      "Do khách hàng cá nhân chỉ được phép mở duy nhất một tài khoản tại một công ty Fintech độc quyền",
+      "Do sự khác biệt về quy định và sự giám sát giữa các loại hình tổ chức tạo áp lực dẫn tới hành vi sai lệch",
+      "Do mọi công ty Fintech đều được miễn trừ hoàn toàn các quy định về bảo vệ quyền lợi người tiêu dùng"
     ],
     "answer": 2,
-    "explanation": "Ngân hàng truyền thống phải tuân thủ các chuẩn mực an toàn vốn, thanh khoản và giám sát rất chặt chẽ; trong khi nhiều công ty Fintech hoạt động ở vùng xám pháp lý hoặc chịu quy định giám sát nhẹ hơn → tạo ra sự chênh lệch về điều kiện cạnh tranh (cạnh tranh không lành mạnh).",
+    "explanation": "Theo mục 5.4.5, sự xuất hiện của Fintech làm gia tăng cạnh tranh; sự khác biệt về quy định và sự giám sát giữa các loại hình tổ chức có thể tạo ra áp lực và dẫn đến những hành vi kinh doanh không đúng đắn từ phía một số công ty Fintech nhằm giành lợi thế cạnh tranh.",
     "keywords": [
       "cạnh tranh không lành mạnh",
-      "chênh lệch giám sát",
-      "World Bank 2022"
+      "khác biệt quy định và giám sát"
     ]
   },
   {
     "id": "ch5_q28",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Trung bình",
-    "question": "Vì sao các nền tảng Fintech thường trở thành mục tiêu tấn công của tội phạm mạng và cần áp dụng cơ chế mã hóa kèm sự đồng ý của người dùng?",
+    "question": "Vì sao các công ty Fintech thường trở thành mục tiêu tấn công mạng và đối mặt đồng thời với rủi ro về quyền riêng tư, bảo vệ dữ liệu?",
     "options": [
-      "Vì Fintech thu thập và lưu trữ khối lượng rất lớn dữ liệu tài chính và thông tin cá nhân nhạy cảm trên môi trường số",
-      "Vì các hệ thống Fintech hoàn toàn không kết nối với mạng Internet nên rất dễ bị kẻ xấu xâm nhập trực tiếp qua cổng vật lý",
-      "Vì khung pháp lý hiện hành cho phép mọi công ty Fintech tự do công khai toàn bộ dữ liệu giao dịch tài khoản khách hàng",
-      "Vì các nền tảng Fintech chỉ lưu trữ toàn bộ hồ sơ khách hàng trên chứng từ giấy truyền thống nên dễ bị đánh cắp, thất lạc"
+      "Vì xử lý lượng lớn dữ liệu cá nhân, thông tin tài chính nhạy cảm và lịch sử giao dịch trên môi trường số",
+      "Vì hệ thống Fintech hoàn toàn không kết nối Internet nên chỉ dễ bị kẻ xấu xâm nhập qua cổng vật lý",
+      "Vì quy định pháp luật hiện hành cho phép công ty Fintech tự do công khai toàn bộ lịch sử giao dịch cá nhân",
+      "Vì các nền tảng Fintech chỉ lưu trữ hồ sơ khách hàng trên chứng từ giấy truyền thống nên dễ bị thất lạc"
     ],
     "answer": 0,
-    "explanation": "Đây là hai nhóm rủi ro song hành trong báo cáo World Bank (2022): Rủi ro an ninh mạng (mục tiêu tấn công vì lưu trữ khối lượng lớn dữ liệu tài chính nhạy cảm) và Rủi ro quyền riêng tư & bảo vệ dữ liệu cá nhân (thu thập dữ liệu lớn đòi hỏi mã hóa chặt chẽ và có sự đồng ý rõ ràng của khách hàng).",
+    "explanation": "Công ty Fintech thu thập và xử lý khối lượng lớn dữ liệu nhạy cảm, thông tin tài chính và lịch sử giao dịch cá nhân, nên thường là mục tiêu của tấn công mạng (5.4.1) và đối mặt nguy cơ vi phạm quyền riêng tư, mất mát dữ liệu do sự cố công nghệ hoặc tấn công mạng (5.4.4).",
     "keywords": [
       "an ninh mạng",
-      "quyền riêng tư dữ liệu",
-      "mã hóa"
+      "quyền riêng tư",
+      "bảo vệ dữ liệu"
     ]
   },
   {
     "id": "ch5_q30",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "Tổng hợp Chương 4 & 5 · Rủi ro ổn định hệ thống tài chính",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
     "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Khi các công ty Fintech, nhà cung cấp dịch vụ đám mây và ngân hàng thương mại liên kết với nhau ngày càng chằng chịt, sự cố thanh khoản hoặc sập hệ thống ở một mắt xích lớn có nguy cơ lan truyền sang toàn thị trường. Theo World Bank (2022), đây là rủi ro nào?",
+    "question": "Sự phát triển nhanh của Fintech làm gia tăng độ phức tạp và sự liên kết trong hệ thống tài chính, kéo theo nguy cơ từ sự cố công nghệ, vấn đề thanh khoản và thiếu minh bạch quản lý. Đây là nhóm rủi ro nào?",
     "options": [
-      "Rủi ro quyền riêng tư cá nhân đơn lẻ",
-      "Rủi ro ổn định hệ thống tài chính",
-      "Rủi ro lừa đảo mã OTP cá nhân",
-      "Rủi ro sai sót nhập liệu kế toán"
+      "Rủi ro về quyền riêng tư và dữ liệu",
+      "Rủi ro về tính ổn định của hệ thống tài chính",
+      "Rủi ro về gian lận và lừa đảo trực tuyến",
+      "Rủi ro về cạnh tranh không lành mạnh"
     ],
     "answer": 1,
-    "explanation": "Rủi ro ổn định hệ thống tài chính (World Bank, 2022) phát sinh khi mức độ liên kết giữa Fintech, hạ tầng công nghệ và định chế tài chính truyền thống ngày càng phức tạp, tạo hiệu ứng lan truyền rủi ro trên diện rộng nếu một mắt xích trọng yếu gặp sự cố.",
+    "explanation": "Theo mục 5.4.3, sự phát triển nhanh của ngành Fintech làm gia tăng mức độ phức tạp và sự liên kết trong hệ thống tài chính, tạo ra rủi ro đối với tính ổn định toàn cầu như nguy cơ từ sự cố công nghệ, vấn đề thanh khoản và thiếu minh bạch trong quản lý.",
     "keywords": [
-      "ổn định hệ thống tài chính",
-      "lan truyền rủi ro",
-      "World Bank 2022"
+      "tính ổn định hệ thống tài chính",
+      "sự cố công nghệ",
+      "thanh khoản"
     ]
   },
   {
-    "id": "wb_q18",
+    "id": "ch5_s15",
     "chapter": 5,
     "clipId": "ch5_04",
-    "section": "5. Quản trị 5 Nhóm Rủi ro Fintech (World Bank 2022) & An ninh mạng – Quyền riêng tư",
-    "difficulty": "Cơ bản",
-    "source": "Tổng hợp đề thi",
-    "question": "Trong hệ sinh thái Fintech hiện đại, nhóm giải pháp 'RegTech' (Regulatory Technology) được các ngân hàng và công ty tài chính triển khai chủ yếu để làm gì?",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
+    "difficulty": "Trung bình",
+    "question": "Trong hệ sinh thái Fintech của Lee & Shin (2018), nhận định nào mô tả ĐÚNG vai trò của 'Nhà phát triển công nghệ' và 'Cơ quan quản lý nhà nước'?",
     "options": [
-      "Tự động hóa và nâng cao hiệu quả tuân thủ pháp lý như định danh khách hàng (eKYC), chống rửa tiền (AML) và báo cáo giám sát",
-      "Thay thế hoàn toàn đặc quyền phát hành tiền pháp định và điều hành chính sách tiền tệ quốc gia của Ngân hàng Trung ương",
-      "Tự động khởi tạo và phân phối các đồng tiền ảo không có tài sản bảo đảm nhằm phục vụ nhu cầu đầu cơ tài chính ngắn hạn",
-      "Thiết kế không gian kiến trúc chi nhánh giao dịch vật lý và tối ưu hóa dây chuyền in ấn phôi thẻ nhựa ATM truyền thống"
+      "Nhà phát triển công nghệ chịu trách nhiệm ban hành luật và tiêu chuẩn tài chính; Cơ quan quản lý trực tiếp tạo doanh thu mua sản phẩm dịch vụ Fintech",
+      "Nhà phát triển công nghệ gồm các ngân hàng, công ty bảo hiểm và chứng khoán; Cơ quan quản lý giữ vị trí trung tâm với ưu thế chi phí vận hành thấp",
+      "Cả hai thành phần đều chỉ cung cấp nguồn vốn đầu tư mạo hiểm cho startup mà không tham gia vào hạ tầng kỹ thuật hay khung tiêu chuẩn giám sát",
+      "Nhà phát triển công nghệ cung cấp nền tảng mạng xã hội, Big Data, cloud, AI, di động; Cơ quan quản lý đặt quy định bảo vệ NTD và ổn định thị trường"
+    ],
+    "answer": 3,
+    "explanation": "Theo Lee & Shin (2018): Nhà phát triển công nghệ cung cấp nền tảng truyền thông xã hội, phân tích dữ liệu lớn, điện toán đám mây, AI, smartphone và dịch vụ di động; Cơ quan quản lý nhà nước (quản lý tài chính & lập pháp) đặt quy định, tiêu chuẩn bảo đảm minh bạch, công bằng, an toàn, bảo vệ người tiêu dùng và duy trì ổn định thị trường.",
+    "keywords": [
+      "Lee & Shin 2018",
+      "nhà phát triển công nghệ",
+      "cơ quan quản lý nhà nước"
+    ]
+  },
+  {
+    "id": "ch5_s16",
+    "chapter": 5,
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
+    "difficulty": "Trung bình",
+    "question": "Trong hệ sinh thái Fintech, 3 yếu tố của 'Môi trường hỗ trợ phát triển Fintech' gồm những yếu tố nào, và cạnh tranh thúc đẩy doanh nghiệp Fintech đầu tư vào đâu?",
+    "options": [
+      "Mở rộng chi nhánh giấy, giảm nhu cầu thị trường và tăng thuế; cạnh tranh thúc đẩy thu hẹp tính năng sản phẩm để cắt giảm hỗ trợ khách hàng",
+      "Công nghệ mới, nhu cầu thị trường bùng nổ và chính sách chính phủ; cạnh tranh thúc đẩy tối ưu giao diện, bảo mật và tính linh hoạt",
+      "Hạn chế công nghệ đám mây, đóng cửa thị trường và giữ luật cũ; cạnh tranh thúc đẩy sao chép y nguyên quy trình giao dịch tại quầy truyền thống",
+      "Tăng giao dịch tiền mặt, giảm điện toán đám mây và cấm đầu tư mới; cạnh tranh thúc đẩy cố định một giao diện duy nhất không cần bảo mật dữ liệu"
+    ],
+    "answer": 1,
+    "explanation": "Mục 5.3.2 nêu 3 yếu tố môi trường hỗ trợ: (1) Công nghệ mới (AI, blockchain, điện toán đám mây...), (2) Nhu cầu thị trường bùng nổ, (3) Chính sách hỗ trợ của chính phủ. Mục 5.3.4 nêu cạnh tranh giúp nâng cao trải nghiệm khách hàng, đáp ứng nhu cầu đa dạng và thúc đẩy đầu tư tối ưu giao diện người dùng, cải thiện bảo mật và tăng tính linh hoạt.",
+    "keywords": [
+      "môi trường hỗ trợ Fintech",
+      "cạnh tranh hệ sinh thái",
+      "giao diện",
+      "bảo mật"
+    ]
+  },
+  {
+    "id": "ch5_s23",
+    "chapter": 5,
+    "clipId": "ch5_04",
+    "section": "5.3 Hệ sinh thái Fintech & 5.4 Rủi ro",
+    "difficulty": "Cơ bản",
+    "question": "Trong 5 rủi ro của Fintech, 'rủi ro về cạnh tranh không lành mạnh' phát sinh chủ yếu từ nguyên nhân nào?",
+    "options": [
+      "Việc người dùng từ chối sử dụng hoàn toàn điện thoại thông minh khi thực hiện giao dịch trực tuyến",
+      "Việc tất cả các công ty Fintech đều chịu chung một mức dự trữ bắt buộc rất cao giống nhau",
+      "Sự khác biệt về quy định và giám sát giữa công ty Fintech với các tổ chức tài chính truyền thống",
+      "Việc các cơ quan quản lý nhà nước cấm tuyệt đối mọi hoạt động hợp tác công nghệ trong nước"
+    ],
+    "answer": 2,
+    "explanation": "Mục 5.4.5: sự khác biệt về quy định và giám sát giữa hai loại hình tạo áp lực và có thể dẫn tới hành vi kinh doanh không đúng đắn.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_12",
+    "chapter": 5,
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
+    "difficulty": "Cơ bản",
+    "question": "Trong Hệ sinh thái Fintech gồm 5 thành phần theo Lee và Shin (2018), nhóm đối tượng nào giữ vị trí TRUNG TÂM thúc đẩy đổi mới sản phẩm với lợi thế chi phí thấp và dịch vụ cá nhân hóa?",
+    "options": [
+      "Các công ty khởi nghiệp Fintech (Fintech Startups)",
+      "Các cơ quan quản lý nhà nước và hoạch định chính sách",
+      "Các tổ chức tài chính truyền thống quy mô lớn lâu năm",
+      "Các doanh nghiệp kiểm toán độc lập và định giá tài sản"
     ],
     "answer": 0,
-    "explanation": "RegTech (Công nghệ quản lý tuân thủ) ứng dụng AI, Học máy và Big Data giúp các định chế tài chính tự động hóa quy trình eKYC, sàng lọc giao dịch đáng ngờ phòng chống rửa tiền (AML/CFT), quản trị rủi ro và nộp báo cáo tuân thủ chính xác cho cơ quan quản lý với chi phí thấp hơn.",
+    "explanation": "5 bên trong hệ sinh thái Lee & Shin (2018): (1) Startup Fintech (trung tâm), (2) Tổ chức tài chính truyền thống, (3) Nhà phát triển công nghệ, (4) Cơ quan quản lý nhà nước, (5) Khách hàng (nguồn doanh thu chính).",
+    "keywords": []
+  },
+  {
+    "id": "tb5_13",
+    "chapter": 5,
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
+    "difficulty": "Trung bình",
+    "question": "Xu hướng chủ đạo hiện nay giữa Ngân hàng truyền thống và Công ty Fintech là gì và mang lại lợi ích cốt lõi nào?",
+    "options": [
+      "Hợp tác để đa dạng hóa sản phẩm, tạo giải pháp tiên tiến, tận dụng nguồn lực và mở rộng tiếp cận nhiều thị trường mới",
+      "Ngân hàng truyền thống hoàn toàn bị thay thế và xóa sổ khỏi nền kinh tế do Fintech nắm giữ mọi nghiệp vụ nhận tiền gửi",
+      "Hai bên bị cấm mọi hình thức liên kết hạ tầng thanh toán hay phối hợp phát triển dịch vụ tài chính trên thị trường số",
+      "Hai bên tách biệt hoàn toàn: ngân hàng chỉ phục vụ khu vực nhà nước còn Fintech chỉ hoạt động bên ngoài lãnh thổ quốc gia"
+    ],
+    "answer": 0,
+    "explanation": "Hợp tác trong hệ sinh thái Fintech giúp tăng sức mạnh và đa dạng sản phẩm/dịch vụ, tạo giải pháp độc đáo, tận dụng hiệu quả nguồn lực (từ vốn đến hạ tầng công nghệ) và mở rộng thị trường mới.",
+    "keywords": []
+  },
+  {
+    "id": "tb5_14",
+    "chapter": 5,
+    "clipId": "ch5_04",
+    "section": "5.3–5.4. Hệ sinh thái Fintech (Lee & Shin 2018), Hợp tác/Cạnh tranh & 5 Rủi ro",
+    "difficulty": "Trung bình",
+    "question": "Sự khác biệt về quy định pháp lý và mức độ giám sát giữa một số công ty Fintech với tổ chức tài chính truyền thống dễ tạo áp lực dẫn đến hành vi kinh doanh không đúng đắn để giành lợi thế. Đây là biểu hiện của rủi ro nào?",
+    "options": [
+      "Rủi ro về cạnh tranh không lành mạnh",
+      "Rủi ro về an ninh mạng và rò rỉ dữ liệu",
+      "Rủi ro về gian lận qua email giả mạo",
+      "Rủi ro về sự cố thanh khoản hệ thống"
+    ],
+    "answer": 0,
+    "explanation": "Sự khác biệt về quy định và giám sát giữa các loại hình tổ chức tạo áp lực dẫn đến hành vi kinh doanh không đúng đắn nhằm giành lợi thế cạnh tranh là nội dung của Rủi ro về cạnh tranh không lành mạnh (mục 5.4.5).",
     "keywords": [
-      "RegTech",
-      "tuân thủ",
-      "eKYC",
-      "AML",
-      "chống rửa tiền"
+      "cạnh tranh không lành mạnh",
+      "giám sát"
     ]
   },
   {
     "id": "ch6_q01",
     "chapter": 6,
     "clipId": "ch6_00",
-    "hasChapter6Note": true,
-    "section": "6. Chương 6 — Big Data: MapReduce (2004), 7V của Dữ liệu lớn & 5 Động lực Bùng nổ",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
     "difficulty": "Cơ bản",
     "question": "Khái niệm Dữ liệu lớn (Big Data) và cột mốc phổ biến ban đầu của nó được xác định chính xác như thế nào?",
     "options": [
@@ -1559,8 +2498,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q02",
     "chapter": 6,
     "clipId": "ch6_00",
-    "hasChapter6Note": true,
-    "section": "6. Chương 6 — Big Data: MapReduce (2004), 7V của Dữ liệu lớn & 5 Động lực Bùng nổ",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
     "difficulty": "Cơ bản",
     "question": "Bộ 7 đặc điểm tiêu chuẩn (7V) của Dữ liệu lớn (Big Data) bao gồm đầy đủ các yếu tố nào?",
     "options": [
@@ -1583,55 +2521,10 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "ch6_q05",
-    "chapter": 6,
-    "clipId": "ch6_00",
-    "hasChapter6Note": true,
-    "section": "6. Chương 6 — Big Data: MapReduce (2004), 7V của Dữ liệu lớn & 5 Động lực Bùng nổ",
-    "difficulty": "Trung bình",
-    "question": "Yếu tố nào sau đây KHÔNG thuộc nhóm 5 động lực chính thúc đẩy sự bùng nổ của Dữ liệu lớn?",
-    "options": [
-      "Xu hướng cắt giảm hoàn toàn việc sử dụng thiết bị thông minh và dịch vụ sao lưu đám mây để tiết kiệm điện năng",
-      "Sự phát triển của phương tiện truyền thông (video, hình ảnh) và các thiết bị thông minh (smartphone, máy tính bảng, IoT)",
-      "Hoạt động kinh doanh (tuân thủ, giám sát, kiểm toán) và nhu cầu cá nhân hóa dịch vụ dựa trên hành vi khách hàng",
-      "Hoạt động sao chép dữ liệu quy mô lớn như đồng bộ hóa thiết bị, tạo nhiều phiên bản tệp và sao lưu trên đám mây"
-    ],
-    "answer": 0,
-    "explanation": "5 động lực bùng nổ Big Data gồm: (1) Phương tiện truyền thông (video, hình ảnh), (2) Hoạt động kinh doanh (tuân thủ, kiểm tra giám sát, kiểm toán), (3) Nhu cầu cá nhân hóa dịch vụ (hành vi khách hàng), (4) Thiết bị thông minh (smartphone, máy tính bảng, IoT), và (5) Hoạt động sao chép dữ liệu (đồng bộ hóa, nhiều phiên bản, sao lưu đám mây).",
-    "keywords": [
-      "5 động lực Big Data",
-      "IoT",
-      "sao lưu đám mây"
-    ]
-  },
-  {
-    "id": "ch6_q07",
-    "chapter": 6,
-    "clipId": "ch6_01",
-    "hasChapter6Note": true,
-    "section": "7. Phân biệt 3 Loại Dữ liệu (Có cấu trúc, Bán cấu trúc XML/JSON, Không cấu trúc), 5 Ứng dụng & Bài tập Dữ liệu",
-    "difficulty": "Vận dụng / Bẫy thi",
-    "question": "Các định dạng lưu trữ XML, JSON, HTML và siêu dữ liệu (metadata — chứa thông tin ngày tạo, tác giả, định dạng, quyền truy cập đi kèm hình ảnh/video/văn bản) thuộc loại dữ liệu nào và có đặc điểm truy vấn ra sao?",
-    "options": [
-      "Dữ liệu có cấu trúc (Structured Data); tổ chức theo bảng hàng–cột cố định, truy vấn bằng công cụ phổ biến, ứng dụng chính cho ERP và CRM",
-      "Dữ liệu bán cấu trúc (Semi-Structured Data); linh hoạt có thẻ và siêu dữ liệu, truy vấn bằng công cụ đặc biệt cho web và trao đổi dữ liệu",
-      "Dữ liệu không có cấu trúc (Unstructured Data); hoàn toàn không chứa thẻ đánh dấu hay yếu tố tổ chức, chỉ dùng phân tích cảm xúc và ảnh",
-      "Dữ liệu phi tuyến tính (Non-linear Data); hoàn toàn không chứa siêu dữ liệu nên không thể truy vấn hay trao đổi qua các ứng dụng web"
-    ],
-    "answer": 1,
-    "explanation": "Dữ liệu BÁN cấu trúc không tuân theo mô hình cố định cứng nhắc như dữ liệu có cấu trúc nhưng vẫn chứa các yếu tố tổ chức (thẻ và siêu dữ liệu metadata). Lưu trữ tiêu biểu: XML, JSON, HTML; truy vấn bằng các công cụ đặc biệt; ứng dụng chính: ứng dụng web và trao đổi dữ liệu.",
-    "keywords": [
-      "dữ liệu bán cấu trúc",
-      "XML JSON HTML",
-      "metadata"
-    ]
-  },
-  {
     "id": "ch6_q03",
     "chapter": 6,
-    "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
     "difficulty": "Trung bình",
     "question": "Trong 7V của Dữ liệu lớn, các đơn vị đo terabyte, petabyte, zettabyte gắn với đặc điểm nào, và hai vấn đề 'làm sạch dữ liệu' cùng 'thiên lệch mẫu' cần được xử lý ở đặc điểm nào?",
     "options": [
@@ -1651,11 +2544,126 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_q04",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
+    "difficulty": "Trung bình",
+    "question": "Hệ thống giao dịch tài chính phải phân tích dữ liệu thị trường theo THỜI GIAN THỰC để kịp thời ra quyết định mua bán, còn bản thân dữ liệu lại thay đổi và KHÔNG ỔN ĐỊNH theo thời gian. Hai khía cạnh này tương ứng với cặp chữ V nào?",
+    "options": [
+      "Variety (Sự đa dạng) và Veracity (Độ tin cậy)",
+      "Volume (Khối lượng) và Value (Giá trị lợi ích)",
+      "Visualization (Trực quan hóa) và Variety (Đa dạng)",
+      "Velocity (Tốc độ) và Variability (Tính biến đổi)"
+    ],
+    "answer": 3,
+    "explanation": "Phân biệt rõ cặp chữ V rất dễ nhầm: Velocity (Tốc độ) là tốc độ dữ liệu được tạo ra, xử lý và phân tích (như giao dịch thời gian thực hoặc hàng triệu tương tác mạng xã hội mỗi giây); Variability (Tính biến đổi) là sự thay đổi và không ổn định của dữ liệu theo thời gian. Còn Value là lợi ích mang lại cho tổ chức và Visualization là khả năng trình bày trực quan, dễ hiểu.",
+    "keywords": [
+      "Velocity",
+      "Variability",
+      "thời gian thực",
+      "không ổn định"
+    ]
+  },
+  {
+    "id": "ch6_q05",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
+    "difficulty": "Trung bình",
+    "question": "Yếu tố nào sau đây KHÔNG thuộc nhóm 5 động lực chính thúc đẩy sự bùng nổ của Dữ liệu lớn?",
+    "options": [
+      "Xu hướng cắt giảm hoàn toàn việc sử dụng thiết bị thông minh và dịch vụ sao lưu đám mây để tiết kiệm điện năng",
+      "Sự phát triển của phương tiện truyền thông (video, hình ảnh) và các thiết bị thông minh (smartphone, máy tính bảng, IoT)",
+      "Hoạt động kinh doanh (tuân thủ, giám sát, kiểm toán) và nhu cầu cá nhân hóa dịch vụ dựa trên hành vi khách hàng",
+      "Hoạt động sao chép dữ liệu quy mô lớn như đồng bộ hóa thiết bị, tạo nhiều phiên bản tệp và sao lưu trên đám mây"
+    ],
+    "answer": 0,
+    "explanation": "5 động lực bùng nổ Big Data gồm: (1) Phương tiện truyền thông (video, hình ảnh), (2) Hoạt động kinh doanh (tuân thủ, kiểm tra giám sát, kiểm toán), (3) Nhu cầu cá nhân hóa dịch vụ (hành vi khách hàng), (4) Thiết bị thông minh (smartphone, máy tính bảng, IoT), và (5) Hoạt động sao chép dữ liệu (đồng bộ hóa, nhiều phiên bản, sao lưu đám mây).",
+    "keywords": [
+      "5 động lực Big Data",
+      "IoT",
+      "sao lưu đám mây"
+    ]
+  },
+  {
+    "id": "ch6_s01",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
+    "difficulty": "Cơ bản",
+    "question": "Trong 7V của Dữ liệu lớn, hai đặc điểm 'Value (Giá trị)' và 'Visualization (Trực quan hóa)' lần lượt đề cập đến nội dung nào?",
+    "options": [
+      "Value là kích thước dữ liệu tính theo zettabyte; Visualization là quá trình làm sạch dữ liệu và khắc phục thiên lệch mẫu",
+      "Value là mức độ dữ liệu mang lại lợi ích cho tổ chức; Visualization là khả năng trình bày dữ liệu trực quan và dễ hiểu",
+      "Value là tốc độ xử lý dữ liệu theo thời gian thực; Visualization là sự thay đổi không ổn định của dữ liệu theo thời gian",
+      "Value là dạng dữ liệu bảng hàng–cột cố định; Visualization là dữ liệu phi cấu trúc gồm hình ảnh, video và cảm biến"
+    ],
+    "answer": 1,
+    "explanation": "Trong 7V của Big Data: Value (Giá trị) đề cập đến mức độ mà dữ liệu có thể mang lại lợi ích cho tổ chức; Trực quan hóa (Visualization) là khả năng trình bày dữ liệu một cách trực quan và dễ hiểu.",
+    "keywords": [
+      "7V Big Data",
+      "Value",
+      "Visualization",
+      "Trực quan hóa"
+    ]
+  },
+  {
+    "id": "ch6_s20",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1 Dữ liệu lớn (Big Data): MapReduce, 7V & Động lực",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm Veracity (Độ tin cậy) trong 7V của Big Data nhấn mạnh cần xử lý hai vấn đề chất lượng dữ liệu nào?",
+    "options": [
+      "Tăng dung lượng lưu trữ lên zettabyte và mở rộng băng thông truyền tải hình ảnh độ phân giải cao",
+      "Biểu diễn toàn bộ dữ liệu thành biểu đồ màu sắc và tăng tốc độ xử lý giao dịch theo từng giây",
+      "Thực hiện làm sạch dữ liệu và kiểm soát tình trạng thiên lệch mẫu trong tập dữ liệu thu thập",
+      "Chuyển toàn bộ bảng tính có cấu trúc sang tệp văn bản thô không có định dạng cố định"
+    ],
+    "answer": 2,
+    "explanation": "Veracity (Độ tin cậy) đề cập chất lượng và độ chính xác, cần xử lý 2 vấn đề: (1) Làm sạch dữ liệu; (2) Thiên lệch mẫu.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_01",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
+    "difficulty": "Cơ bản",
+    "question": "Thuật ngữ Dữ liệu lớn (Big Data) bắt đầu bùng nổ phổ biến từ năm 2004 gắn liền với mô hình xử lý dữ liệu phân tán nổi tiếng nào của Google?",
+    "options": [
+      "Mô hình MapReduce do Google phát triển",
+      "Mô hình Dữ liệu quan hệ theo hàng cột",
+      "Mô hình Lưu trữ sổ sách giấy thủ công",
+      "Mô hình Bảng tính văn bản không cấu trúc"
+    ],
+    "answer": 0,
+    "explanation": "Dữ liệu lớn được giới thiệu từ giữa thập niên 1990 nhưng phổ biến mạnh từ năm 2004 nhờ mô hình MapReduce của Google, cho phép xử lý song song dữ liệu khổng lồ trên các cụm máy tính lớn.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_02",
+    "chapter": 6,
+    "clipId": "ch6_00",
+    "section": "6.1. Dữ liệu lớn (Big Data), MapReduce (2004), 7V & 5 Động lực bùng nổ",
+    "difficulty": "Trung bình",
+    "question": "Trong đặc điểm Veracity (Độ tin cậy) của 7V Dữ liệu lớn, hai vấn đề kỹ thuật cốt lõi mà ngân hàng BẮT BUỘC phải xử lý trước khi đưa dữ liệu vào mô hình phân tích là gì?",
+    "options": [
+      "Làm sạch dữ liệu (Data Cleaning) và xử lý Thiên lệch mẫu (Sample Bias)",
+      "Nén dung lượng tệp hình ảnh màu và chuẩn hóa kích thước phông chữ hiển thị",
+      "In toàn bộ tập dữ liệu thô ra văn bản giấy và thực hiện đóng dấu xác nhận",
+      "Tự động xóa sạch toàn bộ lịch sử giao dịch phát sinh trước đó quá 24 giờ"
+    ],
+    "answer": 0,
+    "explanation": "Để đảm bảo Veracity (độ tin cậy) của dữ liệu lớn, cần xử lý 2 vấn đề cốt lõi là Làm sạch dữ liệu và Thiên lệch mẫu.",
+    "keywords": []
+  },
+  {
     "id": "ch6_q06",
     "chapter": 6,
-    "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
     "difficulty": "Trung bình",
     "question": "Cặp đối chiếu nào sau đây phân loại ĐÚNG giữa Dữ liệu CÓ cấu trúc (Structured Data) và Dữ liệu KHÔNG có cấu trúc (Unstructured Data)?",
     "options": [
@@ -1674,18 +2682,38 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_q07",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
+    "difficulty": "Vận dụng / Bẫy thi",
+    "question": "Các định dạng lưu trữ XML, JSON, HTML và siêu dữ liệu (metadata — chứa thông tin ngày tạo, tác giả, định dạng, quyền truy cập đi kèm hình ảnh/video/văn bản) thuộc loại dữ liệu nào và có đặc điểm truy vấn ra sao?",
+    "options": [
+      "Dữ liệu có cấu trúc (Structured Data); tổ chức theo bảng hàng–cột cố định, truy vấn bằng công cụ phổ biến cho CRM",
+      "Dữ liệu bán cấu trúc (Semi-Structured Data); có thẻ và siêu dữ liệu, truy vấn bằng công cụ đặc biệt cho ứng dụng web",
+      "Dữ liệu không có cấu trúc (Unstructured Data); không chứa thẻ đánh dấu, chuyên dùng phân tích cảm xúc và nhận dạng ảnh",
+      "Dữ liệu phi tuyến tính (Non-linear Data); không có siêu dữ liệu nên không thể truy vấn hay trao đổi qua ứng dụng web"
+    ],
+    "answer": 1,
+    "explanation": "Dữ liệu BÁN cấu trúc không tuân theo mô hình cố định cứng nhắc như dữ liệu có cấu trúc nhưng vẫn chứa các yếu tố tổ chức (thẻ và siêu dữ liệu metadata). Lưu trữ tiêu biểu: XML, JSON, HTML; truy vấn bằng các công cụ đặc biệt; ứng dụng chính: ứng dụng web và trao đổi dữ liệu.",
+    "keywords": [
+      "dữ liệu bán cấu trúc",
+      "XML JSON HTML",
+      "metadata"
+    ]
+  },
+  {
     "id": "ch6_q08",
     "chapter": 6,
-    "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
     "difficulty": "Cơ bản",
     "question": "Bộ 5 ứng dụng chính của Dữ liệu lớn (Big Data) trong lĩnh vực tài chính – ngân hàng gồm những nội dung nào?",
     "options": [
-      "In ấn tiền polymer lưu thông; Đấu thầu phát hành trái phiếu chính phủ; Xây dựng chi nhánh vật lý; Tuyển dụng nhân sự hành chính; Quản trị kho quỹ tiền mặt",
-      "Khai thác tiền mã hóa theo khối; Lưu trữ khóa riêng tư ngoại tuyến; Lập trình giao diện đồ họa; Bảo trì phần cứng máy ATM; Thực hiện quảng cáo truyền hình",
-      "Quản lý hàng tồn kho siêu thị; Đặt phòng khách sạn trực tuyến; Điều phối vận tải hàng không; Thiết kế dây chuyền sản xuất; Kiểm định chất lượng nông sản",
-      "Quản lý rủi ro; Tăng cường trải nghiệm khách hàng; Phân tích và dự báo tài chính; Tối ưu hóa hoạt động và giảm chi phí; Tuân thủ quy định và giám sát rủi ro"
+      "In ấn tiền giấy lưu thông; Đấu thầu trái phiếu chính phủ; Mở chi nhánh vật lý; Tuyển dụng hành chính; Quản trị kho quỹ",
+      "Khai thác tiền điện tử theo khối; Lưu trữ khóa ngoại tuyến; Thiết kế đồ họa; Bảo trì phần cứng ATM; Quảng cáo truyền hình",
+      "Quản lý hàng tồn kho siêu thị; Đặt phòng khách sạn; Điều phối hàng không; Thiết kế dây chuyền; Kiểm định nông sản phẩm",
+      "Quản lý rủi ro; Tăng cường trải nghiệm khách hàng; Phân tích & dự báo tài chính; Tối ưu chi phí; Tuân thủ & giám sát rủi ro"
     ],
     "answer": 3,
     "explanation": "5 ứng dụng chuẩn của Big Data trong TCNH: (1) Quản lý rủi ro (nhận diện mẫu bất thường phát hiện gian lận), (2) Tăng cường trải nghiệm khách hàng (giải pháp cá nhân hóa), (3) Phân tích và dự báo tài chính (dự đoán biến động thị trường, tối ưu danh mục), (4) Tối ưu hóa hoạt động và giảm chi phí (tự động hóa tác vụ, phân bổ nguồn lực), (5) Tuân thủ quy định và giám sát rủi ro (Regtech hợp nhất thông tin).",
@@ -1699,9 +2727,8 @@ window.TTNH_QUESTIONS_456 = [
   {
     "id": "ch6_q09",
     "chapter": 6,
-    "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Một ngân hàng dùng phân tích dữ liệu lớn để: (i) nhận diện thói quen đầu tư, mua sắm nhằm đưa ra giải pháp cá nhân hóa giữ chân khách hàng; và (ii) hợp nhất dữ liệu vào một định dạng dễ truy cập qua công cụ Regtech nhằm giảm sai sót quy trình và vi phạm pháp lý. Hai hoạt động này lần lượt thuộc ứng dụng nào của Big Data?",
     "options": [
@@ -1719,11 +2746,106 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_s02",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
+    "difficulty": "Trung bình",
+    "question": "Trong 5 ứng dụng của Dữ liệu lớn trong TCNH, hoạt động 'Phân tích và dự báo tài chính' cùng 'Tối ưu hóa hoạt động và giảm chi phí' giúp ngân hàng thực hiện điều gì?",
+    "options": [
+      "Phân tích & dự báo giúp loại bỏ hoàn toàn rủi ro thị trường; Tối ưu hóa giúp thay thế toàn bộ quy trình kiểm toán pháp lý",
+      "Phân tích & dự báo giúp chặn giao dịch gian lận ban đêm; Tối ưu hóa giúp tạo chatbot hỗ trợ tư vấn khách hàng trực tuyến 24/7",
+      "Phân tích & dự báo giúp dự đoán biến động thị trường, tối ưu danh mục; Tối ưu hóa giúp tự động hóa tác vụ và phân bổ nguồn lực",
+      "Phân tích & dự báo giúp lưu trữ dữ liệu trên chuỗi khối; Tối ưu hóa giúp cấp quyền truy cập API không cần chia sẻ mật khẩu"
+    ],
+    "answer": 2,
+    "explanation": "Ứng dụng (3) Phân tích và dự báo tài chính dùng các mô hình phân tích dữ liệu lớn giúp dự đoán xu hướng, biến động thị trường, ra quyết định đầu tư hiệu quả và tối ưu hóa danh mục. Ứng dụng (4) Tối ưu hóa hoạt động và giảm chi phí giúp tự động hóa các tác vụ thường xuyên, tối ưu phân bổ nguồn lực và giảm thiểu bất cập.",
+    "keywords": [
+      "ứng dụng Big Data",
+      "dự báo tài chính",
+      "tối ưu hóa hoạt động",
+      "giảm chi phí"
+    ]
+  },
+  {
+    "id": "ch6_s21",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1 Cấu trúc Dữ liệu & 5 Ứng dụng Big Data",
+    "difficulty": "Trung bình",
+    "question": "Vì sao siêu dữ liệu (metadata) thường được lấy làm ví dụ tiêu biểu cho dữ liệu BÁN cấu trúc?",
+    "options": [
+      "Chỉ lưu trữ duy nhất trong các bảng tính Excel cố định hàng cột và không chứa bất kỳ thẻ mô tả nào",
+      "Hoàn toàn không có yếu tố tổ chức nào và không thể truy vấn bằng bất kỳ công cụ đặc biệt nào",
+      "Vừa chứa nội dung phi cấu trúc (ảnh, văn bản), vừa có thuộc tính có cấu trúc (ngày tạo, tác giả, định dạng)",
+      "Chỉ dùng để ghi chép giao dịch chuyển tiền trên sổ cái chuỗi khối mà không lưu ngày tạo hay tác giả"
+    ],
+    "answer": 2,
+    "explanation": "Metadata kết hợp nội dung không cấu trúc với các thuộc tính mô tả có cấu trúc (ngày tạo, tác giả, định dạng, quyền truy cập).",
+    "keywords": []
+  },
+  {
+    "id": "tb6_03",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
+    "difficulty": "Cơ bản",
+    "question": "Các tệp trao đổi dữ liệu web định dạng XML, JSON, HTML và siêu dữ liệu (Metadata của ảnh/video) thuộc nhóm cấu trúc dữ liệu nào?",
+    "options": [
+      "Dữ liệu có cấu trúc dạng bảng (Structured Data)",
+      "Dữ liệu bán cấu trúc (Semi-Structured Data)",
+      "Dữ liệu không có cấu trúc (Unstructured Data)",
+      "Dữ liệu lưu trữ chứng từ giấy truyền thống (Offline)"
+    ],
+    "answer": 1,
+    "explanation": "Dữ liệu bán cấu trúc không theo bảng hàng–cột cứng nhắc như SQL/Excel, nhưng vẫn có thẻ đánh dấu (tags) và siêu dữ liệu tổ chức như XML, JSON, HTML — cực kỳ phổ biến trong trao đổi dữ liệu API ngân hàng.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_04",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
+    "difficulty": "Cơ bản",
+    "question": "Nhóm dữ liệu nào sau đây là ví dụ điển hình của Dữ liệu KHÔNG CÓ CẤU TRÚC (Unstructured Data) trong lĩnh vực tài chính – ngân hàng?",
+    "options": [
+      "Bảng sao kê giao dịch tài khoản lưu theo hàng – cột cố định trong cơ sở dữ liệu quan hệ hoặc bảng tính Excel",
+      "Tài liệu văn bản, email, hình ảnh, video, bài đăng trên mạng xã hội và các luồng dữ liệu cảm biến (Sensor data)",
+      "Tệp dữ liệu trao đổi định dạng XML, JSON và HTML có chứa thẻ đánh dấu cùng siêu dữ liệu từ các ứng dụng web",
+      "Bảng danh sách hàng tồn kho, hệ thống đặt chỗ khách sạn và dữ liệu tài chính chuẩn hóa trong hệ thống CRM, ERP"
+    ],
+    "answer": 1,
+    "explanation": "Theo phân loại dữ liệu, tài liệu văn bản, email, hình ảnh và video, bài đăng trên mạng xã hội và dữ liệu cảm biến (Sensor data) thuộc nhóm Dữ liệu không cấu trúc, cần công cụ phân tích tiên tiến để khai thác.",
+    "keywords": []
+  },
+  {
+    "id": "wb_q23",
+    "chapter": 6,
+    "clipId": "ch6_01",
+    "section": "6.1. 3 Cấu trúc dữ liệu (Có/Không/Bán cấu trúc) & 5 Ứng dụng Big Data trong TCNH",
+    "difficulty": "Trung bình",
+    "question": "Khi phân tích dữ liệu định dạng JSON, XML kết hợp với thẻ siêu dữ liệu (metadata), loại dữ liệu này được xếp vào nhóm nào trong chữ V 'Variety' của Big Data?",
+    "options": [
+      "Dữ liệu có cấu trúc hoàn toàn (Structured Data)",
+      "Dữ liệu bán cấu trúc (Semi-structured Data)",
+      "Dữ liệu không có cấu trúc (Unstructured Data)",
+      "Dữ liệu lưu trữ trên hồ sơ giấy truyền thống"
+    ],
+    "answer": 1,
+    "explanation": "Trong Big Data (Variety), dữ liệu chia thành 3 loại: Có cấu trúc (bảng SQL/Excel hàng cột cố định), Không cấu trúc (ảnh, video, email tự do) và Bán cấu trúc (Semi-structured: linh hoạt hơn bảng cứng nhưng vẫn có thẻ đánh dấu/metadata rõ ràng như JSON, XML, HTML).",
+    "keywords": [
+      "Big Data",
+      "Variety",
+      "bán cấu trúc",
+      "JSON",
+      "XML"
+    ]
+  },
+  {
     "id": "ch6_q10",
     "chapter": 6,
     "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
     "difficulty": "Cơ bản",
     "question": "Định nghĩa về Trí tuệ nhân tạo (AI) theo NASA (2025) và McKinsey (2025) lần lượt nhấn mạnh nội dung cốt lõi nào?",
     "options": [
@@ -1745,8 +2867,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q11",
     "chapter": 6,
     "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
     "difficulty": "Cơ bản",
     "question": "Theo Mitchell (1997), Học máy (Machine Learning) có mối quan hệ gì với Trí tuệ nhân tạo (AI) và đặc trưng cốt lõi là gì?",
     "options": [
@@ -1768,15 +2889,14 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q12",
     "chapter": 6,
     "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
     "difficulty": "Trung bình",
     "question": "Trong ứng dụng Phát hiện gian lận (Fraud Detection) bằng AI và Học máy, hệ thống thường kích hoạt tín hiệu cảnh báo và yêu cầu xác minh thêm khi nhận diện mẫu hành vi bất thường nào?",
     "options": [
-      "Khách hàng đăng nhập kiểm tra số dư tài khoản vào giờ hành chính trên chiếc điện thoại di động quen thuộc",
-      "Khách hàng nhận tiền lương chuyển khoản định kỳ từ cùng một doanh nghiệp vào đúng ngày cố định mỗi tháng",
-      "Khách hàng thiết lập lệnh thanh toán tự động hóa đơn điện nước hằng tháng với giá trị giao dịch ổn định",
-      "Khách hàng thực hiện giao dịch từ một địa điểm không quen thuộc, vào ban đêm hoặc có khối lượng lớn bất ngờ"
+      "Khách hàng đăng nhập kiểm tra số dư tài khoản vào giờ hành chính trên chiếc điện thoại quen thuộc",
+      "Khách hàng nhận tiền lương chuyển khoản định kỳ từ cùng một doanh nghiệp vào ngày cố định mỗi tháng",
+      "Khách hàng thiết lập lệnh thanh toán tự động hóa đơn điện nước hằng tháng với giá trị ổn định",
+      "Khách hàng giao dịch từ địa điểm lạ, vào ban đêm hoặc phát sinh khối lượng lớn bất ngờ"
     ],
     "answer": 3,
     "explanation": "Ứng dụng (1) Phát hiện gian lận (Fraud Detection) dựa vào việc học mẫu giao dịch thông thường để nhận diện các dấu hiệu bất thường như: giao dịch từ địa điểm lạ, diễn ra vào ban đêm, khối lượng lớn bất ngờ → hệ thống lập tức phát cảnh báo và yêu cầu xác minh bổ sung.",
@@ -1787,11 +2907,31 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_q13",
+    "chapter": 6,
+    "clipId": "ch6_02",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
+    "difficulty": "Trung bình",
+    "question": "Sự khác biệt giữa ứng dụng 'Chấm điểm khách hàng' và ứng dụng 'Phân khúc khách hàng' bằng AI/ML trong ngân hàng là gì?",
+    "options": [
+      "Chấm điểm phân tích lịch sử tín dụng, thu nhập, chi tiêu, công việc, gia đình, mua sắm để đánh giá rủi ro tín dụng; Phân khúc chia nhóm theo hành vi giao dịch để tối ưu tiếp thị",
+      "Chấm điểm khách hàng tập trung thiết kế chiến dịch quảng cáo đại chúng trên mạng xã hội; Phân khúc khách hàng chuyên sàng lọc giao dịch bất thường nhằm ngăn chặn tài trợ khủng bố",
+      "Chấm điểm khách hàng chỉ dựa duy nhất vào độ tuổi và địa chỉ cư trú của người vay; Phân khúc khách hàng chỉ căn cứ duy nhất vào số dư tiền mặt đang lưu giữ tại quầy giao dịch",
+      "Cả hai ứng dụng Chấm điểm và Phân khúc khách hàng đều nhằm tự động phân tích biến động giá để khớp lệnh mua bán cổ phiếu trên sàn chứng khoán với tốc độ cao không cần con người"
+    ],
+    "answer": 0,
+    "explanation": "Phân biệt rõ trong 7 ứng dụng AI/ML: ứng dụng (2) Chấm điểm khách hàng đánh giá rủi ro tín dụng dựa trên tập biến đa chiều (lịch sử tín dụng, thu nhập, chi tiêu, công việc, gia đình, thanh toán, mua sắm → điểm tín dụng); ứng dụng (4) Phân khúc khách hàng phân nhóm theo hành vi giao dịch nhằm tối ưu tiếp thị và tăng tương tác.",
+    "keywords": [
+      "chấm điểm khách hàng",
+      "điểm tín dụng",
+      "phân khúc khách hàng"
+    ]
+  },
+  {
     "id": "ch6_q14",
     "chapter": 6,
     "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
     "difficulty": "Trung bình",
     "question": "Trong lĩnh vực tài chính – ngân hàng, mô tả nào sau đây phản ánh ĐÚNG đồng thời hai ứng dụng AI/ML là 'Giám sát & Báo cáo tuân thủ' và 'Giao dịch thuật toán (Algorithmic trading)'?",
     "options": [
@@ -1813,8 +2953,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q15",
     "chapter": 6,
     "clipId": "ch6_02",
-    "hasChapter6Note": true,
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Trong ứng dụng (6) Quản lý rủi ro và Tối ưu hóa danh mục đầu tư của Học máy, 3 mảng rủi ro cụ thể được liệt kê là gì, và ứng dụng (7) Cá nhân hóa dịch vụ tài chính sử dụng công cụ hỗ trợ khách hàng tiêu biểu nào?",
     "options": [
@@ -1833,42 +2972,102 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "wb_q23",
+    "id": "ch6_s22",
     "chapter": 6,
     "clipId": "ch6_02",
-    "section": "8. Trí tuệ Nhân tạo (AI) & Học máy (ML — Mitchell 1997): 7 Ứng dụng Đột phá trong TCNH",
-    "difficulty": "Trung bình",
-    "source": "Tổng hợp đề thi",
-    "question": "Khi một ngân hàng số phân tích dữ liệu định dạng JSON/XML sinh ra từ nhật ký ứng dụng di động (Mobile Banking logs) kết hợp với thẻ siêu dữ liệu (metadata), loại dữ liệu này được xếp vào nhóm nào trong chữ V 'Variety' của Big Data?",
+    "section": "6.2 Trí tuệ Nhân tạo (AI) & Học máy (ML)",
+    "difficulty": "Cơ bản",
+    "question": "Theo định nghĩa của NASA và McKinsey (2025), điểm cốt lõi mô tả Trí tuệ nhân tạo (AI) là gì?",
     "options": [
-      "Dữ liệu có cấu trúc hoàn toàn (Structured Data)",
-      "Dữ liệu bán cấu trúc (Semi-structured Data)",
-      "Dữ liệu không có cấu trúc (Unstructured Data)",
-      "Dữ liệu kế toán giấy vật lý không thể số hóa"
+      "Hệ thống bảng tính tự động sao chép dữ liệu theo lịch mà không có bất kỳ khả năng suy luận nào",
+      "Hệ thống máy móc thực hiện các chức năng nhận thức phức tạp như suy luận, ra quyết định, sáng tạo như con người",
+      "Cơ sở dữ liệu phân tán liên kết bằng hàm băm để ghi nhận chuyển giao tài sản không thể sửa đổi",
+      "Giao diện phần mềm chuyên dùng để kết nối các ứng dụng di động mà không chia sẻ mật khẩu người dùng"
     ],
     "answer": 1,
-    "explanation": "Trong Big Data (Variety), dữ liệu chia thành 3 loại: Có cấu trúc (bảng SQL/Excel hàng cột cố định), Không cấu trúc (ảnh, video, email tự do) và Bán cấu trúc (Semi-structured: linh hoạt hơn bảng cứng nhưng vẫn có thẻ đánh dấu/metadata rõ ràng như JSON, XML, HTML).",
-    "keywords": [
-      "Big Data",
-      "Variety",
-      "bán cấu trúc",
-      "JSON",
-      "XML"
-    ]
+    "explanation": "NASA (2025): thực hiện nhiệm vụ phức tạp như suy luận, ra quyết định, sáng tạo; McKinsey (2025): thực hiện các chức năng nhận thức gắn với trí óc con người.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_08",
+    "chapter": 6,
+    "clipId": "ch6_02",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
+    "difficulty": "Cơ bản",
+    "question": "Theo định nghĩa kinh điển của Mitchell (1997), Học máy (Machine Learning) khác biệt với lập trình phần mềm truyền thống ở điểm cốt lõi nào?",
+    "options": [
+      "Là nhánh con của AI cho phép máy tính tự học từ dữ liệu và cải thiện hiệu suất mà không cần lập trình rõ cho từng nhiệm vụ",
+      "Là phần mềm bảng tính đơn giản chỉ thực hiện được các phép cộng trừ cố định dựa trên công thức tĩnh do nhân viên tự nhập liệu",
+      "Là công cụ suy luận logic thuần túy có thể đưa ra quyết định cấp tín dụng chính xác mà không cần sử dụng dữ liệu đầu vào nào",
+      "Là giao thức mã hóa chuỗi khối chỉ vận hành trên mạng Blockchain phân tán và không tương thích với hệ thống dữ liệu ngân hàng"
+    ],
+    "answer": 0,
+    "explanation": "Machine Learning giúp hệ thống tự học mẫu hành vi từ dữ liệu lịch sử (như nhận diện gian lận thẻ, chấm điểm tín dụng) và ngày càng chính xác hơn khi có thêm dữ liệu mới.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_09",
+    "chapter": 6,
+    "clipId": "ch6_02",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
+    "difficulty": "Trung bình",
+    "question": "Trong lĩnh vực tài chính – ngân hàng, 'Giao dịch thuật toán' (Algorithmic Trading) ứng dụng AI/ML hoạt động theo cơ chế nào?",
+    "options": [
+      "Tự động phân tích dữ liệu thị trường theo thời gian thực, nhận diện cơ hội và tự động khớp lệnh mua/bán với sự can thiệp tối thiểu của con người",
+      "Bắt buộc nhân viên môi giới gọi điện thoại xác nhận trực tiếp từng lệnh đặt bằng phiếu giấy và chờ phê duyệt thủ công từ ban giám đốc chi nhánh",
+      "Ngăn chặn hoàn toàn hoạt động khớp lệnh chứng khoán điện tử nhằm chuyển toàn bộ giao dịch cổ phiếu về phương thức đấu giá hô giá trực tiếp trên sàn",
+      "Chỉ áp dụng cho nghiệp vụ tính toán thủ công tiền lãi tiết kiệm không kỳ hạn và đối chiếu sổ phụ định kỳ tại quầy giao dịch ngân hàng truyền thống"
+    ],
+    "answer": 0,
+    "explanation": "Algorithmic Trading tận dụng tốc độ phân tích dữ liệu lớn của AI/ML để ra quyết định và thực thi lệnh giao dịch tối ưu chỉ trong mili-giây.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_10",
+    "chapter": 6,
+    "clipId": "ch6_02",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
+    "difficulty": "Trung bình",
+    "question": "Trong 7 ứng dụng của AI và Học máy (ML) trong TCNH, ứng dụng 'Quản lý rủi ro và Tối ưu hóa danh mục đầu tư' tập trung vào 3 loại rủi ro chính nào?",
+    "options": [
+      "(i) Quản lý rủi ro tín dụng; (ii) Quản lý rủi ro thị trường; (iii) Giám sát rủi ro thanh khoản",
+      "(i) Quản lý rủi ro thời tiết; (ii) Quản lý rủi ro giao thông; (iii) Giám sát rủi ro xây dựng",
+      "(i) Quản lý rủi ro in ấn tiền giấy; (ii) Rủi ro lưu trữ hồ sơ giấy; (iii) Rủi ro tuyển dụng nhân sự",
+      "(i) Rủi ro tỷ giá bản vị bạc; (ii) Rủi ro thiếu hụt vàng miếng; (iii) Rủi ro phát hành tiền xu lẻ"
+    ],
+    "answer": 0,
+    "explanation": "AI/ML nâng cao hiệu quả quản trị cả 3 rủi ro cốt lõi trong bảng cân đối ngân hàng: Rủi ro tín dụng, Rủi ro thị trường và Rủi ro thanh khoản.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_11",
+    "chapter": 6,
+    "clipId": "ch6_02",
+    "section": "6.2. Trí tuệ nhân tạo (NASA, McKinsey), Học máy (Mitchell 1997) & 7 Ứng dụng",
+    "difficulty": "Cơ bản",
+    "question": "Khi khách hàng bất ngờ quẹt thẻ tín dụng lúc 2 giờ sáng tại một quốc gia lạ với giá trị lớn gấp 20 lần thói quen chi tiêu, hệ thống AI của ngân hàng lập tức khóa tạm giao dịch và gửi cảnh báo xác minh. Đây là ứng dụng nào?",
+    "options": [
+      "Phát hiện gian lận thẻ (Fraud Detection)",
+      "Token hóa bất động sản (Asset Tokenization)",
+      "Ngân hàng mở kết nối API (Open Banking)",
+      "Chiết khấu thương phiếu (Bill Discounting)"
+    ],
+    "answer": 0,
+    "explanation": "AI/ML học thói quen giao dịch thường ngày của từng chủ thẻ để phát hiện tức thời mẫu hành vi bất thường (địa điểm, khung giờ, số tiền) nhằm chặn gian lận.",
+    "keywords": []
   },
   {
     "id": "ch6_q16",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Cơ bản",
     "question": "Theo định nghĩa của Yaga, Mell, Roby & Scarfone (2019), trong Blockchain, các khối (blocks) dữ liệu được liên kết với nhau theo thứ tự thời gian bằng cơ chế nào để tạo thành sổ cái không thể thay đổi hoặc làm giả?",
     "options": [
       "Các hàm mã hóa / hàm băm (hash functions)",
-      "Các bảng tính quan hệ cố định theo hàng và cột",
-      "Các thỏa thuận hợp đồng giấy lưu tại ngân hàng trung ương",
-      "Các công cụ trực quan hóa dữ liệu thời gian thực"
+      "Các bảng tính quan hệ cố định theo hàng cột",
+      "Các hợp đồng giấy lưu tại ngân hàng trung ương",
+      "Các công cụ trực quan hóa dữ liệu theo thời gian"
     ],
     "answer": 0,
     "explanation": "Yaga, Mell, Roby & Scarfone (2019) định nghĩa: Blockchain là cơ sở dữ liệu phân tán, bất biến và công khai; là một chuỗi các khối dữ liệu liên kết với nhau theo thứ tự thời gian bằng các hàm mã hóa (hash functions), tạo thành sổ cái không thể bị thay đổi hoặc làm giả.",
@@ -1880,11 +3079,33 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_q17",
+    "chapter": 6,
+    "clipId": "ch6_03",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
+    "difficulty": "Cơ bản",
+    "question": "Nhóm nào sau đây liệt kê ĐẦY ĐỦ 6 đặc điểm chính của công nghệ Blockchain?",
+    "options": [
+      "Tính tập trung hóa cao; Dễ sửa đổi dữ liệu; Ẩn danh tuyệt đối; Xử lý chậm trễ; Phụ thuộc bên trung gian; Đóng kín",
+      "Khối lượng (Volume); Đa dạng (Variety); Tốc độ (Velocity); Tin cậy (Veracity); Giá trị (Value); Biến đổi (Variability)",
+      "Tính ẩn danh (API); Tính mở rộng (Scalability); Tính tương tác; Tính nhất quán; Tính trừu tượng; Tính bảo mật dữ liệu",
+      "Tính phi tập trung; Tính bất biến; Tính bảo mật; Tính công khai và tính riêng tư; Tính minh bạch; Tính hiệu quả"
+    ],
+    "answer": 3,
+    "explanation": "Phân biệt rõ bộ đặc điểm của từng công nghệ để tránh bị trộn lẫn khi thi: Big Data có 7V; API có 5 đặc điểm (Ẩn danh, Mở rộng, Tương tác, Nhất quán, Trừu tượng); còn Blockchain có đúng 6 đặc điểm: (1) Phi tập trung, (2) Bất biến, (3) Bảo mật, (4) Công khai & riêng tư, (5) Minh bạch, (6) Hiệu quả.",
+    "keywords": [
+      "6 đặc điểm Blockchain",
+      "phi tập trung",
+      "bất biến",
+      "minh bạch",
+      "hiệu quả"
+    ]
+  },
+  {
     "id": "ch6_q18",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Xét đặc điểm 'Tính bảo mật (Security)' của Blockchain, hệ quả kỹ thuật tất yếu nào xảy ra nếu bất kỳ thông tin nào bên trong một khối (block) bị sửa đổi trái phép?",
     "options": [
@@ -1905,8 +3126,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q19",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Trung bình",
     "question": "Hợp đồng thông minh (Smart Contracts) trong hệ sinh thái Blockchain được định nghĩa chính xác là gì?",
     "options": [
@@ -1927,8 +3147,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q20",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Cơ bản",
     "question": "Trong mảng Thanh toán và chuyển tiền quốc tế ứng dụng Blockchain (như nền tảng Ripple), cách thức nào giúp giao dịch diễn ra nhanh chóng, an toàn với chi phí thấp?",
     "options": [
@@ -1949,8 +3168,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q21",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Trung bình",
     "question": "Phát biểu nào sau đây mô tả ĐÚNG cách Blockchain nâng cấp hoạt động Cho vay ngang hàng (P2P Lending) và Quản lý danh tính – KYC?",
     "options": [
@@ -1972,15 +3190,14 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q22",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Khi sử dụng Blockchain để Token hóa (Tokenization) các tài sản truyền thống như bất động sản, tác phẩm nghệ thuật và chứng khoán, hai lợi ích nổi bật nhất được tạo ra là gì?",
     "options": [
       "Xóa bỏ hoàn toàn quyền sở hữu hợp pháp và làm giảm tính thanh khoản của tài sản",
-      "Cho phép sở hữu phân đoạn (chia nhỏ quyền sở hữu) và tăng tính thanh khoản cho tài sản",
+      "Cho phép sở hữu phân đoạn tài sản và giúp tăng tính thanh khoản trên thị trường",
       "Biến tài sản hữu hình thành tài sản không thể chuyển nhượng trên thị trường thứ cấp",
-      "Đảm bảo giá trị bất động sản và chứng khoán luôn tăng cố định mỗi năm"
+      "Đảm bảo giá trị bất động sản và chứng khoán luôn tăng cố định qua từng năm"
     ],
     "answer": 1,
     "explanation": "Ứng dụng (5) Quản lý tài sản và Token hóa: Blockchain chuyển đổi quyền sở hữu các tài sản truyền thống (bất động sản, nghệ thuật, chứng khoán) thành các token số, qua đó cho phép SỞ HỮU PHÂN ĐOẠN (nhiều nhà đầu tư cùng mua từng phần nhỏ) và TĂNG TÍNH THANH KHOẢN khi giao dịch.",
@@ -1995,8 +3212,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q23",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Trung bình",
     "question": "Điểm chung cốt lõi giúp Blockchain cải thiện hiệu quả trong cả hoạt động 'Báo cáo & Kiểm toán' và 'Quản lý chuỗi cung ứng tài chính' là gì?",
     "options": [
@@ -2017,15 +3233,14 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q24",
     "chapter": 6,
     "clipId": "ch6_03",
-    "hasChapter6Note": true,
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "So sánh góc nhìn định nghĩa về Blockchain trong 'lĩnh vực tài chính' và trong 'lĩnh vực chuỗi cung ứng', nhận định nào sau đây ĐÚNG?",
     "options": [
-      "Trong tài chính: sổ cái phân tán ghi nhận và chuyển giao tài sản số (tiền điện tử) an toàn, bất biến; trong chuỗi cung ứng: nền tảng theo dõi giao dịch và luân chuyển hàng hóa minh bạch",
-      "Trong tài chính: nền tảng chuyên theo dõi vị trí vận chuyển hàng hóa vật lý theo thời gian thực; trong chuỗi cung ứng: hệ thống phát hành và giao dịch tiền mã hóa không qua ngân hàng",
-      "Trong tài chính: đảm bảo tính bất biến không thể sửa đổi dữ liệu giao dịch; trong chuỗi cung ứng: cho phép các bên tham gia tự do chỉnh sửa và xóa lịch sử lô hàng khi cần điều chỉnh",
-      "Trong tài chính: bắt buộc triển khai dưới dạng mạng công khai hoàn toàn không phân quyền; trong chuỗi cung ứng: vận hành trên máy chủ tập trung mà không sử dụng cơ chế sổ cái phân tán"
+      "Trong tài chính: sổ cái ghi chuyển giao tài sản số an toàn, bất biến; trong chuỗi cung ứng: nền tảng theo dõi giao dịch, luân chuyển hàng hóa",
+      "Trong tài chính: nền tảng chuyên theo dõi vị trí vận chuyển hàng hóa vật lý; trong chuỗi cung ứng: hệ thống phát hành tiền mã hóa không qua ngân hàng",
+      "Trong tài chính: đảm bảo tính bất biến không sửa đổi dữ liệu giao dịch; trong chuỗi cung ứng: cho phép các bên tự do chỉnh sửa và xóa lịch sử lô hàng",
+      "Trong tài chính: bắt buộc triển khai dưới dạng mạng công khai không phân quyền; trong chuỗi cung ứng: vận hành tập trung không dùng sổ cái phân tán"
     ],
     "answer": 0,
     "explanation": "Phân biệt chuẩn hai góc nhìn ứng dụng Blockchain: (1) Trong tài chính: sổ cái kỹ thuật số phân tán cho phép ghi lại và chuyển giao tài sản kỹ thuật số (như tiền điện tử) một cách an toàn và không thể thay đổi; (2) Trong chuỗi cung ứng: nền tảng theo dõi và ghi lại các giao dịch cùng sự luân chuyển hàng hóa minh bạch, tin cậy.",
@@ -2036,12 +3251,84 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_s03",
+    "chapter": 6,
+    "clipId": "ch6_03",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
+    "difficulty": "Trung bình",
+    "question": "Trong 6 đặc điểm chính của Blockchain, nội dung nào ghép ĐÚNG ý nghĩa của 'Tính công khai và riêng tư', 'Tính minh bạch' và 'Tính hiệu quả'?",
+    "options": [
+      "Công khai & riêng tư cho phép xem, xác minh nhưng không sửa được; Minh bạch giúp kiểm tra mọi giao dịch; Hiệu quả giúp xử lý gần như tức thì",
+      "Công khai & riêng tư cho phép mọi thành viên sửa xóa dữ liệu cũ; Minh bạch ẩn giấu lịch sử giao dịch; Hiệu quả yêu cầu thêm nhiều ngân hàng trung gian",
+      "Công khai & riêng tư chỉ cho phép một máy chủ trung tâm kiểm tra; Minh bạch không cho phép đối chiếu sổ cái; Hiệu quả chỉ xử lý giao dịch sau nhiều ngày",
+      "Công khai & riêng tư bắt buộc chia sẻ mật khẩu cá nhân; Minh bạch chỉ áp dụng cho dữ liệu bảng tính; Hiệu quả phụ thuộc hoàn toàn vào xác nhận giấy"
+    ],
+    "answer": 0,
+    "explanation": "Theo 6 đặc điểm chính của Blockchain: (4) Tính công khai và riêng tư cho phép người tham gia mạng lưới xem và xác minh dữ liệu nhưng không thể thay đổi; (5) Tính minh bạch cho phép giao dịch công khai để bất kỳ ai trong mạng kiểm tra, tăng tin tưởng và trách nhiệm giải trình; (6) Tính hiệu quả giúp giao dịch gần như ngay lập tức, bỏ qua bước trung gian phức tạp.",
+    "keywords": [
+      "6 đặc điểm Blockchain",
+      "tính công khai và riêng tư",
+      "tính minh bạch",
+      "tính hiệu quả"
+    ]
+  },
+  {
+    "id": "tb6_12",
+    "chapter": 6,
+    "clipId": "ch6_03",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
+    "difficulty": "Cơ bản",
+    "question": "Cơ chế kỹ thuật nào bảo đảm tính BẢO MẬT và BẤT BIẾN (Immutability) của công nghệ Blockchain khiến dữ liệu đã ghi không thể bị sửa lén?",
+    "options": [
+      "Các khối liên kết theo trình tự thời gian bằng hàm băm mật mã (Hash); sửa chỉ 1 ký tự ở khối cũ làm đổi mã băm, vô hiệu hóa các khối sau trên mạng phân tán",
+      "Toàn bộ cơ sở dữ liệu giao dịch được lưu trữ tập trung trong duy nhất một máy chủ ổ cứng ngoại tuyến đặt tại trụ sở chính và chỉ cấp quyền truy cập cho giám đốc",
+      "Mạng lưới cấp quyền quản trị tối cao cho một bên trung gian duy nhất được phép tự do chỉnh sửa, ghi đè hoặc xóa lịch sử giao dịch cũ bất cứ khi nào cần thiết",
+      "Mỗi khối dữ liệu hoạt động độc lập hoàn toàn, không chứa mã băm liên kết với khối liền trước nhằm tách biệt sự cố và cho phép thay thế từng khối riêng lẻ dễ dàng"
+    ],
+    "answer": 0,
+    "explanation": "Cấu trúc chuỗi hàm băm mật mã kết hợp sổ cái phân tán trên hàng nghìn nút mạng làm cho việc giả mạo lịch sử giao dịch gần như bất khả thi.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_14",
+    "chapter": 6,
+    "clipId": "ch6_03",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
+    "difficulty": "Trung bình",
+    "question": "Ứng dụng 'Token hóa tài sản' (Asset Tokenization) trên nền tảng Blockchain mang lại lợi ích đột phá nào cho thị trường tài chính?",
+    "options": [
+      "Token hóa bất động sản, nghệ thuật, chứng khoán giúp sở hữu phân đoạn và tăng tính thanh khoản",
+      "Xóa bỏ giá trị pháp lý cũng như giá trị kinh tế của tài sản vật chất gốc thành tiền ảo không bảo đảm",
+      "Bắt buộc nhà đầu tư cá nhân phải mua trọn vẹn 100% giá trị toàn bộ tòa nhà mới đủ điều kiện giao dịch",
+      "Khóa cứng vĩnh viễn quyền sở hữu tài sản trên chuỗi khối và cấm mọi giao dịch chuyển nhượng thứ cấp"
+    ],
+    "answer": 0,
+    "explanation": "Token hóa phá bỏ rào cản vốn lớn nhờ sở hữu phân đoạn (fractional ownership), giao dịch 24/7 minh bạch và tăng thanh khoản cho các tài sản kém lỏng truyền thống.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_15",
+    "chapter": 6,
+    "clipId": "ch6_03",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
+    "difficulty": "Trung bình",
+    "question": "Tại sao công nghệ Blockchain (như mạng lưới Ripple) giúp cải thiện rõ rệt hoạt động Thanh toán và Chuyển tiền Quốc tế so với quy trình ngân hàng đại lý truyền thống?",
+    "options": [
+      "Cắt giảm các khâu ngân hàng trung gian phức tạp, rút ngắn thời gian thanh toán từ nhiều ngày xuống gần như tức thời và giảm mạnh phí giao dịch",
+      "Vì Blockchain bỏ qua hoàn toàn cơ chế ghi nhận, đối soát lịch sử giao dịch và miễn trừ mọi quy trình kiểm tra tuân thủ phòng chống rửa tiền quốc tế",
+      "Vì hệ thống chuyển sang vận chuyển trực tiếp tiền giấy ngoại tệ qua đường bưu điện và giao nhận thủ công thay cho mạng lưới điện báo liên ngân hàng",
+      "Vì mạng lưới thanh toán phân tán vận hành hoàn toàn ngoại tuyến, không cần kết nối hạ tầng Internet hay sự tham gia xác thực của các nút mạng đối tác"
+    ],
+    "answer": 0,
+    "explanation": "Trong tài chính – ngân hàng, Blockchain giúp loại bỏ các trung gian như ngân hàng và nhà xử lý thanh toán, qua đó giảm thiểu phí giao dịch và rút ngắn thời gian xử lý trong thanh toán và chuyển tiền quốc tế.",
+    "keywords": []
+  },
+  {
     "id": "wb_q20",
     "chapter": 6,
     "clipId": "ch6_03",
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
+    "section": "6.3. Công nghệ Chuỗi khối (Yaga et al. 2019), 6 Đặc điểm & 7 Ứng dụng trong TCNH",
     "difficulty": "Trung bình",
-    "source": "Tổng hợp đề thi",
     "question": "Trong công nghệ Blockchain, 'Hợp đồng thông minh' (Smart Contract) có cơ chế vận hành đặc trưng nào sau đây?",
     "options": [
       "Bản hợp đồng giấy in sẵn phải có công chứng viên xác thực và các bên ký tay trực tiếp sau mỗi lần phát sinh giao dịch thanh toán",
@@ -2059,103 +3346,10 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
-    "id": "wb_q21",
-    "chapter": 6,
-    "clipId": "ch6_03",
-    "section": "9. Công nghệ Chuỗi khối (Blockchain): Hàm băm, 6 Đặc điểm cốt lõi, Smart Contract & 7 Ứng dụng TCNH",
-    "difficulty": "Vận dụng",
-    "source": "Tổng hợp đề thi",
-    "question": "Hai cơ chế đồng thuận (Consensus Mechanism) phổ biến bậc nhất giúp mạng lưới Blockchain xác thực khối giao dịch mới mà không cần một máy chủ trung tâm là gì?",
-    "options": [
-      "Bằng chứng Công việc (Proof of Work — PoW) và Bằng chứng Cổ phần (Proof of Stake — PoS)",
-      "Nghiệp vụ Thị trường mở (Open Market Operations — OMO) và Tỷ lệ Dự trữ bắt buộc (rr)",
-      "Chiết khấu thương phiếu có bảo đảm và Nghiệp vụ Bao thanh toán xuất nhập khẩu quốc tế",
-      "Chữ ký tay xác thực truyền thống tại quầy và Đóng dấu mộc đỏ kiểm soát bởi tổ chức cấp phép"
-    ],
-    "answer": 0,
-    "explanation": "Mạng Blockchain phi tập trung cần cơ chế đồng thuận để các nút mạng thống nhất trạng thái sổ cái: Proof of Work (PoW — giải bài toán mật mã tốn năng lượng như Bitcoin) và Proof of Stake (PoS — chọn người xác thực dựa trên lượng tài sản ký quỹ staking, tiết kiệm năng lượng hơn như Ethereum hiện nay).",
-    "keywords": [
-      "Proof of Work",
-      "Proof of Stake",
-      "cơ chế đồng thuận",
-      "blockchain"
-    ]
-  },
-  {
-    "id": "ch6_q04",
-    "chapter": 6,
-    "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
-    "difficulty": "Trung bình",
-    "question": "Hệ thống giao dịch tài chính phải phân tích dữ liệu thị trường theo THỜI GIAN THỰC để kịp thời ra quyết định mua bán, còn bản thân dữ liệu lại thay đổi và KHÔNG ỔN ĐỊNH theo thời gian. Hai khía cạnh này tương ứng với cặp chữ V nào?",
-    "options": [
-      "Variety (Sự đa dạng) và Veracity (Độ tin cậy)",
-      "Volume (Khối lượng) và Value (Giá trị)",
-      "Visualization (Trực quan hóa) và Variety (Sự đa dạng)",
-      "Velocity (Tốc độ) và Variability (Tính biến đổi)"
-    ],
-    "answer": 3,
-    "explanation": "Phân biệt rõ cặp chữ V rất dễ nhầm: Velocity (Tốc độ) là tốc độ dữ liệu được tạo ra, xử lý và phân tích (như giao dịch thời gian thực hoặc hàng triệu tương tác mạng xã hội mỗi giây); Variability (Tính biến đổi) là sự thay đổi và không ổn định của dữ liệu theo thời gian. Còn Value là lợi ích mang lại cho tổ chức và Visualization là khả năng trình bày trực quan, dễ hiểu.",
-    "keywords": [
-      "Velocity",
-      "Variability",
-      "thời gian thực",
-      "không ổn định"
-    ]
-  },
-  {
-    "id": "ch6_q13",
-    "chapter": 6,
-    "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
-    "difficulty": "Trung bình",
-    "question": "Sự khác biệt giữa ứng dụng 'Chấm điểm khách hàng' và ứng dụng 'Phân khúc khách hàng' bằng AI/ML trong ngân hàng là gì?",
-    "options": [
-      "Chấm điểm phân tích lịch sử tín dụng, thu nhập, chi tiêu, công việc, gia đình, mua sắm để đánh giá rủi ro tín dụng; Phân khúc chia nhóm theo hành vi giao dịch để tối ưu tiếp thị",
-      "Chấm điểm khách hàng tập trung thiết kế chiến dịch quảng cáo đại chúng trên mạng xã hội; Phân khúc khách hàng chuyên sàng lọc giao dịch bất thường nhằm ngăn chặn tài trợ khủng bố",
-      "Chấm điểm khách hàng chỉ dựa duy nhất vào độ tuổi và địa chỉ cư trú của người vay; Phân khúc khách hàng chỉ căn cứ duy nhất vào số dư tiền mặt đang lưu giữ tại quầy giao dịch",
-      "Cả hai ứng dụng Chấm điểm và Phân khúc khách hàng đều nhằm tự động phân tích biến động giá để khớp lệnh mua bán cổ phiếu trên sàn chứng khoán với tốc độ cao không cần con người"
-    ],
-    "answer": 0,
-    "explanation": "Phân biệt rõ trong 7 ứng dụng AI/ML: ứng dụng (2) Chấm điểm khách hàng đánh giá rủi ro tín dụng dựa trên tập biến đa chiều (lịch sử tín dụng, thu nhập, chi tiêu, công việc, gia đình, thanh toán, mua sắm → điểm tín dụng); ứng dụng (4) Phân khúc khách hàng phân nhóm theo hành vi giao dịch nhằm tối ưu tiếp thị và tăng tương tác.",
-    "keywords": [
-      "chấm điểm khách hàng",
-      "điểm tín dụng",
-      "phân khúc khách hàng"
-    ]
-  },
-  {
-    "id": "ch6_q17",
-    "chapter": 6,
-    "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
-    "difficulty": "Cơ bản",
-    "question": "Nhóm nào sau đây liệt kê ĐẦY ĐỦ 6 đặc điểm chính của công nghệ Blockchain?",
-    "options": [
-      "Tính tập trung hóa cao; Dễ sửa đổi dữ liệu; Ẩn danh tuyệt đối; Xử lý chậm trễ; Phụ thuộc bên trung gian; Đóng kín",
-      "Khối lượng (Volume); Đa dạng (Variety); Tốc độ (Velocity); Tin cậy (Veracity); Giá trị (Value); Biến đổi (Variability)",
-      "Tính ẩn danh (API); Tính mở rộng (Scalability); Tính tương tác; Tính nhất quán; Tính trừu tượng; Tính bảo mật dữ liệu",
-      "Tính phi tập trung; Tính bất biến; Tính bảo mật; Tính công khai và tính riêng tư; Tính minh bạch; Tính hiệu quả"
-    ],
-    "answer": 3,
-    "explanation": "Phân biệt rõ bộ đặc điểm của từng công nghệ để tránh bị trộn lẫn khi thi: Big Data có 7V; API có 5 đặc điểm (Ẩn danh, Mở rộng, Tương tác, Nhất quán, Trừu tượng); còn Blockchain có đúng 6 đặc điểm: (1) Phi tập trung, (2) Bất biến, (3) Bảo mật, (4) Công khai & riêng tư, (5) Minh bạch, (6) Hiệu quả.",
-    "keywords": [
-      "6 đặc điểm Blockchain",
-      "phi tập trung",
-      "bất biến",
-      "minh bạch",
-      "hiệu quả"
-    ]
-  },
-  {
     "id": "ch6_q25",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Cơ bản",
     "question": "Giao diện lập trình ứng dụng (API – Application Programming Interface) được định nghĩa chính xác như thế nào?",
     "options": [
@@ -2176,8 +3370,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q26",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Trung bình",
     "question": "Trong 5 đặc điểm của API, 'Tính ẩn danh của API' (ví dụ Google Maps API, Facebook API) được hiểu như thế nào và cần điều kiện gì khi cung ứng dịch vụ qua API?",
     "options": [
@@ -2199,8 +3392,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q27",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Trung bình",
     "question": "Phát biểu nào sau đây phân biệt ĐÚNG giữa 'Tính mở rộng (Scalability)' và 'Tính tương tác (Interoperability)' của API?",
     "options": [
@@ -2222,8 +3414,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q28",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Trung bình",
     "question": "Đặc điểm nào của API giúp ngăn chặn lỗi và sự không đồng bộ trong trao đổi dữ liệu, còn đặc điểm nào giúp che giấu các chi tiết phức tạp của hạ tầng và chỉ cung cấp chức năng cần thiết cho người dùng?",
     "options": [
@@ -2245,8 +3436,7 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q29",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Cơ bản",
     "question": "Trong ứng dụng 'Ngân hàng mở (Open Banking)', ngân hàng sử dụng API để thực hiện hoạt động cốt lõi nào?",
     "options": [
@@ -2268,14 +3458,13 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q30",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Vận dụng / Bẫy thi",
     "question": "Khi người dùng liên kết tài khoản ngân hàng với một ứng dụng quản lý tài chính của bên thứ ba, ứng dụng 'Xác thực và bảo mật' của API bảo vệ tài khoản ngân hàng bằng cơ chế nào?",
     "options": [
-      "Yêu cầu người dùng gửi trực tiếp tên đăng nhập, mật khẩu và mã PIN cho công ty bên thứ ba lưu trữ",
-      "Bắt buộc ngân hàng tắt hoàn toàn hệ thống xác thực hai lớp để tăng tốc độ kết nối",
-      "Sao chép toàn bộ mật khẩu tài khoản lên sổ cái công khai Blockchain để kiểm chứng",
+      "Yêu cầu người dùng gửi trực tiếp tên đăng nhập, mật khẩu và mã PIN cho ứng dụng bên thứ ba",
+      "Bắt buộc ngân hàng tắt hoàn toàn hệ thống xác thực hai lớp để tăng tốc độ kết nối dữ liệu",
+      "Sao chép toàn bộ mật khẩu tài khoản lên sổ cái công khai Blockchain để các nút mạng kiểm chứng",
       "Cho phép người dùng cấp quyền truy cập cho ứng dụng bên thứ ba mà KHÔNG cần chia sẻ mật khẩu"
     ],
     "answer": 3,
@@ -2290,17 +3479,16 @@ window.TTNH_QUESTIONS_456 = [
     "id": "ch6_q31",
     "chapter": 6,
     "clipId": "ch6_04",
-    "hasChapter6Note": true,
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Cơ bản",
     "question": "Bộ 4 ứng dụng chính của API trong lĩnh vực tài chính – ngân hàng bao gồm những nội dung nào?",
     "options": [
+      "Khai thác tiền điện tử; Hợp đồng thông minh; Token hóa bất động sản; Báo cáo và kiểm toán trên chuỗi khối",
       "Ngân hàng mở (Open Banking); Tích hợp dịch vụ tài chính; Xác thực và bảo mật; Phân tích và dự đoán tài chính",
-      "Khai thác tiền điện tử (PoW); Hợp đồng thông minh; Token hóa bất động sản; Báo cáo và kiểm toán chuỗi khối",
-      "Nghiệp vụ thị trường mở (OMO); Cho vay chiết khấu; Quy định dự trữ bắt buộc; Cố vấn chính sách tài khóa",
+      "Nghiệp vụ thị trường mở; Cho vay chiết khấu; Quy định dự trữ bắt buộc; Hoạch định chính sách tài khóa",
       "Làm sạch dữ liệu lớn; Xử lý thiên lệch mẫu thống kê; Nhận dạng hình ảnh AI; Phân tích cảm xúc mạng xã hội"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Ghi nhớ trọn bộ 4 ứng dụng của API trong TCNH: (1) Ngân hàng mở (Open Banking), (2) Tích hợp dịch vụ tài chính từ nhiều nguồn giúp cung cấp dịch vụ toàn diện hơn, (3) Xác thực và bảo mật (cấp quyền không cần chia sẻ mật khẩu), và (4) Phân tích và dự đoán tài chính (tích hợp công cụ phân tích giúp ra quyết định kinh doanh thông minh hơn).",
     "keywords": [
       "4 ứng dụng API",
@@ -2310,49 +3498,148 @@ window.TTNH_QUESTIONS_456 = [
     ]
   },
   {
+    "id": "ch6_s04",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Cơ bản",
+    "question": "Bên cạnh Ngân hàng mở và Xác thực bảo mật, hai ứng dụng còn lại của API trong TCNH là 'Tích hợp dịch vụ tài chính' và 'Phân tích và dự đoán tài chính' có vai trò gì?",
+    "options": [
+      "Loại bỏ hoàn toàn giao tiếp giữa các phần mềm khác nhà cung cấp và thay thế toàn bộ dữ liệu định dạng JSON, XML bằng chứng từ giấy",
+      "Ghi nhận mọi giao dịch tiền điện tử vào các khối liên kết bằng hàm băm và tự động hóa quy trình kiểm tra hành vi rửa tiền",
+      "Tăng cường sự phức tạp của hạ tầng lõi bên trong và yêu cầu khách hàng nhập trực tiếp mật khẩu ngân hàng lên trang web bên thứ ba",
+      "Kết nối dịch vụ từ nhiều nguồn để cung ứng toàn diện hơn và tích hợp công cụ phân tích giúp ra quyết định kinh doanh thông minh hơn"
+    ],
+    "answer": 3,
+    "explanation": "Trong 4 ứng dụng API trong TCNH: Tích hợp dịch vụ tài chính cho phép tích hợp dịch vụ từ nhiều nguồn khác nhau giúp cung cấp dịch vụ toàn diện hơn cho khách hàng; Phân tích và dự đoán tài chính giúp tích hợp công cụ phân tích và dự đoán để tổ chức tài chính ra quyết định kinh doanh thông minh hơn.",
+    "keywords": [
+      "ứng dụng API",
+      "tích hợp dịch vụ tài chính",
+      "phân tích dự đoán tài chính"
+    ]
+  },
+  {
+    "id": "ch6_s23",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4 Giao diện Lập trình Ứng dụng (API)",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm nào của API giúp che giấu các chi tiết phức tạp của hạ tầng bên dưới và chỉ cung cấp chức năng cần thiết?",
+    "options": [
+      "Tính bất biến (Immutability) đảm bảo không ai có thể xóa bỏ hay sửa đổi dữ liệu đã ghi",
+      "Tính trừu tượng (Abstraction) giúp bảo vệ hệ thống lõi và đơn giản hóa việc tích hợp",
+      "Tính phi tập trung (Decentralization) giúp loại bỏ hoàn toàn thực thể trung gian vận hành",
+      "Tính mở rộng (Scalability) giúp hệ thống chỉ xử lý được duy nhất một yêu cầu cùng lúc"
+    ],
+    "answer": 1,
+    "explanation": "Tính trừu tượng (Abstraction): tạo lớp ngăn cách che giấu sự phức tạp của hạ tầng, chỉ cung cấp chức năng cần thiết cho ứng dụng/người dùng.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_16",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Cơ bản",
+    "question": "Giao diện lập trình ứng dụng (API — Application Programming Interface) trong hệ thống tài chính – ngân hàng đóng vai trò gì?",
+    "options": [
+      "Là cầu nối chuẩn hóa cung cấp phương thức và quy tắc cho phép phần mềm, hệ thống ngân hàng và ứng dụng bên thứ ba tương tác, trao đổi dữ liệu liền mạch",
+      "Là thiết bị phần cứng tự động chuyên dụng lắp đặt tại quầy giao dịch dùng để kiểm đếm, soi phát hiện tiền giả và phân loại mệnh giá tiền mặt vật lý",
+      "Là một loại tiền mã hóa phi tập trung phát hành tự do trên chuỗi khối công khai nhằm thay thế hoàn toàn hệ thống thanh toán bù trừ liên ngân hàng quốc gia",
+      "Là tên gọi kỹ thuật quốc tế của công cụ tỷ lệ dự trữ bắt buộc do Ngân hàng Trung ương ban hành nhằm trực tiếp kiểm soát tốc độ tăng cung tiền lưu thông"
+    ],
+    "answer": 0,
+    "explanation": "API đóng vai trò 'ổ cắm chuẩn' giúp các phần mềm khác nhau (ngân hàng, ví điện tử, sàn TMĐT, ứng dụng kế toán) giao tiếp an toàn và tự động.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_17",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Trung bình",
+    "question": "Trong 5 đặc điểm của API, đặc điểm 'Tính trừu tượng' (Abstraction) mang lại lợi ích gì cho hệ thống cơ sở hạ tầng?",
+    "options": [
+      "Tạo lớp trừu tượng che giấu chi tiết phức tạp của hệ thống cơ sở hạ tầng, chỉ cung cấp chức năng cần thiết",
+      "Công khai toàn bộ mã nguồn chương trình và thông tin quản trị hệ thống lõi để mọi đối tác tự do truy cập trực tiếp",
+      "Yêu cầu mọi ứng dụng đối tác Fintech phải tự viết lại toàn bộ hạ tầng hệ thống trước khi gửi yêu cầu kết nối dữ liệu",
+      "Giới hạn phạm vi thực thi của giao diện lập trình chỉ hoạt động cục bộ trên duy nhất một máy chủ vật lý độc lập"
+    ],
+    "answer": 0,
+    "explanation": "5 đặc điểm của API: (1) Tính ẩn danh (cung ứng dịch vụ cần thỏa thuận bởi hợp đồng), (2) Tính mở rộng (Scalability), (3) Tính tương tác (Interoperability), (4) Tính nhất quán (Consistency), (5) Tính trừu tượng (Abstraction).",
+    "keywords": []
+  },
+  {
+    "id": "tb6_18",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Trung bình",
+    "question": "Đặc điểm 'Tính tương tác' (Interoperability) của API có ý nghĩa gì trong hệ sinh thái tài chính số?",
+    "options": [
+      "Cho phép các hệ thống phần mềm dù được phát triển bởi nhiều nhà cung cấp và dùng công nghệ khác nhau vẫn kết nối, trao đổi dữ liệu liền mạch",
+      "Chỉ cho phép các phần mềm do cùng một nhà sản xuất xây dựng trên chung một ngôn ngữ lập trình và hệ điều hành độc quyền giao tiếp với nhau",
+      "Đảm bảo giới hạn cứng số lượng yêu cầu truy vấn dữ liệu từ đối tác bên ngoài không bao giờ vượt quá 10 lượt kết nối giao dịch trong mỗi ngày",
+      "Tự động xóa sạch toàn bộ lịch sử dữ liệu đầu vào và ngắt hoàn toàn phiên kết nối kỹ thuật giữa các nền tảng ngay sau khi hoàn tất một giao dịch"
+    ],
+    "answer": 0,
+    "explanation": "Interoperability xóa bỏ 'ốc đảo dữ liệu' giữa các nền tảng công nghệ khác nhau, là nền móng kỹ thuật của Ngân hàng mở (Open Banking).",
+    "keywords": []
+  },
+  {
+    "id": "tb6_19",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Cơ bản",
+    "question": "Ứng dụng 'Xác thực và bảo mật' của API bảo vệ người dùng bằng cơ chế nào khi cấp quyền truy cập cho các ứng dụng bên thứ ba?",
+    "options": [
+      "Cho phép người dùng cấp quyền truy cập cho ứng dụng bên thứ ba mà không cần chia sẻ mật khẩu tài khoản ngân hàng",
+      "Yêu cầu khách hàng gửi trực tiếp tên đăng nhập, mật khẩu ngân hàng và mã PIN thẻ dạng văn bản thường để lưu trữ",
+      "Tự động vô hiệu hóa toàn bộ các lớp bảo vệ xác thực nhằm rút ngắn thao tác liên kết tài khoản giữa các nền tảng số",
+      "Công khai toàn bộ lịch sử giao dịch, thông tin định danh cá nhân và số dư tài khoản thanh toán lên mạng xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Các phương pháp xác thực qua API cho phép người dùng cấp quyền truy cập cho các ứng dụng bên thứ ba mà không cần chia sẻ mật khẩu, giúp bảo vệ thông tin cá nhân và tài khoản ngân hàng của họ.",
+    "keywords": []
+  },
+  {
+    "id": "tb6_20",
+    "chapter": 6,
+    "clipId": "ch6_04",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
+    "difficulty": "Cơ bản",
+    "question": "Mô hình 'Ngân hàng mở' (Open Banking) được vận hành trên nền tảng công nghệ cốt lõi nào?",
+    "options": [
+      "Ngân hàng dùng API mở dữ liệu với các công ty Fintech và bên thứ ba được ủy quyền",
+      "Ngân hàng mở cửa hoạt động mọi phòng giao dịch vật lý 24/24 giờ mà không cần an ninh",
+      "Ngân hàng cấp phần mềm cho phép từng cá nhân tự in tiền mặt ngay tại máy tính ở nhà",
+      "Ngân hàng bãi bỏ toàn bộ quy trình thẩm định hồ sơ vay để rút ngắn thời gian giải ngân"
+    ],
+    "answer": 0,
+    "explanation": "Open Banking tận dụng Open API kết hợp sự đồng ý của khách hàng để tạo ra hệ sinh thái dịch vụ tài chính tích hợp, cá nhân hóa vượt trội.",
+    "keywords": []
+  },
+  {
     "id": "wb_q22",
     "chapter": 6,
     "clipId": "ch6_04",
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
+    "section": "6.4. Giao diện lập trình ứng dụng (API), 5 Đặc điểm & 4 Ứng dụng Open Banking",
     "difficulty": "Trung bình",
-    "source": "Tổng hợp đề thi",
-    "question": "Trong 5 đặc điểm của API, tính 'Trừu tượng' (Abstraction) mang lại lợi ích cốt lõi nào cho các đối tác Fintech khi kết nối với hệ thống ngân hàng?",
+    "question": "Trong 5 đặc điểm của API, tính 'Trừu tượng' (Abstraction) mang lại lợi ích cốt lõi nào cho hệ thống cơ sở hạ tầng tài chính?",
     "options": [
-      "Buộc các đối tác Fintech phải đọc hiểu, truy cập sâu và viết lại toàn bộ mã nguồn của hệ thống Core Banking bên trong ngân hàng",
-      "Che giấu sự phức tạp kỹ thuật bên trong lõi ngân hàng, để ứng dụng bên ngoài chỉ cần gọi giao diện chuẩn là dùng được dịch vụ",
-      "Cho phép bất kỳ cá nhân hay tổ chức bên ngoài nào truy cập tự do toàn bộ dữ liệu tài khoản khách hàng mà không cần bước xác thực",
-      "Chỉ cho phép hai hệ thống sử dụng chung duy nhất một ngôn ngữ lập trình và cùng nhà cung cấp phần cứng mới có thể kết nối nhau"
+      "Buộc các đối tác Fintech phải đọc hiểu, truy cập sâu và viết lại toàn bộ mã nguồn của hệ thống hạ tầng bên trong ngân hàng",
+      "Che giấu các chi tiết phức tạp của hệ thống cơ sở hạ tầng, chỉ cung cấp đúng các chức năng cần thiết cho người dùng",
+      "Cho phép bất kỳ cá nhân hay tổ chức bên ngoài nào truy cập tự do toàn bộ dữ liệu tài khoản khách hàng không cần xác thực",
+      "Chỉ cho phép hai hệ thống sử dụng chung một ngôn ngữ lập trình và cùng nhà cung cấp phần cứng mới có thể kết nối nhau"
     ],
     "answer": 1,
-    "explanation": "Tính trừu tượng (Abstraction) của API ẩn đi toàn bộ cấu trúc phức tạp và mã nguồn nội bộ của hệ thống Core Banking, chỉ cung cấp các điểm đầu cuối (endpoints) và quy tắc giao tiếp chuẩn hóa — giúp bảo vệ an toàn lõi ngân hàng và rút ngắn thời gian tích hợp Open Banking.",
+    "explanation": "Tính trừu tượng (Abstraction) của API cung cấp một lớp trừu tượng giữa các ứng dụng và hệ thống cơ sở hạ tầng, giúp che giấu các chi tiết phức tạp của hệ thống và chỉ cung cấp các chức năng cần thiết cho người dùng.",
     "keywords": [
       "API",
       "abstraction",
       "tính trừu tượng",
       "Open Banking"
-    ]
-  },
-  {
-    "id": "wb_q24",
-    "chapter": 6,
-    "clipId": "ch6_04",
-    "section": "10. Giao diện Lập trình (API): 5 Đặc điểm, 4 Ứng dụng Open Banking & Tóm tắt 10 Keyword Vàng Ch.5–6",
-    "difficulty": "Cơ bản",
-    "source": "Tổng hợp đề thi",
-    "question": "Hạ tầng Điện toán đám mây (Cloud Computing) kết hợp với AI/Học máy giúp các Ngân hàng số và Fintech đạt được lợi thế nổi bật nào trong vận hành?",
-    "options": [
-      "Mở rộng linh hoạt năng lực tính toán và lưu trữ theo lưu lượng giao dịch thực tế, tối ưu chi phí phần cứng cố định và triển khai mô hình AI nhanh chóng",
-      "Loại bỏ hoàn toàn nhu cầu kết nối mạng Internet tốc độ cao khi khách hàng thực hiện các giao dịch thanh toán và chuyển tiền trực tuyến trên ứng dụng số",
-      "Bắt buộc toàn bộ khách hàng cá nhân phải trực tiếp đến quầy giao dịch chi nhánh ký chứng từ giấy mỗi khi thực hiện lệnh chuyển khoản hoặc mở tài khoản",
-      "Tự động triệt tiêu 100% mọi nguy cơ tấn công mạng, rò rỉ dữ liệu cá nhân và gian lận tài chính mà ngân hàng không cần duy trì đội ngũ an ninh thông tin"
-    ],
-    "answer": 0,
-    "explanation": "Cloud Computing cho phép ngân hàng và Fintech mở rộng linh hoạt tài nguyên lưu trữ/xử lý dữ liệu lớn (Volume & Velocity) theo nhu cầu đột biến (như dịp lễ Tết, sale lớn), giảm chi phí đầu tư hạ tầng máy chủ vật lý ban đầu và đẩy nhanh tốc độ huấn luyện, triển khai các mô hình AI chống gian lận, chấm điểm tín dụng.",
-    "keywords": [
-      "Cloud Computing",
-      "AI",
-      "mở rộng linh hoạt",
-      "ngân hàng số"
     ]
   }
 ];
