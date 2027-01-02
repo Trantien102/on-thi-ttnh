@@ -207,7 +207,7 @@
       function readDone(key, total) {
         try {
           const raw = localStorage.getItem(key);
-          if (!raw) return { done: 0, wrong: 0 };
+          if (!raw) return { done: 0, wrong: 0, pct: 0 };
           const st = JSON.parse(raw);
           const recs = st && st.records ? Object.values(st.records) : [];
           const done = recs.length;
