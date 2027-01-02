@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn thi Triết học Mác – Lênin — Trắc nghiệm 361 câu kèm 36 Clip Bài giảng</title>
+  <link rel="stylesheet" href="./styles.css?v=1" />
+  <style>
+    .portal-switcher {
+      display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0;
+    }
+    .portal-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
+      border-radius: 999px; font-size: 12.5px; font-weight: 800; text-decoration: none;
+      border: 1.5px solid rgba(15,23,42,0.14); background: #f8fafc; color: #0f172a;
+      transition: all 0.16s ease; white-space: nowrap;
+    }
+    .portal-pill:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(15,23,42,0.10); }
+    .portal-pill.to-triet { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+    .portal-pill.to-ttnh  { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+    @media (max-width: 900px) { .portal-switcher { width: 100%; justify-content: flex-start; margin-top: 4px; } }
+</style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" id="brand-home">
+        <div class="brand-badge">Φ</div>
+        <div>
+          <span class="brand-title">Ôn thi Triết học Mác – Lênin</span>
+          <span class="brand-sub">361 câu trắc nghiệm · Sai câu nào xem ngay clip bài giảng kế bên</span>
+        </div>
+      </a>
+
+      <nav class="nav-tabs" id="nav-tabs">
+        <button class="nav-tab active" data-view="home">🏠 Tổng quan</button>
+        <button class="nav-tab" data-view="practice">🎯 Luyện tập</button>
+        <button class="nav-tab" data-view="exam">⏱ Thi thử 50 câu</button>
+        <button class="nav-tab" data-view="wrong">🚨 Ôn câu sai <span class="pill-count" id="nav-wrong-count">0</span></button>
+        <button class="nav-tab" data-view="videos">🎬 36 Clip bài giảng</button>
+        <button class="nav-tab" data-view="studio">🏛️ Sổ tay &amp; Bẫy thi</button>
+        <button class="nav-tab" data-view="flashcards">🗂 Thẻ nhớ</button>
+        <button class="nav-tab" data-view="import">📥 Nhập đề</button>
+      </nav>
+      <div class="portal-switcher"><a class="portal-pill" href="../index.html" title="Về Cổng 2 môn">🏛️ 2 Môn</a><a class="portal-pill to-ttnh" href="../ttnh/index.html" title="Chuyển môn học">⇄ Tiền tệ NH</a></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===================== 1. HOME DASHBOARD ===================== -->
+    <section class="view active" id="view-home">
+      <div class="hero">
+        <div>
+          <div class="hero-tag">🎓 Trọn bộ 3 Chương · 4 Video Dài 15–20 Phút · Cắt nhỏ 36 Clip Theo Từng Mục</div>
+          <h1>Làm Trắc Nghiệm Triết Học — Sai Là Xem Đúng Đoạn Video Giải Thích Kế Bên</h1>
+          <p>
+            Ngân hàng <strong>361 câu trắc nghiệm</strong> phủ trọn Chương 1 (18%), Chương 2 (36%) và Chương 3 (46%) chuẩn ma trận đề thi 50 câu / 60 phút.
+            Hễ trả lời sai hoặc bấm <strong>"Không nhớ"</strong>, khung video bên phải lập tức mở đúng clip bài giảng &amp; mốc phút gốc để hiểu sâu bản chất!
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-gold" id="hero-start-practice">🎯 Luyện tập ngay (Kèm Video kế bên)</button>
+            <button class="btn btn-warn" id="hero-open-studio" style="font-weight:800;">🏛️ Sổ tay 24 Quy luật &amp; Bẫy thi</button>
+            <button class="btn btn-ghost" id="hero-start-exam">⏱ Thi thử chuẩn 50 câu</button>
+            <button class="btn btn-ghost" id="hero-open-videos">🎬 36 Clip bài giảng</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <h3>✨ Quy trình ôn thi Triết đạt điểm A trong 1 màn hình</h3>
+          <ul class="hero-feature-list">
+            <li><span>1️⃣</span><span>Luyện trọn 361 câu theo từng chương, từng clip hoặc lọc riêng câu <strong>Vận dụng / Bẫy thi</strong>.</span></li>
+            <li><span>2️⃣</span><span>Trả lời <strong>SAI</strong> hoặc bấm <strong>"Không nhớ"</strong> ➔ Khung video bên phải báo đỏ, hiện đúng clip giảng &amp; mốc phút!</span></li>
+            <li><span>3️⃣</span><span>Thi thử đúng ma trận cuối kỳ: <strong>50 câu / 60 phút</strong> (Ch.1: 9 · Ch.2: 18 · Ch.3: 23) kèm chữa lỗi theo clip.</span></li>
+            <li><span>4️⃣</span><span>Có sẵn <strong>Sổ tay Triết học</strong> (24 khái niệm, 20 Triết gia, 20 Cặp dễ nhầm, 15 Dàn ý Tự luận) &amp; <strong>Nhập đề</strong>!</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert-banner hidden" id="home-wrong-banner">
+        <div>
+          <strong>🚨 Bạn đang có <span id="home-wrong-q-count">0</span> câu làm sai / chưa nhớ</strong>
+          thuộc <strong id="home-wrong-clip-count">0</strong> clip bài giảng cần xem lại để lấp lỗ hổng kiến thức.
+        </div>
+        <button class="btn btn-danger btn-sm" id="home-go-wrong">🎬 Xem video chữa các câu sai ngay</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-val" id="stat-total-q">361</div>
+          <div class="stat-label">Tổng câu hỏi 3 chương</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="stat-accuracy">0%</div>
+          <div class="stat-label" id="stat-done-sub">Đã làm 0 câu · Đúng 0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="stat-wrong-q" style="color: var(--red);">0</div>
+          <div class="stat-label">Câu làm sai / Chưa nhớ</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val" id="stat-total-clips">36</div>
+          <div class="stat-label" id="stat-clips-sub">Clip video tách nhỏ theo từng mục</div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>📚 Lộ trình 3 Chương chuẩn Ma trận Đề thi (50 câu / 60 phút)</h2>
+        <button class="btn btn-sm" id="btn-reset-progress">↺ Xóa tiến độ làm bài</button>
+      </div>
+      <div class="chapters-grid" id="home-chapters-grid"></div>
+    </section>
+
+    <!-- ===================== 2. SPLIT-SCREEN PRACTICE ===================== -->
+    <section class="view" id="view-practice">
+      <div class="quiz-toolbar">
+        <div class="filter-group">
+          <select id="filter-chapter" title="Lọc theo chương">
+            <option value="all">📚 Tất cả 3 chương (361 câu)</option>
+            <option value="1">Chương 1 · Triết học &amp; Vai trò XH (18%)</option>
+            <option value="2">Chương 2 · Chủ nghĩa Duy vật Biện chứng (36%)</option>
+            <option value="3">Chương 3 · Chủ nghĩa Duy vật Lịch sử (46%)</option>
+            <option value="custom">📥 Câu hỏi tôi tự nhập</option>
+          </select>
+
+          <select id="filter-clip" title="Lọc theo đúng clip bài giảng" style="max-width: 340px;">
+            <option value="all">🎬 Tất cả 36 clip bài giảng</option>
+          </select>
+
+          <select id="filter-diff" title="Độ khó">
+            <option value="all">Mọi độ khó</option>
+            <option value="Cơ bản">Cơ bản</option>
+            <option value="Trung bình">Trung bình</option>
+            <option value="Vận dụng">Vận dụng / Bẫy thi</option>
+          </select>
+
+          <select id="filter-status" title="Trạng thái">
+            <option value="all">Mọi trạng thái</option>
+            <option value="unanswered">Chưa làm</option>
+            <option value="wrong">Sai / Chưa nhớ</option>
+            <option value="bookmarked">★ Đã đánh dấu</option>
+          </select>
+
+          <input type="text" id="filter-search" placeholder="🔍 Tìm từ khóa (VD: Lênin, lượng chất, CSHT, tha hóa...)" style="width: 245px;" />
+        </div>
+
+        <div class="filter-group">
+          <button class="btn btn-sm" id="btn-shuffle">🔀 Trộn câu</button>
+          <button class="btn btn-sm" id="btn-reset-filter">↺ Làm lại lượt này</button>
+        </div>
+      </div>
+
+      <div id="practice-empty" class="empty-state" style="display: none;">
+        <div style="font-size: 40px;">🔎</div>
+        <h3>Không có câu hỏi nào khớp với bộ lọc hiện tại</h3>
+        <p>Thử đổi bộ lọc chương, clip bài giảng hoặc xóa ô tìm kiếm để tiếp tục luyện tập.</p>
+        <button class="btn btn-accent" id="btn-clear-all-filters">Hiện toàn bộ câu hỏi</button>
+      </div>
+
+      <div class="quiz-split" id="practice-workspace">
+        <div>
+          <div class="quiz-card">
+            <div class="q-header">
+              <div class="q-badges">
+                <span class="badge badge-accent" id="q-index-badge">Câu 1 / 1</span>
+                <span class="badge badge-blue" id="q-chapter-badge">Chương 1</span>
+                <span class="badge badge-gold" id="q-diff-badge">Cơ bản</span>
+                <span class="badge badge-accent" id="q-source-badge" style="display: none;">Bẫy thi mở rộng</span>
+              </div>
+              <button class="btn btn-sm" id="btn-bookmark">☆ Lưu câu</button>
+            </div>
+
+            <div style="font-size: 12.5px; color: var(--text-muted); font-weight: 700;" id="q-section-label">Mục 1</div>
+            <div class="q-text" id="q-text">Đang tải câu hỏi...</div>
+
+            <div class="options-list" id="q-options"></div>
+
+            <div class="q-assist-row">
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <button class="btn btn-warn btn-sm" id="btn-unsure">❓ Không nhớ — Mở video gợi ý ngay</button>
+                <button class="btn btn-sm" id="btn-open-side-video">🎬 Xem video mục này</button>
+              </div>
+              <button class="btn btn-sm" id="btn-retry-q" style="display: none;">↻ Làm lại câu này</button>
+            </div>
+
+            <div class="explain-box" id="q-explain">
+              <div class="explain-title" id="q-explain-title"></div>
+              <div id="q-explain-body"></div>
+            </div>
+
+            <div class="q-nav-footer">
+              <button class="btn" id="btn-prev-q">← Câu trước</button>
+              <span style="font-size: 12.5px; color: var(--text-muted); font-weight: 700;" id="q-progress-text"></span>
+              <button class="btn btn-accent" id="btn-next-q">Câu tiếp theo →</button>
+            </div>
+
+            <div class="kbd-hint">
+              <span>Phím tắt:</span>
+              <span><kbd>1</kbd>–<kbd>4</kbd> Chọn đáp án</span>
+              <span><kbd>H</kbd> Không nhớ / Mở video</span>
+              <span><kbd>V</kbd> Phát/Dừng video</span>
+              <span><kbd>←</kbd> <kbd>→</kbd> Chuyển câu</span>
+            </div>
+          </div>
+
+          <div class="palette-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <strong style="font-size:13.5px;">📋 Danh sách câu hỏi trong lượt luyện tập</strong>
+              <span style="font-size:12px; color:var(--text-muted);">🟢 Đúng &nbsp;·&nbsp; 🔴 Sai &nbsp;·&nbsp; 🟡 Chưa nhớ</span>
+            </div>
+            <div class="palette-grid" id="q-palette"></div>
+          </div>
+        </div>
+
+        <aside class="video-panel" id="side-video-panel">
+          <div class="vp-header">
+            <div class="vp-header-title" id="vp-header-title">🎬 Video Bài Giảng Gắn Với Câu Hỏi Này</div>
+            <span class="badge" style="background: rgba(255,255,255,0.18); color: #fff;" id="vp-clip-duration">01:55</span>
+          </div>
+
+          <div class="vp-body">
+            <div class="vp-location-card">
+              <div class="vp-loc-source" id="vp-source-label">Video Chương 1 (Phần 1)</div>
+              <div class="vp-loc-clip" id="vp-clip-title">1. Khái lược Triết học</div>
+              <div class="vp-loc-time" id="vp-time-range">⏱ Mốc trong video gốc: 00:00 – 01:55</div>
+            </div>
+
+            <div class="vp-player-wrap">
+              <video id="side-video" controls preload="auto" playsinline></video>
+              <div class="vp-cover" id="vp-cover" role="button" tabindex="0" title="Bấm vào để phát clip bài giảng">
+                <button class="vp-play-circle" id="vp-play-btn" type="button">▶</button>
+                <div style="font-weight: 800; font-size: 14.5px;" id="vp-cover-msg">Bấm để xem đoạn bài giảng giải thích câu hỏi này</div>
+                <div style="font-size: 12px; color: #f5d8dc; max-width: 320px;">
+                  Trả lời sai hoặc bấm "Không nhớ" ➔ khung video tự mở khóa đúng đoạn giải thích câu này!
+                </div>
+              </div>
+            </div>
+
+            <div class="vp-status" id="vp-status"></div>
+
+            <div class="vp-controls">
+              <div class="speed-group" id="vp-speed-group">
+                <button class="speed-btn active" data-speed="1">1x</button>
+                <button class="speed-btn" data-speed="1.25">1.25x</button>
+                <button class="speed-btn" data-speed="1.5">1.5x</button>
+                <button class="speed-btn" data-speed="1.75">1.75x</button>
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button class="btn btn-accent btn-sm" id="vp-toggle-play-btn" type="button">▶ Phát clip</button>
+                <button class="btn btn-sm" id="vp-replay-btn" type="button">🔁 Từ đầu</button>
+                <a class="btn btn-sm" id="vp-open-direct" href="#" target="_blank" rel="noopener" style="text-decoration:none;">↗ Mở riêng</a>
+              </div>
+            </div>
+
+            <label class="vp-toggle-row">
+              <input type="checkbox" id="chk-autoplay-wrong" />
+              Tự động phát clip bài giảng ngay khi trả lời sai
+            </label>
+
+            <div class="vp-related">
+              <div class="vp-related-title" id="vp-related-title">📌 Các câu hỏi khác nằm cùng clip bài giảng này:</div>
+              <div class="vp-related-chips" id="vp-related-chips"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 3. TIMED MOCK EXAM ===================== -->
+    <section class="view" id="view-exam">
+      <div id="exam-setup">
+        <div class="section-head">
+          <h2>⏱ Thi thử bấm giờ chuẩn Ma trận Cuối kỳ — Chữa lỗi kèm Video</h2>
+        </div>
+        <p style="color: var(--text-muted); margin-top: 0;">
+          Đề thi chuẩn 50 câu / 60 phút phân bổ <strong>chính xác theo ma trận học phần</strong>: Chương 1 (<strong>9 câu · 18%</strong>) + Chương 2 (<strong>18 câu · 36%</strong>) + Chương 3 (<strong>23 câu · 46%</strong>). Nộp bài xong chấm thang 10 điểm và gắn sẵn clip bài giảng cho từng câu sai!
+        </p>
+
+        <div class="exam-setup-grid">
+          <div class="exam-mode-card">
+            <span class="badge badge-accent" style="align-self:flex-start;">Chuẩn đề thi thật</span>
+            <h3 style="margin: 4px 0 0;">Đề Cuối kỳ 50 câu</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-muted);">Thời gian: <strong>60 phút</strong> · Đúng ma trận: 9 câu Ch.1 + 18 câu Ch.2 + 23 câu Ch.3.</p>
+            <button class="btn btn-gold" data-exam-start="50,60,matrix" style="margin-top:auto;">🏆 Bắt đầu thi 50 câu (60p)</button>
+          </div>
+
+          <div class="exam-mode-card">
+            <span class="badge badge-blue" style="align-self:flex-start;">Luyện tốc độ</span>
+            <h3 style="margin: 4px 0 0;">Đề Tổng hợp nhanh 30 câu</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-muted);">Thời gian: <strong>30 phút</strong> · Phân bổ tỷ lệ 5 câu Ch.1 + 11 câu Ch.2 + 14 câu Ch.3.</p>
+            <button class="btn btn-accent" data-exam-start="30,30,matrix30" style="margin-top:auto;">🚀 Bắt đầu thi 30 câu (30p)</button>
+          </div>
+
+          <div class="exam-mode-card">
+            <span class="badge badge-gold" style="align-self:flex-start;">Chốt điểm từng chương</span>
+            <h3 style="margin: 4px 0 0;">Đề kiểm tra 1 Chương</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-muted);">25 câu trong <strong>20 phút</strong>, luyện sâu riêng 1 chương cho chắc tay.</p>
+            <div style="display:flex; gap:8px; margin-top:auto;">
+              <select id="exam-chapter-pick" style="flex:1;">
+                <option value="1">Chương 1 (Triết học &amp; Vai trò XH)</option>
+                <option value="2">Chương 2 (Duy vật Biện chứng)</option>
+                <option value="3">Chương 3 (Duy vật Lịch sử)</option>
+              </select>
+              <button class="btn btn-accent" id="btn-start-chapter-exam">Thi ngay</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="exam-active" style="display: none;">
+        <div class="exam-banner">
+          <div>
+            <strong id="exam-title" style="font-size: 16px;">Đề thi chuẩn 50 câu</strong>
+            <div style="font-size: 12.5px; color: #f5d8dc;" id="exam-progress-sub">Đã tô: 0 / 50 câu</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:14px;">
+            <div class="exam-timer" id="exam-timer">60:00</div>
+            <button class="btn btn-gold btn-sm" id="btn-exam-submit">✔ Nộp bài &amp; Chấm điểm</button>
+            <button class="btn btn-ghost btn-sm" id="btn-exam-quit">Thoát</button>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <div class="q-header">
+            <div class="q-badges">
+              <span class="badge badge-accent" id="ex-q-idx">Câu 1 / 50</span>
+              <span class="badge badge-blue" id="ex-q-ch">Chương 1</span>
+            </div>
+            <button class="btn btn-sm" id="ex-btn-flag">🚩 Đánh dấu xem lại</button>
+          </div>
+          <div class="q-text" id="ex-q-text"></div>
+          <div class="options-list" id="ex-q-options"></div>
+          <div class="q-nav-footer">
+            <button class="btn" id="ex-btn-prev">← Câu trước</button>
+            <button class="btn btn-accent" id="ex-btn-next">Câu tiếp theo →</button>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <strong style="font-size:13.5px;">Phiếu tô đáp án (nhấn số để nhảy nhanh):</strong>
+          <div class="palette-grid" id="ex-palette"></div>
+        </div>
+      </div>
+
+      <div id="exam-result" style="display: none;">
+        <div class="exam-score-hero">
+          <div>
+            <div class="hero-tag" style="margin-bottom:6px;">🏆 KẾT QUẢ BÀI THI THỬ</div>
+            <div class="exam-big-score" id="ex-res-score">8.5 / 10</div>
+            <div style="margin-top: 6px; font-size: 14.5px; color: #f5d8dc;" id="ex-res-summary"></div>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn btn-gold" id="btn-exam-new">↻ Làm đề thi khác</button>
+            <button class="btn btn-ghost" id="btn-exam-go-wrong">🚨 Sang mục Ôn câu sai</button>
+          </div>
+        </div>
+
+        <div class="chapter-score-bars" id="ex-res-chapters"></div>
+        <div class="section-head">
+          <h2>🎬 Chữa chi tiết các câu làm sai &amp; bỏ trống (Kèm Clip Bài Giảng)</h2>
+        </div>
+        <div id="ex-res-review"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. WRONG & UNSURE REVIEW BY CLIP ===================== -->
+    <section class="view" id="view-wrong">
+      <div class="section-head">
+        <div>
+          <h2>🚨 Ôn Câu Sai &amp; Chưa Nhớ — Tự Động Gom Theo Từng Clip Bài Giảng</h2>
+          <div style="font-size: 13.5px; color: var(--text-muted);">
+            Mỗi nhóm bên dưới là 1 clip bài giảng chứa các câu bạn làm sai hoặc bấm "Không nhớ". Xem lại clip bên trái rồi xử gọn từng câu bên phải!
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-accent btn-sm" id="btn-practice-all-wrong">🎯 Luyện lại tất cả câu sai</button>
+          <button class="btn btn-danger btn-sm" id="btn-clear-wrong-list">🗑 Xóa danh sách sai</button>
+        </div>
+      </div>
+      <div id="wrong-groups-container"></div>
+    </section>
+
+    <!-- ===================== 5. 36-CLIP VIDEO LIBRARY ===================== -->
+    <section class="view" id="view-videos">
+      <div class="section-head">
+        <h2>🎬 Kho 36 Clip Bài Giảng Tách Nhỏ Từ 4 Video Long 15–20 Phút</h2>
+        <div class="filter-group">
+          <select id="vlib-chapter">
+            <option value="all">Tất cả 4 video gốc (36 clip)</option>
+            <option value="1">Chương 1 — Phần 1 &amp; Phần 2 (16 clip)</option>
+            <option value="2">Chương 2 — Duy vật Biện chứng (10 clip)</option>
+            <option value="3">Chương 3 — Duy vật Lịch sử (10 clip)</option>
+          </select>
+          <input type="text" id="vlib-search" placeholder="🔍 Tìm chủ đề clip (vật chất, lượng chất, CSHT...)" style="width: 270px;" />
+        </div>
+      </div>
+      <div class="video-lib-grid" id="video-lib-grid"></div>
+    </section>
+
+    <!-- ===================== 6. PHILOSOPHY MASTERY STUDIO ===================== -->
+    <section class="view" id="view-studio">
+      <div class="studio-hero-bar">
+        <div>
+          <h2>🏛️ Trung Tâm Sổ Tay Triết Học &amp; Luyện Bẫy Thi (4 Chế Độ Chuyên Sâu)</h2>
+          <p>Học thuộc nhanh qua 4 công cụ: Sổ tay 24 khái niệm/quy luật → Ghép 20 Triết gia &amp; Tác phẩm → Luyện 20 Cặp Dễ Nhầm → 15 Dàn ý Tự luận &amp; Tình huống!</p>
+        </div>
+        <span class="badge" style="background:rgba(255,255,255,0.16); color:#fde68a; font-size:13px;" id="studio-score-pill">Bẫy thi đã phá: 0/40</span>
+      </div>
+
+      <div class="studio-subtabs" id="studio-subtabs">
+        <button class="studio-subtab active" data-studio-tab="handbook">📘 Sổ tay 24 Khái niệm &amp; Quy luật</button>
+        <button class="studio-subtab" data-studio-tab="philosophers">🧑‍🏫 Ghép 20 Triết gia &amp; Tác phẩm</button>
+        <button class="studio-subtab" data-studio-tab="traps">⚡ Luyện 20 Cặp Dễ Nhầm / Bẫy thi</button>
+        <button class="studio-subtab" data-studio-tab="essays">✍️ 15 Dàn ý Tự luận &amp; Tình huống</button>
+      </div>
+
+      <!-- SUB-TAB 1: 24-CONCEPT HANDBOOK -->
+      <div class="studio-pane active" id="studio-pane-handbook">
+        <div class="quiz-toolbar">
+          <div class="filter-group">
+            <select id="hb-chapter">
+              <option value="all">📚 Tất cả 24 mục cốt lõi (Ch.1 → Ch.3)</option>
+              <option value="1">Chương 1 · Khái lược &amp; Triết học Mác–Lênin (7 mục)</option>
+              <option value="2">Chương 2 · Duy vật Biện chứng &amp; Nhận thức (12 mục)</option>
+              <option value="3">Chương 3 · Duy vật Lịch sử &amp; Con người (5 mục)</option>
+            </select>
+            <input type="text" id="hb-search" placeholder="🔍 Tìm khái niệm (Lênin, mâu thuẫn, CSHT, tha hóa...)" style="width: 260px;" />
+            <label style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer;">
+              <input type="checkbox" id="hb-hot-only" style="accent-color:var(--accent);" /> 🔥 Chỉ mục siêu hay ra thi
+            </label>
+          </div>
+          <button class="btn btn-warn btn-sm" id="hb-toggle-mask">🙈 Ẩn định nghĩa để tự nhẩm</button>
+        </div>
+        <div class="handbook-grid" id="hb-grid"></div>
+      </div>
+
+      <!-- SUB-TAB 2: PHILOSOPHER MATCHING -->
+      <div class="studio-pane" id="studio-pane-philosophers">
+        <div class="quiz-card" style="max-width:860px; margin:0 auto;">
+          <div class="q-header">
+            <div class="q-badges">
+              <span class="badge badge-accent" id="ph-idx">Câu 1 / 20</span>
+              <span class="badge badge-blue" id="ph-ch">Chương 1</span>
+              <span class="badge badge-gold" id="ph-score">Đúng: 0 / 0</span>
+            </div>
+            <button class="btn btn-sm" id="ph-shuffle">🔀 Trộn 20 câu</button>
+          </div>
+          <div style="font-size:12.5px; color:var(--text-muted); font-weight:800;">🧑‍🏫 GHÉP ĐÚNG TRIẾT GIA · TÁC PHẨM · CÂU NÓI KINH ĐIỂN:</div>
+          <div class="q-text" id="ph-prompt"></div>
+          <div class="options-list" id="ph-options"></div>
+          <div class="explain-box" id="ph-explain">
+            <div class="explain-title" id="ph-explain-title"></div>
+            <div id="ph-explain-body"></div>
+          </div>
+          <div class="q-nav-footer">
+            <button class="btn" id="ph-prev">← Câu trước</button>
+            <button class="btn btn-sm" id="ph-watch-clip">🎬 Xem clip bài giảng mục này</button>
+            <button class="btn btn-accent" id="ph-next">Câu tiếp theo →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-TAB 3: 20 CONFUSING-PAIR EXAM TRAPS -->
+      <div class="studio-pane" id="studio-pane-traps">
+        <div class="quiz-card" style="max-width:860px; margin:0 auto;">
+          <div class="q-header">
+            <div class="q-badges">
+              <span class="badge badge-accent" id="tr-idx">Bẫy 1 / 20</span>
+              <span class="badge badge-blue" id="tr-ch">Chương 1</span>
+              <span class="badge badge-gold" id="tr-score">Đúng: 0 / 0</span>
+            </div>
+            <button class="btn btn-sm" id="tr-shuffle">🔀 Trộn 20 bẫy thi</button>
+          </div>
+          <div style="font-size:12.5px; color:#9a3412; font-weight:800;">⚡ PHÂN BIỆT NHANH CÁC CẶP KHÁI NIỆM RẤT HAY BỊ ĐÁNH TRÁO TRONG PHÒNG THI:</div>
+          <div class="q-text" id="tr-scenario"></div>
+          <div class="options-list" id="tr-options"></div>
+          <div class="explain-box" id="tr-explain">
+            <div class="explain-title" id="tr-explain-title"></div>
+            <div id="tr-explain-body"></div>
+          </div>
+          <div class="q-nav-footer">
+            <button class="btn" id="tr-prev">← Bẫy trước</button>
+            <button class="btn btn-sm" id="tr-watch-clip">🎬 Xem clip bài giảng mục này</button>
+            <button class="btn btn-accent" id="tr-next">Bẫy tiếp theo →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-TAB 4: 15 ESSAY & SITUATIONAL OUTLINES -->
+      <div class="studio-pane" id="studio-pane-essays">
+        <div class="quiz-toolbar">
+          <div class="filter-group">
+            <select id="es-chapter">
+              <option value="all">✍️ Tất cả 15 câu Tự luận &amp; Tình huống gợi ý</option>
+              <option value="1">Chương 1 (4 câu)</option>
+              <option value="2">Chương 2 (6 câu)</option>
+              <option value="3">Chương 3 (5 câu)</option>
+            </select>
+          </div>
+          <span style="font-size:13px; color:var(--text-muted); font-weight:700;">Bấm vào từng câu để mở dàn ý chuẩn &amp; xem clip giảng liên quan</span>
+        </div>
+        <div id="es-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. FLASHCARDS ===================== -->
+    <section class="view" id="view-flashcards">
+      <div class="section-head">
+        <h2>🗂 36 Thẻ Ghi Nhớ Nhanh (Flashcards) — Lật Thẻ &amp; Mở Video</h2>
+        <div class="filter-group">
+          <select id="fc-chapter">
+            <option value="all">Tất cả 3 chương (36 thẻ)</option>
+            <option value="1">Chương 1</option>
+            <option value="2">Chương 2</option>
+            <option value="3">Chương 3</option>
+          </select>
+          <button class="btn btn-sm" id="fc-shuffle">🔀 Trộn thẻ</button>
+        </div>
+      </div>
+
+      <div class="flashcard-stage">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:13px; color:var(--text-muted); font-weight:700;">
+          <span id="fc-counter">Thẻ 1 / 36</span>
+          <span id="fc-chapter-tag">Chương 1</span>
+        </div>
+
+        <div class="flashcard" id="fc-card">
+          <span class="badge badge-gold" id="fc-side-badge" style="margin-bottom: 14px;">CÂU HỎI (Bấm thẻ hoặc phím Space để lật)</span>
+          <h3 id="fc-front"></h3>
+          <pre id="fc-back" style="display:none;"></pre>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; flex-wrap:wrap;">
+          <button class="btn" id="fc-prev">← Thẻ trước</button>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-gold" id="fc-watch-clip">🎬 Xem clip giảng thẻ này</button>
+            <button class="btn btn-accent" id="fc-flip-btn">🔄 Lật thẻ</button>
+          </div>
+          <button class="btn" id="fc-next">Thẻ tiếp →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. IMPORT FROM WORD / PDF / GOOGLE DOCS ===================== -->
+    <section class="view" id="view-import">
+      <div class="section-head">
+        <h2>📥 Nhập Thêm Câu Hỏi Triết Học Từ Word / Google Docs / PDF — Tự Ghép Đúng Clip</h2>
+      </div>
+
+      <div class="import-card">
+        <p style="margin-top:0; font-size:14px; color:var(--text-muted);">
+          Copy trực tiếp các câu trắc nghiệm Triết học từ Word, PDF hoặc Google Docs rồi dán vào ô bên dưới. Hệ thống tự tách câu hỏi, đáp án A/B/C/D và <strong>tự quét từ khóa ghép vào đúng 1 trong 36 clip bài giảng</strong>!
+        </p>
+
+        <textarea class="import-textarea" id="import-raw" placeholder="Ví dụ định dạng hỗ trợ:
+Câu 1: Thuộc tính cơ bản nhất, phổ biến nhất của vật chất theo định nghĩa V.I.Lênin là gì?
+A. Có khối lượng và năng lượng
+*B. Tồn tại khách quan, độc lập với ý thức con người
+C. Có thể nhìn thấy bằng mắt thường
+D. Bất biến không vận động
+
+Câu 2: Trong kiến trúc thượng tầng của xã hội có giai cấp, bộ phận nào có quyền lực mạnh nhất?
+A. Tôn giáo
+B. Triết học
+C. Nhà nước
+D. Đạo đức
+Đáp án: C"></textarea>
+
+        <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; align-items:center;">
+          <button class="btn btn-accent" id="btn-parse-import">✨ Phân tích &amp; Tự ghép clip video</button>
+          <button class="btn" id="btn-fill-sample-import">📋 Điền mẫu thử</button>
+          <button class="btn btn-danger btn-sm" id="btn-clear-custom-q" style="margin-left:auto;">🗑 Xóa toàn bộ câu đã nhập (<span id="custom-q-count">0</span>)</button>
+        </div>
+
+        <div id="import-preview-wrap" style="display:none; margin-top:20px; padding-top:16px; border-top:1px solid var(--border);">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+            <strong id="import-preview-title">Xem trước câu hỏi đã tách:</strong>
+            <button class="btn btn-gold" id="btn-save-import">💾 Lưu vào ngân hàng &amp; Luyện ngay</button>
+          </div>
+          <div id="import-preview-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: CHAPTER SUMMARY + QUICK CLIP PLAYER -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px;">
+        <h2 id="modal-title" style="margin:0; font-size:20px;">Tóm tắt Chương</h2>
+        <button class="btn btn-sm" id="modal-close">✕ Đóng</button>
+      </div>
+      <div class="modal-video-stage" id="modal-video-stage">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:8px;">
+          <span id="modal-video-caption" style="font-size:13px; font-weight:800; color:var(--gold);"></span>
+          <button class="btn btn-sm" id="modal-video-hide">Ẩn video</button>
+        </div>
+        <video id="modal-video" controls preload="metadata" playsinline></video>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- DATA SCRIPTS (chạy offline hoàn toàn không cần server) -->
+  <script src="./data/videos_manifest.js?v=1"></script>
+  <script src="./data/study_studio_data.js?v=1"></script>
+  <script src="./data/questions_ch1.js?v=1"></script>
+  <script src="./data/questions_ch2.js?v=1"></script>
+  <script src="./data/questions_ch3.js?v=1"></script>
+  <script src="./data/questions_bonus.js?v=1"></script>
+  <script src="./app.js?v=1"></script>
+<script>if(location.hash==='#videos'){window.addEventListener('load',()=>{const b=document.querySelector('[data-view="videos"]');if(b)b.click();});}</script>
+</body>
+</html>
